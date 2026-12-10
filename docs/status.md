@@ -9,6 +9,7 @@
 - Confirmed **Hard Time Elsewhere** as the working title of the surreal FPS roguelite. [Overview](../README.md) · [Early concepts and names](concept-history.md)
 - Confirmed permanent weapon pickups in mid-level transition areas, including when a miniboss is bypassed. Unlocked weapons are available through the wheel and have separate in-run XP gauges. [Weapon roster](progression.md#weapon-roster) · [Weapon switching](combat.md#weapon-switching)
 - Confirmed that hub upgrades persist and that returning to the hub ends the run. The hub lets players start a fresh run at a selected level via its post-boss entry. Enemies start at baseline power and grow stronger as rooms or encounters are cleared. [Persistent gear](progression.md#persistent-gear) · [Hub](levels.md#hub) · [Run scaling](levels.md#run-scaling)
+- Chose a basic pistol as the starting weapon and an occult sacrificial dagger as the first pickup. The dagger unlocks execution for use with any equipped weapon. [Weapon roster](progression.md#weapon-roster) · [Execution](progression.md#execution-and-replacement)
 - Established the corporate work-release salvager and the direction for the story reveal. [Premise](premise.md)
 - Chose themed levels, a hub, and a three-part stage transition. [Levels and hub](levels.md)
 - Confirmed that enemy damage, encounter makeup, and health scale during a run, with health growing more conservatively. Every clear advances scaling by one step, including bosses and minibosses. Clear-count thresholds change which enemy types can appear. [Run scaling](levels.md#run-scaling)

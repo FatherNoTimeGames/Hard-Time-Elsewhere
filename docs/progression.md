@@ -6,7 +6,13 @@
 
 **Confirmed.** Find new weapons in the handcrafted [mid-level transition areas](levels.md#mid-level-weapon-hallways). Once found, a weapon is permanently available in the regular arsenal. See [weapon switching](combat.md#weapon-switching) for access during a run.
 
-**Open.** Decide the roster size, which weapon appears after each miniboss, and how stolen weapons fit into the weapon wheel.
+**Confirmed.** The player starts with a basic pistol. The first weapon they find is a sacrificial dagger in the transition area after the first miniboss. It combines medieval and occult design, works as a regular melee weapon, and unlocks [execution](#execution-and-replacement) when acquired.
+
+**Confirmed roster direction.** Include a large two-handed melee weapon and a one-handed melee option that pairs with a shield. The shield can also be equipped with one-handed ranged weapons. See [shield compatibility](combat.md#shield-compatibility).
+
+**Provisional.** Include one equipped spell that the player can change to another spell at the hub.
+
+**Open.** Decide the full roster, which weapons appear after later minibosses, and how stolen weapons fit into the weapon wheel.
 
 ## Regular progression
 
@@ -23,6 +29,8 @@
 **Provisional.** Give each rank a small set of choices compatible with earlier picks. Rank 1 plus four tiers of picks means eight to twelve authored upgrade options per power before any reuse. Assess that cost before expanding the roster.
 
 ## Execution and replacement
+
+**Confirmed.** Acquiring the sacrificial dagger unlocks execution as a separate ability. It works regardless of which weapon is equipped. The sequence takes over one of the player's arms. A maw-like transformation is the provisional visual direction.
 
 **Confirmed.** Use the single-target execution when the player wants a new power or has an empty slot. Activation pauses the game and shows what the target would grant, the resulting rank, and what equipped power would be replaced, if any. The player can confirm or cancel. If the outgoing power is above Rank 2, make the incoming power's upgrade picks after confirmation while the game is still paused. Otherwise the incoming power starts at Rank 1 and execution can proceed after confirmation.
 

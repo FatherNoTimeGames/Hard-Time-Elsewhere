@@ -6,6 +6,10 @@ Runs proceed through distinct levels, and the game has a hub. Each level has a d
 
 Use height to change how players enter, observe, and fight in a space. A balcony can support a sniper, let a knife player get around a patrol, and give either player a way to drop to another route. The same room can support the different approaches described in [combat and stealth](combat.md).
 
+## Opening level concept
+
+**Provisional.** Start in a cathedral or monastery. As the player goes deeper, visual changes reveal that the site is used for occult worship. The medieval architecture and later details share a visual language with the [sacrificial dagger](progression.md#weapon-roster), found in the transition area after the first miniboss.
+
 ## Confirmed transition sequence
 
 A miniboss sits at the mid-level landmark. A boss caps the level. After the boss, the player enters the transition sequence at the start of the next level.

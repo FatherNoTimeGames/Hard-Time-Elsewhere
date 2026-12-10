@@ -15,6 +15,10 @@ Movement should feel smooth and quick in the spirit of Doom. Guns, a knife, and 
 | Next weapon | Draw the next unlocked weapon in wheel order. |
 | Previous weapon | Draw the previous unlocked weapon in wheel order. |
 
+## Shield compatibility
+
+**Confirmed.** A shield can be equipped with one-handed melee or one-handed ranged weapons. A large two-handed melee weapon fills a separate role in the [weapon roster](progression.md#weapon-roster).
+
 ## Detection and alert
 
 **Confirmed for the initial design.** Use sightlines for direct detection. Standing players can be spotted from any direction within sight range. Crouching narrows direct detection to a forward cone. Nearby enemies can investigate a crouched kill from any direction, simulating one consequence of noise through a death event. A dedicated sound and footstep system is deferred.
