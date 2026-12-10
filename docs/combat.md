@@ -37,4 +37,6 @@ The one-hit requirement makes assassination a calculated risk. Opening on a targ
 
 **Provisional.** Show the cue on the regular knife attack while crouched and in range, updating it if the target moves or turns. Start tuning around ordinary targets being reliable backstab kills and tougher targets rewarding knife upgrades. A quiet kill can produce normal enemy pickups through [regular progression](progression.md#regular-progression).
 
+**Provisional boss interaction.** An assassin may be able to open a boss fight with a high-damage backstab. The opener gives the build an advantage for the [required boss fight](levels.md#encounter-bypasses).
+
 **Terminology.** Assassination is a guaranteed lethal attack under the stealth rules. [Execution](progression.md#execution-and-replacement) is the separate action used to steal a power.

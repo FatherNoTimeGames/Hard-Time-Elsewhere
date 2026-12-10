@@ -2,7 +2,7 @@
 
 - **Phase** Design and documentation
 - **Milestone** Initial design baseline
-- **Next task** Decide what qualifies as a clear, where the enemy roster thresholds fall, and how much enemy power grows per step. [Run scaling](levels.md#run-scaling)
+- **Next task** Decide how stealth bypasses interact with weapon rewards and encounter clears. [Encounter bypasses](levels.md#encounter-bypasses) · [Run scaling](levels.md#run-scaling)
 
 ## Recent decisions
 
@@ -17,6 +17,8 @@
 - Defined single-target power theft, rank upgrades, replacement flow, and eligible automatic casts. [Progression and execution](progression.md)
 
 ## Open questions
+
+- Stealth bypasses are provisional for regular encounters and minibosses. Level bosses must be defeated. [Encounter bypasses](levels.md#encounter-bypasses)
 
 - Other gear and passive persistence, weapon XP attribution on pickup, and the details of returning to the hub are open. [Progression](progression.md) · [Hub](levels.md#hub)
 - Explain how the salvager returns after dying. [Death and return](premise.md#death-and-return)

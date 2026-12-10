@@ -22,6 +22,14 @@ A monastery could open into a machine complex. In the connecting shaft, bell rop
 
 **Open.** Decide the opening level's treatment, theme ordering, room generation rules, transition pairings, and how much variety to author before 1.0.
 
+## Encounter bypasses
+
+**Provisional.** Stealth can let the player slip past some regular encounters and potentially bypass minibosses. Skipping fights can leave the player with fewer upgrades or stolen powers when they reach the boss.
+
+**Confirmed.** Defeat the end-of-level boss to advance. A stealth opener can help an assassin start the fight, and the boss must still be fought. See [assassination and backstabs](combat.md#assassination-and-backstabs).
+
+**Open.** Decide which layouts support bypasses, how bypass routes interact with the post-miniboss weapon reward, and how bypasses are tracked alongside encounter clears.
+
 ## Mid-level weapon hallways
 
 The handcrafted mid-level hallway follows the miniboss. It is where the player finds [permanent weapon unlocks](progression.md#weapon-roster).
