@@ -24,4 +24,8 @@ The design has no playable build or playtest evidence yet. The pause during a hi
 
 ## Consistency audit
 
-The design baseline will be audited after it is committed. The audit covers design status, decision ownership, cross-references, and repository dependencies. [Audit cadence](README.md#maintenance)
+**Last full audit** `60b8152a74a41394052e139d42e1087538db89d7`
+
+**Scope** All nine Markdown pages, decision status and ownership, internal links, and repository dependencies.
+
+The design baseline has no build or runtime dependencies. Count later commits from the audited commit using the [audit procedure](README.md#maintenance).
