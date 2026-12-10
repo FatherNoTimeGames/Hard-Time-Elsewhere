@@ -6,9 +6,9 @@
 
 **Confirmed.** Find new weapons at progression milestones, including handcrafted [mid-level transition areas](levels.md#mid-level-weapon-hallways) and boss rewards. Once found, a weapon is permanently available in the regular arsenal. See [weapon switching](combat.md#weapon-switching) for access during a run.
 
-**Confirmed.** The player starts with a basic pistol. The first weapon they find is a sacrificial dagger in the transition area after the first miniboss. It combines medieval and occult design, works as a regular melee weapon, and unlocks [execution](#execution-and-replacement) when acquired.
+**Confirmed.** The player starts with a basic pistol issued by the corporation. The first weapon they find is a sacrificial dagger in the transition area after the first miniboss. It combines medieval and occult design, works as a regular melee weapon, and unlocks [execution](#execution-and-replacement) when acquired.
 
-**Confirmed roster direction.** Include a large two-handed melee weapon and a one-handed melee option that pairs with a shield. The shield can also be equipped with one-handed ranged weapons. See [shield compatibility](combat.md#shield-compatibility).
+**Confirmed roster direction.** Include a large two-handed melee weapon. The sacrificial dagger fills the one-handed melee role and works with the [riot shield](combat.md#shield-compatibility).
 
 **Provisional.** Include one equipped spell that the player can change to another spell at the hub.
 
@@ -22,9 +22,9 @@
 | Cyberpunk | Shotgun and sniper rifle | Provisional |
 | Biopunk | Large two-handed melee weapon and a bio grenade launcher | Provisional |
 | Sci-fi | Rifle and a second weapon, either an energy gun or a railgun | Provisional |
-| Homeworld | Weapons inspired by the homeworld's authoritarian enforcement culture | Provisional level, open weapons |
+| Homeworld | [Usable gear](combat.md#usable-equipment) is a candidate reward | Provisional level and rewards |
 
-The four core levels account for eight weapon unlocks, plus the starting pistol. The existing [shield compatibility](combat.md#shield-compatibility) and one-handed melee direction still need a place in the final roster.
+**Provisional roster size.** Keep the eight weapon unlocks assigned to the four core levels, plus the starting pistol. Consider grenades and a traversal tool as rewards in their own [equipment category](combat.md#usable-equipment).
 
 **Open.** Decide the exact weapon designs, which future unlocks go after minibosses or bosses, and how stolen weapons fit into the weapon wheel.
 
