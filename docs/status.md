@@ -2,7 +2,7 @@
 
 - **Phase** Design and documentation
 - **Milestone** Initial design baseline
-- **Next task** Decide how stealth bypasses are tracked alongside encounter clears. [Encounter bypasses](levels.md#encounter-bypasses) · [Run scaling](levels.md#run-scaling)
+- **Next task** Decide what state makes an enemy eligible for execution. [Execution and replacement](progression.md#execution-and-replacement)
 
 ## Recent decisions
 
@@ -17,7 +17,7 @@
 - Confirmed that enemy damage, encounter makeup, and health scale during a run, with health growing more conservatively. Every clear advances scaling by one step, including bosses and minibosses. Clear-count thresholds change which enemy types can appear. [Run scaling](levels.md#run-scaling)
 - Confirmed that clearing every level unlocks random mode, with themes changing room by room. [Random mode](levels.md#random-mode)
 - Defined sightline stealth, assassination, and the consequences of a failed one-shot. [Combat and stealth](combat.md)
-- Defined single-target power theft, rank upgrades, replacement flow, and eligible automatic casts. [Progression and execution](progression.md)
+- Chose function-changing milestones for weapon XP and signature effects with automatic stat ranks for stolen actives and passives. The execution preview shows the resulting rank before the player confirms. [Progression and execution](progression.md)
 
 ## Open questions
 

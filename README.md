@@ -2,6 +2,6 @@
 
 *Working title.*
 
-**Surreal FPS roguelite.** An inmate on corporate work release tests experimental interdimensional travel by salvaging hostile worlds. Fight with guns or a knife, then execute a chosen enemy to take one of its powers into the next encounter.
+**Surreal FPS roguelite.** An inmate on corporate work release tests experimental interdimensional travel by salvaging hostile worlds. Fight through worlds that bleed into one another and execute chosen enemies to steal signature abilities that change how you fight.
 
 [Design index](docs/README.md) · [Project status](docs/status.md)
