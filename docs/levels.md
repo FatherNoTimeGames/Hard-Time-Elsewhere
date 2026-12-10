@@ -28,9 +28,9 @@ The handcrafted mid-level hallway follows the miniboss. It is where the player f
 
 ## Run scaling
 
-**Confirmed.** Enemies start at their baseline power at the beginning of every run, regardless of the selected starting level. They grow stronger as that run continues.
+**Confirmed.** Enemies start at their baseline power at the beginning of every run, regardless of the selected starting level. Enemy power grows with the rooms or encounters cleared in the current run.
 
-**Open.** Decide what drives the increase and which enemy attributes scale.
+**Open.** Decide what counts as a clear, whether all clears contribute equally, how much power each clear adds, and which enemy attributes scale.
 
 ## Hub
 

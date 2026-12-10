@@ -2,13 +2,13 @@
 
 - **Phase** Design and documentation
 - **Milestone** Initial design baseline
-- **Next task** Decide what drives enemy power growth during a run and which enemy attributes scale. [Run scaling](levels.md#run-scaling)
+- **Next task** Decide how much enemy power increases per clear and which attributes scale. [Run scaling](levels.md#run-scaling)
 
 ## Recent decisions
 
 - Confirmed **Hard Time Elsewhere** as the working title of the surreal FPS roguelite. [Overview](../README.md) · [Early concepts and names](concept-history.md)
 - Confirmed permanent weapon pickups in handcrafted mid-level hallways after minibosses, full access to unlocked weapons through the wheel, and a separate in-run XP gauge per weapon. [Weapon roster](progression.md#weapon-roster) · [Weapon switching](combat.md#weapon-switching)
-- Confirmed that hub upgrades persist and that returning to the hub ends the run. The hub lets players start a fresh run at a selected level via its post-boss entry. Enemies start at baseline power and grow stronger over the course of that run. [Persistent gear](progression.md#persistent-gear) · [Hub](levels.md#hub) · [Run scaling](levels.md#run-scaling)
+- Confirmed that hub upgrades persist and that returning to the hub ends the run. The hub lets players start a fresh run at a selected level via its post-boss entry. Enemies start at baseline power and grow stronger as rooms or encounters are cleared. [Persistent gear](progression.md#persistent-gear) · [Hub](levels.md#hub) · [Run scaling](levels.md#run-scaling)
 - Established the corporate work-release salvager and the direction for the story reveal. [Premise](premise.md)
 - Chose themed levels, a hub, and a three-part stage transition. [Levels and hub](levels.md)
 - Defined sightline stealth, assassination, and the consequences of a failed one-shot. [Combat and stealth](combat.md)
