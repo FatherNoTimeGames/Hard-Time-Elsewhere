@@ -2,7 +2,7 @@
 
 - **Phase** Design and documentation
 - **Milestone** Initial design baseline
-- **Next task** Decide what counts as a clear and how much each clear contributes to scaling. [Run scaling](levels.md#run-scaling)
+- **Next task** Decide what qualifies as a clear and how much enemy power grows per scaling step. [Run scaling](levels.md#run-scaling)
 
 ## Recent decisions
 
@@ -11,7 +11,7 @@
 - Confirmed that hub upgrades persist and that returning to the hub ends the run. The hub lets players start a fresh run at a selected level via its post-boss entry. Enemies start at baseline power and grow stronger as rooms or encounters are cleared. [Persistent gear](progression.md#persistent-gear) · [Hub](levels.md#hub) · [Run scaling](levels.md#run-scaling)
 - Established the corporate work-release salvager and the direction for the story reveal. [Premise](premise.md)
 - Chose themed levels, a hub, and a three-part stage transition. [Levels and hub](levels.md)
-- Confirmed that enemy damage, encounter makeup, and health scale during a run, with health growing more conservatively. [Run scaling](levels.md#run-scaling)
+- Confirmed that enemy damage, encounter makeup, and health scale during a run, with health growing more conservatively. Every clear advances scaling by one step, including bosses and minibosses. [Run scaling](levels.md#run-scaling)
 - Confirmed that clearing every level unlocks random mode, with themes changing room by room. [Random mode](levels.md#random-mode)
 - Defined sightline stealth, assassination, and the consequences of a failed one-shot. [Combat and stealth](combat.md)
 - Defined single-target power theft, rank upgrades, replacement flow, and eligible automatic casts. [Progression and execution](progression.md)
