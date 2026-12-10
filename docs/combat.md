@@ -4,6 +4,17 @@
 
 Movement should feel smooth and quick in the spirit of Doom. Guns, a knife, and vertical spaces support different approaches. A rifle can exploit long sightlines and high ground, and a knife can be the basis for most of a run. Stealth should be viable with good positioning and build choices. A failed opening leads into fast first-person combat.
 
+## Weapon switching
+
+**Confirmed.** The wheel gives direct access to any unlocked regular weapon at any time, including during combat.
+
+| Input | Result |
+| --- | --- |
+| Weapon wheel | Draw the selected weapon. |
+| Quick swap | Toggle between the current weapon and the last distinct weapon used. |
+| Next weapon | Draw the next unlocked weapon in wheel order. |
+| Previous weapon | Draw the previous unlocked weapon in wheel order. |
+
 ## Detection and alert
 
 **Confirmed for the initial design.** Use sightlines for direct detection. Standing players can be spotted from any direction within sight range. Crouching narrows direct detection to a forward cone. Nearby enemies can investigate a crouched kill from any direction, simulating one consequence of noise through a death event. A dedicated sound and footstep system is deferred.

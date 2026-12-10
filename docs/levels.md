@@ -22,10 +22,16 @@ A monastery could open into a machine complex. In the connecting shaft, bell rop
 
 **Open.** Decide the opening level's treatment, theme ordering, room generation rules, transition pairings, and how much variety to author before 1.0.
 
+## Mid-level weapon hallways
+
+The [weapon unlock rules](progression.md#weapon-roster) place reward hallways within a level. The themed connector above handles the transition at the start of an incoming level.
+
 ## Hub
 
 **Confirmed.** The game includes a hub, where players can spend currency to [unlock major weapon upgrades](progression.md#persistent-gear).
 
-**Open.** Decide whether the hub is a base between runs, a place the player can visit during runs, or both. Settle the remaining gear and loadout rules first. A between-run hub would give the player a stable place to start and return to. Mid-run access could support resupply or gear changes, depending on how gear works.
+**Confirmed.** The player can initiate a return to the hub at most times, including during a run. Returning takes a relatively long animation so it is a poor escape option in active combat.
+
+**Open.** Decide what happens to the current run after a hub visit, which situations block return, and what can interrupt the animation. Tune its duration in play.
 
 **Provisional.** A corporate staging bay could serve as a familiar anchor. Its role over the course of the game depends on the [story arc](premise.md#story-arc) and gear decisions.

@@ -4,13 +4,15 @@
 
 **Confirmed.** The regular arsenal is a fixed roster of weapons that unlock as the player progresses through the game. Each weapon has a distinct base function. The Doom reference is an arsenal whose weapons have different combat roles as soon as they become available.
 
-**Open.** Decide the roster size, the milestones for individual unlocks, and which unlocked weapons are available at the start of a run or become available during it.
+**Confirmed.** Find new weapons in handcrafted mid-level hallways after defeating a boss or miniboss. Once found, a weapon is permanently available in the regular arsenal. See [weapon switching](combat.md#weapon-switching) for access during a run.
+
+**Open.** Decide the roster size, which weapon appears after each encounter, and how stolen weapons fit into the weapon wheel.
 
 ## Regular progression
 
-**Confirmed.** Keep XP-driven upgrade choices during a run. Regular weapons and ordinary passives gain ranks through XP pickups and have more ranks than stolen powers. These upgrades mostly affect stats such as reload speed, damage, or shield strength. Favor enemy-dropped pickups over browsing equipment loot. This keeps the reward loop close to combat and movement.
+**Confirmed.** Keep XP-driven upgrade choices during a run. Each regular weapon has its own in-run XP gauge. Using a weapon is how the player earns its upgrades, so switching weapons changes which one they are building up. Regular weapons and ordinary passives gain ranks through XP pickups and have more ranks than stolen powers. These upgrades mostly affect stats such as reload speed, damage, or shield strength. Favor enemy-dropped pickups over browsing equipment loot. This keeps the reward loop close to combat and movement.
 
-**Provisional.** XP, ammo, and occasional health are candidates for enemy drops. Test a generous XP pickup range so rifle players can fight across differences in elevation without making a trip after every kill. Exact drop rules, rank counts, and upgrade pacing are open.
+**Provisional.** XP, ammo, and occasional health are candidates for enemy drops. Test a generous XP pickup range so rifle players can fight across differences in elevation without making a trip after every kill. Exact drop rules, rank counts, and upgrade pacing are open. Define how a pickup credits the weapon that earned it when the player switches before collecting it or uses multiple weapons against one enemy.
 
 ## Stolen power progression
 
@@ -44,6 +46,6 @@ The free activation can buy space during the finish animation and make a situati
 
 ## Persistent gear
 
-**Confirmed.** Spend currency in the [hub](levels.md#hub) to unlock more substantial upgrades for regular weapons, including changes to how a weapon functions. These unlocks are part of progression across runs. [Regular progression](#regular-progression) defines the XP choices made during a run.
+**Confirmed.** Spend currency in the [hub](levels.md#hub) to unlock more substantial upgrades for regular weapons, including changes to how a weapon functions. All hub upgrades persist across runs. [Regular progression](#regular-progression) defines the XP choices made during a run.
 
-**Open.** Decide how players earn currency, whether a purchased upgrade is always active or selected as part of a loadout, and which gear and ordinary passives carry between runs. Whether stolen powers and their slot progression reset after a run is also open. These choices inform when the hub is accessible.
+**Open.** Decide how players earn currency, whether a purchased upgrade is always active or selected as part of a loadout, and which gear and ordinary passives carry between runs. Whether stolen powers and their slot progression reset after a run is also open. See [hub return](levels.md#hub) for when the player can leave a level.
