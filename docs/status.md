@@ -2,12 +2,12 @@
 
 - **Phase** Design and documentation
 - **Milestone** Initial design baseline
-- **Next task** Decide how stealth bypasses interact with weapon rewards and encounter clears. [Encounter bypasses](levels.md#encounter-bypasses) · [Run scaling](levels.md#run-scaling)
+- **Next task** Decide how stealth bypasses are tracked alongside encounter clears. [Encounter bypasses](levels.md#encounter-bypasses) · [Run scaling](levels.md#run-scaling)
 
 ## Recent decisions
 
 - Confirmed **Hard Time Elsewhere** as the working title of the surreal FPS roguelite. [Overview](../README.md) · [Early concepts and names](concept-history.md)
-- Confirmed permanent weapon pickups in handcrafted mid-level hallways after minibosses, full access to unlocked weapons through the wheel, and a separate in-run XP gauge per weapon. [Weapon roster](progression.md#weapon-roster) · [Weapon switching](combat.md#weapon-switching)
+- Confirmed permanent weapon pickups in mid-level transition areas, including when a miniboss is bypassed. Unlocked weapons are available through the wheel and have separate in-run XP gauges. [Weapon roster](progression.md#weapon-roster) · [Weapon switching](combat.md#weapon-switching)
 - Confirmed that hub upgrades persist and that returning to the hub ends the run. The hub lets players start a fresh run at a selected level via its post-boss entry. Enemies start at baseline power and grow stronger as rooms or encounters are cleared. [Persistent gear](progression.md#persistent-gear) · [Hub](levels.md#hub) · [Run scaling](levels.md#run-scaling)
 - Established the corporate work-release salvager and the direction for the story reveal. [Premise](premise.md)
 - Chose themed levels, a hub, and a three-part stage transition. [Levels and hub](levels.md)
@@ -19,6 +19,7 @@
 ## Open questions
 
 - Stealth bypasses are provisional for regular encounters and minibosses. Level bosses must be defeated. [Encounter bypasses](levels.md#encounter-bypasses)
+- Omitting the dedicated weapon room after its weapon is unlocked is provisional. [Mid-level weapon hallways](levels.md#mid-level-weapon-hallways)
 
 - Other gear and passive persistence, weapon XP attribution on pickup, and the details of returning to the hub are open. [Progression](progression.md) · [Hub](levels.md#hub)
 - Explain how the salvager returns after dying. [Death and return](premise.md#death-and-return)
