@@ -34,7 +34,7 @@ The design has no playable build or playtest evidence yet. The execution confirm
 
 ## Consistency audit
 
-**Last full audit** `60b8152a74a41394052e139d42e1087538db89d7`
+**Last full audit** `2c5da39d4f69ea7aabd2831ca2b6a0b7136b2859`
 
 **Scope** All nine Markdown pages, decision status and ownership, internal links, and repository dependencies.
 
