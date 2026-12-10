@@ -2,13 +2,13 @@
 
 - **Phase** Design and documentation
 - **Milestone** Initial design baseline
-- **Next task** Decide whether a hub visit ends or suspends the current run, and what the player keeps if they resume. [Hub](levels.md#hub) · [Persistent gear](progression.md#persistent-gear)
+- **Next task** Decide what drives enemy power growth during a run and which enemy attributes scale. [Run scaling](levels.md#run-scaling)
 
 ## Recent decisions
 
 - Confirmed **Hard Time Elsewhere** as the working title of the surreal FPS roguelite. [Overview](../README.md) · [Early concepts and names](concept-history.md)
-- Confirmed permanent weapon pickups in handcrafted post-boss hallways, full access to unlocked weapons through the wheel, and a separate in-run XP gauge per weapon. [Weapon roster](progression.md#weapon-roster) · [Weapon switching](combat.md#weapon-switching)
-- Confirmed that all hub upgrades persist and that the player can usually return to the hub through a long animation. [Persistent gear](progression.md#persistent-gear) · [Hub](levels.md#hub)
+- Confirmed permanent weapon pickups in handcrafted mid-level hallways after minibosses, full access to unlocked weapons through the wheel, and a separate in-run XP gauge per weapon. [Weapon roster](progression.md#weapon-roster) · [Weapon switching](combat.md#weapon-switching)
+- Confirmed that hub upgrades persist and that returning to the hub ends the run. The hub lets players start a fresh run at a selected level via its post-boss entry. Enemies start at baseline power and grow stronger over the course of that run. [Persistent gear](progression.md#persistent-gear) · [Hub](levels.md#hub) · [Run scaling](levels.md#run-scaling)
 - Established the corporate work-release salvager and the direction for the story reveal. [Premise](premise.md)
 - Chose themed levels, a hub, and a three-part stage transition. [Levels and hub](levels.md)
 - Defined sightline stealth, assassination, and the consequences of a failed one-shot. [Combat and stealth](combat.md)
@@ -16,7 +16,7 @@
 
 ## Open questions
 
-- Other gear and passive persistence, weapon XP attribution on pickup, and the details of returning to the hub are open. [Progression](progression.md) · [Hub](levels.md#hub) [Progression](progression.md) · [Hub](levels.md#hub)
+- Other gear and passive persistence, weapon XP attribution on pickup, and the details of returning to the hub are open. [Progression](progression.md) · [Hub](levels.md#hub)
 - Explain how the salvager returns after dying. [Death and return](premise.md#death-and-return)
 - Stolen-slot count and XP details, execution availability, and first-pass combat values need decisions or tests. [Progression](progression.md) · [Combat](combat.md)
 - Stage ordering, the prototype sequence, and the 1.0 content boundary are open. [Levels](levels.md) · [Scope](scope.md)

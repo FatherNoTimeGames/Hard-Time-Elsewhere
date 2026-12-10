@@ -8,7 +8,7 @@ Use height to change how players enter, observe, and fight in a space. A balcony
 
 ## Confirmed transition sequence
 
-For levels with a predecessor, play the transition at the entry to the new level.
+A miniboss sits at the mid-level landmark. A boss caps the level. After the boss, the player enters the transition sequence at the start of the next level.
 
 | Part of the incoming level | Environment |
 | --- | --- |
@@ -24,14 +24,22 @@ A monastery could open into a machine complex. In the connecting shaft, bell rop
 
 ## Mid-level weapon hallways
 
-The [weapon unlock rules](progression.md#weapon-roster) place reward hallways within a level. The themed connector above handles the transition at the start of an incoming level.
+The handcrafted mid-level hallway follows the miniboss. It is where the player finds [permanent weapon unlocks](progression.md#weapon-roster).
+
+## Run scaling
+
+**Confirmed.** Enemies start at their baseline power at the beginning of every run, regardless of the selected starting level. They grow stronger as that run continues.
+
+**Open.** Decide what drives the increase and which enemy attributes scale.
 
 ## Hub
 
 **Confirmed.** The game includes a hub, where players can spend currency to [unlock major weapon upgrades](progression.md#persistent-gear).
 
-**Confirmed.** The player can initiate a return to the hub at most times, including during a run. Returning takes a relatively long animation so it is a poor escape option in active combat.
+**Confirmed.** The player can initiate a return to the hub at most times, including during a run. Returning takes a relatively long animation so it is a poor escape option in active combat. Completing the return ends the current run. The return should feel like a natural conclusion to the expedition.
 
-**Open.** Decide what happens to the current run after a hub visit, which situations block return, and what can interrupt the animation. Tune its duration in play.
+**Confirmed.** The hub lets the player choose which level to start a fresh run on. For levels with a predecessor, select the post-boss transition room that leads into the chosen level. Enemy power follows the [fresh-run baseline](#run-scaling) from that entry point.
+
+**Open.** Decide which situations block return, what can interrupt the animation, and how to present run completion and the starting-level choices. Tune the return duration in play.
 
 **Provisional.** A corporate staging bay could serve as a familiar anchor. Its role over the course of the game depends on the [story arc](premise.md#story-arc) and gear decisions.

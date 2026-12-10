@@ -4,9 +4,9 @@
 
 **Confirmed.** The regular arsenal is a fixed roster of weapons that unlock as the player progresses through the game. Each weapon has a distinct base function. The Doom reference is an arsenal whose weapons have different combat roles as soon as they become available.
 
-**Confirmed.** Find new weapons in handcrafted mid-level hallways after defeating a boss or miniboss. Once found, a weapon is permanently available in the regular arsenal. See [weapon switching](combat.md#weapon-switching) for access during a run.
+**Confirmed.** Find new weapons in handcrafted [mid-level hallways](levels.md#mid-level-weapon-hallways) after defeating a miniboss. Once found, a weapon is permanently available in the regular arsenal. See [weapon switching](combat.md#weapon-switching) for access during a run.
 
-**Open.** Decide the roster size, which weapon appears after each encounter, and how stolen weapons fit into the weapon wheel.
+**Open.** Decide the roster size, which weapon appears after each miniboss, and how stolen weapons fit into the weapon wheel.
 
 ## Regular progression
 
