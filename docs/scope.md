@@ -21,9 +21,12 @@ Use findings from each test to decide where to expand.
 **Confirmed powers.**
 
 - **Dash.** Move in the player's look direction. While airborne, the direction includes looking up or down. For the first test, use the horizontal look direction while grounded.
-- **Area pulse.** Affect nearby enemies around the player. Test the immediate cast on acquisition using the [existing acquisition rule](progression.md#activation-on-acquisition).
+- **Area pulse.** Damage, knock back, and stun nearby enemies. Test the immediate cast on acquisition using the [existing acquisition rule](progression.md#activation-on-acquisition).
+  - **Rank 1 timing.** The stun ends before the execution animation finishes. Displacement and knockback recovery should still give the player time to move away after regaining control.
+  - **Higher-rank timing.** The longer stun should give the player time for weapon attacks before needing to reposition.
+  - **Starting tuning target.** Use a group of three enemies, counting the execution target. Aim for about one quarter of each affected enemy's maximum health in damage. Treat this as a balance target for the test enemies.
 
-**Open.** Decide whether the pulse deals damage, stuns, or does both, and which enemy behaviors make the two powers worth choosing between.
+**Open.** Decide which enemy behaviors make the two powers worth choosing between. Tune pulse damage, knockback recovery, and stun duration in the arena.
 
 ## Provisional 1.0 target
 
