@@ -60,9 +60,11 @@ With the starting pistol, this is seven planned base weapons. [Usable equipment]
 
 **Confirmed for the first execution test.** A newly stolen power starts at Rank 1, including when it replaces an upgraded power. This makes an emergency swap a meaningful sacrifice.
 
-The animation lock is cancelable until contact. Contact commits the kill and equips the new power with the stat improvements from its resulting rank. Canceling before contact preserves the current power, its upgrades, and any execution charge. Target choice and confirmation are where the player decides what to take. Replacement follows automatically at contact.
+The animation lock is cancelable until contact. Contact commits the kill and equips the new power with the stat improvements from its resulting rank. Canceling before contact preserves the current power, its upgrades, and execution readiness. Target choice and confirmation are where the player decides what to take. Replacement follows automatically at contact.
 
-**Provisional.** Keep the reward, resulting rank, and confirmation in one compact paused window. Test both a first steal and a Rank 5 swap during the same kind of busy fight. The player should be able to resume with their plan in mind. A long cooldown that begins on contact is proposed for the first test. If the Rank 1 reset discourages deliberate swaps, test a one-rank drop with a floor of Rank 1 as the comparison. Cooldown duration and execution rules for bosses and minibosses are open. Ordinary kills are currently intended to level the stolen powers.
+**Confirmed.** Execution has a long time-based cooldown that starts on contact. It counts down during active play, including between encounters. About five minutes is the provisional starting value for testing.
+
+**Provisional.** Keep the reward, resulting rank, and confirmation in one compact paused window. Test both a first steal and a Rank 5 swap during the same kind of busy fight. The player should be able to resume with their plan in mind. If the Rank 1 reset discourages deliberate swaps, test a one-rank drop with a floor of Rank 1 as the comparison. Execution rules for bosses and minibosses are open. Ordinary kills are currently intended to level the stolen powers.
 
 ## Activation on acquisition
 

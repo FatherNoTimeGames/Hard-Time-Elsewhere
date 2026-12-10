@@ -26,7 +26,7 @@ A monastery could open into a machine complex. In the connecting shaft, bell rop
 
 **Provisional.** Take the room-assembly idea from [Mortal Sin](concept-history.md#references-and-concept-shifts). Assemble levels from reusable authored rooms and vary encounters. Reuse the previous theme's room kit for the arrival room and spend the bespoke work on the blended hallway. Reuse geometry, traversal, and enemy behavior across themes where they fit. Test one pair of themes before building a larger set.
 
-**Open.** Decide the opening level's treatment, theme ordering, room generation rules, transition pairings, and how much variety to author before 1.0.
+**Open.** Decide the opening level's treatment, room generation rules, transition pairings, and how much variety to author before 1.0.
 
 ## Encounter bypasses
 

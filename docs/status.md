@@ -2,7 +2,7 @@
 
 - **Phase** Design and documentation
 - **Milestone** Initial design baseline
-- **Next task** Decide how execution becomes available again after a successful use. [Execution and replacement](progression.md#execution-and-replacement)
+- **Next task** Set the arena layout and the two enemy powers for the first execution graybox. [Prototype candidates](scope.md#provisional-prototype-candidates)
 
 ## Recent decisions
 
@@ -17,21 +17,20 @@
 - Confirmed that enemy damage, encounter makeup, and health scale during a run, with health growing more conservatively. Every clear advances scaling by one step, including bosses and minibosses. Clear-count thresholds change which enemy types can appear. [Run scaling](levels.md#run-scaling)
 - Confirmed that clearing every level unlocks random mode, with themes changing room by room. [Random mode](levels.md#random-mode)
 - Defined sightline stealth, assassination, and the consequences of a failed one-shot. [Combat and stealth](combat.md)
-- Chose function-changing milestones for weapon XP and signature effects with automatic stat ranks for stolen actives and passives. Regular enemies are eligible for execution at full health. For the first test, a replacement power starts at Rank 1. The execution preview shows the resulting rank before the player confirms. [Progression and execution](progression.md)
+- Chose function-changing milestones for weapon XP and signature effects with automatic stat ranks for stolen actives and passives. Regular enemies are eligible for execution at full health. For the first test, a replacement power starts at Rank 1. Execution recharges over time after contact. The first tuning value is about five minutes. [Progression and execution](progression.md)
 
 ## Open questions
 
 - Stealth bypasses are provisional for regular encounters and minibosses. Level bosses must be defeated. [Encounter bypasses](levels.md#encounter-bypasses)
 - Omitting the dedicated weapon room after its weapon is unlocked is provisional. [Mid-level weapon hallways](levels.md#mid-level-weapon-hallways)
-
 - Other gear and passive persistence, weapon XP attribution on pickup, and the details of returning to the hub are open. [Progression](progression.md) · [Hub](levels.md#hub)
 - Explain how the salvager returns after dying. [Death and return](premise.md#death-and-return)
-- Stolen-slot count and XP details, execution availability, and first-pass combat values need decisions or tests. [Progression](progression.md) · [Combat](combat.md)
-- Variant slot behavior, the prototype sequence, and the 1.0 content boundary are open. [Levels](levels.md) · [Scope](scope.md)
+- Stolen-slot count and XP details, execution eligibility for bosses and minibosses, and first-pass combat values need decisions or tests. [Progression](progression.md) · [Combat](combat.md)
+- Variant slot behavior, the prototype sequence, and the 1.0 content boundary are open. [Hub weapon variants](progression.md#hub-weapon-variants) · [Scope](scope.md)
 
 ## Known issues
 
-The design has no playable build or playtest evidence yet. The pause during a high-rank swap, the double cast on acquisition, and corpse investigations across floors are identified playtest risks. See the owning pages for the proposed checks.
+The design has no playable build or playtest evidence yet. The execution confirmation pause under pressure, the double cast on acquisition, and corpse investigations across floors are identified playtest risks. See the owning pages for the proposed checks.
 
 ## Consistency audit
 
