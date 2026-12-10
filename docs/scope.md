@@ -18,4 +18,6 @@ These are independent test targets. Choose one first, agree on what can be grayb
 
 A complete solo-developed first-person roguelite built around fast combat, a viable knife route and ranged approaches, and loadouts that change when the player deliberately steals an enemy's capabilities. A complete run should have a clear beginning and end, distinct themed levels connected by playable transitions, and a hub whose purpose follows from the persistence rules. The character's changing reason for crossing should make sense through play and sparse presentation.
 
+The release target includes [random mode](levels.md#random-mode) as a post-clear unlock. Account for mixed-theme room connections when designing the room library.
+
 The exact stage count, enemy and weapon counts, remaining gear persistence rules, and narrative presentation are open. A simulated sound system and the earlier genre directions are deferred. Additional themes stay optional until the room, encounter, and transition workload is proven. Review playtest findings and costs before revising the release target.

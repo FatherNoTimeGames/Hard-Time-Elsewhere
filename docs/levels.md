@@ -26,6 +26,16 @@ A monastery could open into a machine complex. In the connecting shaft, bell rop
 
 The handcrafted mid-level hallway follows the miniboss. It is where the player finds [permanent weapon unlocks](progression.md#weapon-roster).
 
+## Random mode
+
+**Confirmed.** Random mode unlocks after the player has beaten every level. In this mode, the theme changes from one room to the next.
+
+**Confirmed level design requirement.** Build rooms so they can be assembled with differently themed neighbors. Use compatible room connections so the theme of the adjoining room can vary.
+
+**Provisional.** Test room connections with a small set of layouts and at least two themes before expanding the room library.
+
+**Open.** Decide how themes can recur later in a run and how to handle the authored boss, reward, and transition spaces when building a random run.
+
 ## Run scaling
 
 **Confirmed.** Enemies start at their baseline power at the beginning of every run, regardless of the selected starting level. Enemy power grows with the rooms or encounters cleared in the current run.
