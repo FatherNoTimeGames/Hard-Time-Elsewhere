@@ -4,7 +4,7 @@
 
 **Confirmed.** The regular arsenal is a fixed roster of weapons that unlock as the player progresses through the game. Each weapon has a distinct base function. The Doom reference is an arsenal whose weapons have different combat roles as soon as they become available.
 
-**Confirmed.** Find new weapons in the handcrafted [mid-level transition areas](levels.md#mid-level-weapon-hallways). Once found, a weapon is permanently available in the regular arsenal. See [weapon switching](combat.md#weapon-switching) for access during a run.
+**Confirmed.** Find new weapons at progression milestones, including handcrafted [mid-level transition areas](levels.md#mid-level-weapon-hallways) and boss rewards. Once found, a weapon is permanently available in the regular arsenal. See [weapon switching](combat.md#weapon-switching) for access during a run.
 
 **Confirmed.** The player starts with a basic pistol. The first weapon they find is a sacrificial dagger in the transition area after the first miniboss. It combines medieval and occult design, works as a regular melee weapon, and unlocks [execution](#execution-and-replacement) when acquired.
 
@@ -13,6 +13,12 @@
 **Provisional.** Include one equipped spell that the player can change to another spell at the hub.
 
 **Open.** Decide the full roster, which weapons appear after later minibosses, and how stolen weapons fit into the weapon wheel.
+
+### Lightning Bolt
+
+**Confirmed.** Lightning Bolt is the spell unlocked by defeating the monastery's end-of-level boss.
+
+**Provisional hub upgrades.** Chain Lightning lets the bolt jump to additional enemies. Stun on hit lets it briefly disable an enemy it strikes.
 
 ## Regular progression
 

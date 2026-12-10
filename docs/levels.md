@@ -10,6 +10,8 @@ Use height to change how players enter, observe, and fight in a space. A balcony
 
 **Provisional.** Start in a cathedral or monastery. As the player goes deeper, visual changes reveal that the site is used for occult worship. The medieval architecture and later details share a visual language with the [sacrificial dagger](progression.md#weapon-roster), found in the transition area after the first miniboss.
 
+**Confirmed.** Defeating the monastery's end-of-level boss unlocks [Lightning Bolt](progression.md#lightning-bolt).
+
 ## Confirmed transition sequence
 
 A miniboss sits at the mid-level landmark. A boss caps the level. After the boss, the player enters the transition sequence at the start of the next level.
