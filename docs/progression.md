@@ -8,7 +8,7 @@
 
 **Confirmed.** The player starts with a basic pistol issued by the corporation. The first weapon they find is a sacrificial dagger in the transition area after the first miniboss. It combines medieval and occult design, works as a regular melee weapon, and unlocks [execution](#execution-and-replacement) when acquired.
 
-**Confirmed roster direction.** Include a large two-handed melee weapon. The sacrificial dagger fills the one-handed melee role and works with the [riot shield](combat.md#shield-compatibility).
+**Confirmed roster direction.** The sacrificial dagger fills the one-handed melee role and works with the [riot shield](combat.md#shield-compatibility). Its large two-handed form is a purchasable variant.
 
 **Provisional.** Include one equipped spell that the player can change to another spell at the hub.
 
@@ -16,17 +16,21 @@
 
 ### Themed weapon plan
 
-| Level | Unlocks | Status |
+| Level | Base weapon unlocks | Equipment unlocks |
 | --- | --- | --- |
-| Monastery | Sacrificial dagger and Lightning Bolt | Confirmed |
-| Cyberpunk | Shotgun and sniper rifle | Provisional |
-| Biopunk | Large two-handed melee weapon and a bio grenade launcher | Provisional |
-| Sci-fi | Rifle and a second weapon, either an energy gun or a railgun | Provisional |
-| Homeworld | [Usable gear](combat.md#usable-equipment) is a candidate reward | Provisional level and rewards |
+| 1. Monastery | Sacrificial dagger after the miniboss and Lightning Bolt after the end boss | |
+| 2. Sci-fi | Rifle | Grenades after the miniboss |
+| 3. Cyberpunk | Shotgun | Jump boots after the end boss |
+| 4. Biopunk | Bio grenade launcher, provisional | |
+| Homeworld, provisional finale | Railgun | |
 
-**Provisional roster size.** Keep the eight weapon unlocks assigned to the four core levels, plus the starting pistol. Consider grenades and a traversal tool as rewards in their own [equipment category](combat.md#usable-equipment).
+With the starting pistol, this is seven planned base weapons. [Usable equipment](combat.md#usable-equipment) sits outside the weapon wheel.
 
-**Open.** Decide the exact weapon designs, which future unlocks go after minibosses or bosses, and how stolen weapons fit into the weapon wheel.
+### Hub weapon variants
+
+**Confirmed.** All variants are purchased in the hub. The rifle has a sniper rifle variant. The sacrificial dagger has a large two-handed melee variant that cannot be paired with the shield. The shotgun has a one-handed sawn-off variant.
+
+**Open.** Decide whether variants share a wheel slot with their base weapon or get separate slots. The current plan gives seven regular slots if variants share slots, or ten if all three get their own. Placement within each level and how stolen weapons fit in the wheel also remain open.
 
 ### Lightning Bolt
 

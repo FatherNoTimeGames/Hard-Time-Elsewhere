@@ -17,15 +17,15 @@ Movement should feel smooth and quick in the spirit of Doom. Guns, a knife, and 
 
 ## Shield compatibility
 
-**Confirmed.** The sacrificial dagger is the shield-compatible melee weapon. The shield also pairs with compatible one-handed ranged weapons, including the starting pistol.
+**Confirmed.** The one-handed sacrificial dagger is the shield-compatible melee weapon. Its two-handed variant requires both hands. The shield also pairs with compatible one-handed ranged weapons, including the starting pistol.
 
 **Provisional.** The corporation issues a riot shield alongside the starter pistol.
 
 ## Usable equipment
 
-**Provisional.** Add throwable grenades and one traversal tool, each usable without selecting it from the weapon wheel. Jump boots and a wrist-mounted grappling hook are the traversal candidates.
+**Confirmed.** Throwable grenades and jump boots are usable outside the weapon wheel. See the [themed weapon plan](progression.md#themed-weapon-plan) for their unlock points.
 
-**Open.** Choose the traversal tool and decide where these items are found, how they are activated, and how uses recharge or replenish.
+**Open.** Decide how these items are activated and how their uses recharge or replenish.
 
 ## Detection and alert
 

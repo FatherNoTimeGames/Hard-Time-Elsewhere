@@ -11,9 +11,9 @@
 - Confirmed that hub upgrades persist and that returning to the hub ends the run. The hub lets players start a fresh run at a selected level via its post-boss entry. Enemies start at baseline power and grow stronger as rooms or encounters are cleared. [Persistent gear](progression.md#persistent-gear) · [Hub](levels.md#hub) · [Run scaling](levels.md#run-scaling)
 - Chose a basic pistol as the starting weapon and an occult sacrificial dagger as the first pickup. The dagger unlocks execution for use with any equipped weapon. [Weapon roster](progression.md#weapon-roster) · [Execution](progression.md#execution-and-replacement)
 - Chose Lightning Bolt as the monastery boss reward. Chain Lightning and stun on hit are proposed hub upgrades. [Lightning Bolt](progression.md#lightning-bolt)
-- Chose the dagger as the shield-compatible melee weapon. A starting riot shield and separate inputs for grenades and a traversal tool are provisional. [Shield and usable equipment](combat.md#shield-compatibility)
+- Chose the dagger as the shield-compatible melee weapon. The starter riot shield is provisional. Grenades and jump boots are confirmed outside the weapon wheel. [Shield and usable equipment](combat.md#shield-compatibility)
 - Established the corporate work-release salvager and the direction for the story reveal. [Premise](premise.md)
-- Weapon unlocks match their level's theme. The working roster maps eight unlocks to four core levels. The homeworld finale is tentative, with usable equipment as a possible reward. [Themed weapon plan](progression.md#themed-weapon-plan)
+- Set the core level order and placed grenade, jump-boot, and railgun unlocks. The rifle, dagger, and shotgun get hub-purchased variants. [Themed weapon plan](progression.md#themed-weapon-plan)
 - Confirmed that enemy damage, encounter makeup, and health scale during a run, with health growing more conservatively. Every clear advances scaling by one step, including bosses and minibosses. Clear-count thresholds change which enemy types can appear. [Run scaling](levels.md#run-scaling)
 - Confirmed that clearing every level unlocks random mode, with themes changing room by room. [Random mode](levels.md#random-mode)
 - Defined sightline stealth, assassination, and the consequences of a failed one-shot. [Combat and stealth](combat.md)
@@ -27,7 +27,7 @@
 - Other gear and passive persistence, weapon XP attribution on pickup, and the details of returning to the hub are open. [Progression](progression.md) · [Hub](levels.md#hub)
 - Explain how the salvager returns after dying. [Death and return](premise.md#death-and-return)
 - Stolen-slot count and XP details, execution availability, and first-pass combat values need decisions or tests. [Progression](progression.md) · [Combat](combat.md)
-- Stage ordering, the prototype sequence, and the 1.0 content boundary are open. [Levels](levels.md) · [Scope](scope.md)
+- Variant slot behavior, the prototype sequence, and the 1.0 content boundary are open. [Levels](levels.md) · [Scope](scope.md)
 
 ## Known issues
 
