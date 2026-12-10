@@ -40,7 +40,9 @@ The handcrafted mid-level hallway follows the miniboss. It is where the player f
 
 **Confirmed.** Enemies start at their baseline power at the beginning of every run, regardless of the selected starting level. Enemy power grows with the rooms or encounters cleared in the current run. Each clear advances scaling by one step, including boss and miniboss clears. A uniform clear count makes the difficulty curve easier to tune. Scale enemy damage, encounter makeup, and enemy health. Give health less emphasis so enemies stay quick to kill as tougher combinations and harder hits raise the pressure.
 
-**Open.** Decide what qualifies as a clear and how quickly each part of the difficulty curve grows.
+**Confirmed.** At set thresholds in the current run's clear count, change which enemy types can appear. Later thresholds bring in tougher enemy types and more complicated combinations.
+
+**Open.** Decide what qualifies as a clear, where the enemy roster thresholds fall, and how quickly each part of the difficulty curve grows.
 
 ## Hub
 
