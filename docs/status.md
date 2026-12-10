@@ -12,7 +12,7 @@
 - Chose a basic pistol as the starting weapon and an occult sacrificial dagger as the first pickup. The dagger unlocks execution for use with any equipped weapon. [Weapon roster](progression.md#weapon-roster) · [Execution](progression.md#execution-and-replacement)
 - Chose Lightning Bolt as the monastery boss reward. Chain Lightning and stun on hit are proposed hub upgrades. [Lightning Bolt](progression.md#lightning-bolt)
 - Established the corporate work-release salvager and the direction for the story reveal. [Premise](premise.md)
-- Chose themed levels, a hub, and a three-part stage transition. [Levels and hub](levels.md)
+- Weapon unlocks match their level's theme. The working roster maps eight unlocks to four core levels. A homeworld finale and its weapons are still in design. [Themed weapon plan](progression.md#themed-weapon-plan)
 - Confirmed that enemy damage, encounter makeup, and health scale during a run, with health growing more conservatively. Every clear advances scaling by one step, including bosses and minibosses. Clear-count thresholds change which enemy types can appear. [Run scaling](levels.md#run-scaling)
 - Confirmed that clearing every level unlocks random mode, with themes changing room by room. [Random mode](levels.md#random-mode)
 - Defined sightline stealth, assassination, and the consequences of a failed one-shot. [Combat and stealth](combat.md)

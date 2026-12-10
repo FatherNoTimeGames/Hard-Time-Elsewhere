@@ -2,7 +2,7 @@
 
 ## Confirmed structure
 
-Runs proceed through distinct levels, and the game has a hub. Each level has a dominant theme. Medieval, cyberpunk, science fiction, demonic, angelic, modern, and biopunk are candidate themes. A broad range lets level art, weapons, powers, and enemies draw from different genres. The release roster and order remain open.
+Runs proceed through distinct levels, and the game has a hub. Each level has a dominant theme. Medieval, cyberpunk, science fiction, demonic, angelic, modern, and biopunk are candidate themes. A broad range lets level art, weapons, powers, and enemies draw from different genres. The working plan is four core levels with [theme-matched weapon unlocks](progression.md#themed-weapon-plan). The monastery opens the game, with cyberpunk, biopunk, and sci-fi areas also planned. The order of those three remains open. An authoritarian homeworld level is a provisional finale.
 
 Use height to change how players enter, observe, and fight in a space. A balcony can support a sniper, let a knife player get around a patrol, and give either player a way to drop to another route. The same room can support the different approaches described in [combat and stealth](combat.md).
 

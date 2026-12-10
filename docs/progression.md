@@ -12,7 +12,21 @@
 
 **Provisional.** Include one equipped spell that the player can change to another spell at the hub.
 
-**Open.** Decide the full roster, which weapons appear after later minibosses, and how stolen weapons fit into the weapon wheel.
+**Confirmed.** Weapon unlocks fit the theme of the level that awards them.
+
+### Themed weapon plan
+
+| Level | Unlocks | Status |
+| --- | --- | --- |
+| Monastery | Sacrificial dagger and Lightning Bolt | Confirmed |
+| Cyberpunk | Shotgun and sniper rifle | Provisional |
+| Biopunk | Large two-handed melee weapon and a bio grenade launcher | Provisional |
+| Sci-fi | Rifle and a second weapon, either an energy gun or a railgun | Provisional |
+| Homeworld | Weapons inspired by the homeworld's authoritarian enforcement culture | Provisional level, open weapons |
+
+The four core levels account for eight weapon unlocks, plus the starting pistol. The existing [shield compatibility](combat.md#shield-compatibility) and one-handed melee direction still need a place in the final roster.
+
+**Open.** Decide the exact weapon designs, which future unlocks go after minibosses or bosses, and how stolen weapons fit into the weapon wheel.
 
 ### Lightning Bolt
 

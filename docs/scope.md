@@ -20,4 +20,4 @@ A complete solo-developed first-person roguelite built around fast combat, a via
 
 The release target includes [random mode](levels.md#random-mode) as a post-clear unlock. Account for mixed-theme room connections when designing the room library.
 
-The exact stage count, enemy and weapon counts, remaining gear persistence rules, and narrative presentation are open. A simulated sound system and the earlier genre directions are deferred. Additional themes stay optional until the room, encounter, and transition workload is proven. Review playtest findings and costs before revising the release target.
+The [working level plan](levels.md#confirmed-structure) has four core levels and a provisional homeworld finale. The exact release content, enemy and weapon counts, remaining gear persistence rules, and narrative presentation are open. A simulated sound system and the earlier genre directions are deferred. Additional themes stay optional until the room, encounter, and transition workload is proven. Review playtest findings and costs before revising the release target.
