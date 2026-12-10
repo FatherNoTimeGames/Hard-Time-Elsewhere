@@ -56,7 +56,7 @@ With the starting pistol, this is seven planned base weapons. [Usable equipment]
 
 **Confirmed.** Acquiring the sacrificial dagger unlocks execution as a separate ability. It works regardless of which weapon is equipped. The sequence takes over one of the player's arms. A maw-like transformation is the provisional visual direction.
 
-**Confirmed.** Use the single-target execution when the player wants a new power or has an empty slot. Activation pauses the game and shows what the target would grant, the resulting rank, and what equipped power would be replaced, if any. The player can confirm or cancel. Confirmation resumes play and starts the execution animation.
+**Confirmed.** A regular enemy with a power to steal is eligible for execution at full health. Use the single-target execution when the player wants a new power or has an empty slot. Full-health eligibility supports taking a useful power as an emergency move. Activation pauses the game and shows what the target would grant, the resulting rank, and what equipped power would be replaced, if any. The player can confirm or cancel. Confirmation resumes play and starts the execution animation.
 
 | Outgoing power | Incoming rank |
 | --- | --- |
@@ -68,7 +68,7 @@ With the starting pistol, this is seven planned base weapons. [Usable equipment]
 
 The swap costs one rank with a floor of Rank 1. The animation lock is cancelable until contact. Contact commits the kill and equips the new power with the stat improvements from its resulting rank. Canceling before contact preserves the current power, its upgrades, and any execution charge. Target choice and confirmation are where the player decides what to take. Replacement follows automatically at contact.
 
-**Provisional.** Keep the reward, resulting rank, and confirmation in one compact paused window. Test both a first steal and a Rank 5 swap during the same kind of busy fight. The player should be able to resume with their plan in mind. An execution charge or cooldown is a candidate limiter. Its source, availability, and target eligibility are open. Ordinary kills are currently intended to level the stolen powers.
+**Provisional.** Keep the reward, resulting rank, and confirmation in one compact paused window. Test both a first steal and a Rank 5 swap during the same kind of busy fight. The player should be able to resume with their plan in mind. A long cooldown that begins on contact and a full Rank 1 reset on a swap are proposed for the first test. Compare the reset with the one-rank swap rule above. Cooldown duration and execution rules for bosses and minibosses are open. Ordinary kills are currently intended to level the stolen powers.
 
 ## Activation on acquisition
 
