@@ -2,7 +2,7 @@
 
 - **Phase** Design and documentation
 - **Milestone** Initial design baseline
-- **Next task** Decide whether a replacement drops one rank or resets to Rank 1 for the first execution test. [Execution and replacement](progression.md#execution-and-replacement)
+- **Next task** Decide how execution becomes available again after a successful use. [Execution and replacement](progression.md#execution-and-replacement)
 
 ## Recent decisions
 
@@ -17,7 +17,7 @@
 - Confirmed that enemy damage, encounter makeup, and health scale during a run, with health growing more conservatively. Every clear advances scaling by one step, including bosses and minibosses. Clear-count thresholds change which enemy types can appear. [Run scaling](levels.md#run-scaling)
 - Confirmed that clearing every level unlocks random mode, with themes changing room by room. [Random mode](levels.md#random-mode)
 - Defined sightline stealth, assassination, and the consequences of a failed one-shot. [Combat and stealth](combat.md)
-- Chose function-changing milestones for weapon XP and signature effects with automatic stat ranks for stolen actives and passives. Regular enemies are eligible for execution at full health. The execution preview shows the resulting rank before the player confirms. [Progression and execution](progression.md)
+- Chose function-changing milestones for weapon XP and signature effects with automatic stat ranks for stolen actives and passives. Regular enemies are eligible for execution at full health. For the first test, a replacement power starts at Rank 1. The execution preview shows the resulting rank before the player confirms. [Progression and execution](progression.md)
 
 ## Open questions
 

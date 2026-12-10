@@ -58,17 +58,11 @@ With the starting pistol, this is seven planned base weapons. [Usable equipment]
 
 **Confirmed.** A regular enemy with a power to steal is eligible for execution at full health. Use the single-target execution when the player wants a new power or has an empty slot. Full-health eligibility supports taking a useful power as an emergency move. Activation pauses the game and shows what the target would grant, the resulting rank, and what equipped power would be replaced, if any. The player can confirm or cancel. Confirmation resumes play and starts the execution animation.
 
-| Outgoing power | Incoming rank |
-| --- | --- |
-| Empty slot | 1 |
-| Rank 1 or 2 | 1 |
-| Rank 3 | 2 |
-| Rank 4 | 3 |
-| Rank 5 | 4 |
+**Confirmed for the first execution test.** A newly stolen power starts at Rank 1, including when it replaces an upgraded power. This makes an emergency swap a meaningful sacrifice.
 
-The swap costs one rank with a floor of Rank 1. The animation lock is cancelable until contact. Contact commits the kill and equips the new power with the stat improvements from its resulting rank. Canceling before contact preserves the current power, its upgrades, and any execution charge. Target choice and confirmation are where the player decides what to take. Replacement follows automatically at contact.
+The animation lock is cancelable until contact. Contact commits the kill and equips the new power with the stat improvements from its resulting rank. Canceling before contact preserves the current power, its upgrades, and any execution charge. Target choice and confirmation are where the player decides what to take. Replacement follows automatically at contact.
 
-**Provisional.** Keep the reward, resulting rank, and confirmation in one compact paused window. Test both a first steal and a Rank 5 swap during the same kind of busy fight. The player should be able to resume with their plan in mind. A long cooldown that begins on contact and a full Rank 1 reset on a swap are proposed for the first test. Compare the reset with the one-rank swap rule above. Cooldown duration and execution rules for bosses and minibosses are open. Ordinary kills are currently intended to level the stolen powers.
+**Provisional.** Keep the reward, resulting rank, and confirmation in one compact paused window. Test both a first steal and a Rank 5 swap during the same kind of busy fight. The player should be able to resume with their plan in mind. A long cooldown that begins on contact is proposed for the first test. If the Rank 1 reset discourages deliberate swaps, test a one-rank drop with a floor of Rank 1 as the comparison. Cooldown duration and execution rules for bosses and minibosses are open. Ordinary kills are currently intended to level the stolen powers.
 
 ## Activation on acquisition
 
