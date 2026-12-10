@@ -2,9 +2,11 @@
 
 - **Phase** Design and documentation
 - **Milestone** Initial design baseline
-- **Next task** Set the arena layout and the two enemy powers for the first execution graybox. [Prototype candidates](scope.md#provisional-prototype-candidates)
+- **Next task** Choose what the area pulse does to nearby enemies in the first execution graybox. [First execution graybox](scope.md#first-execution-graybox)
 
 ## Recent decisions
+
+- Chose a two-floor arena with an open floor, an overlooking balcony, and stairs at both ends. The graybox tests a look-directed dash and area pulse. [First execution graybox](scope.md#first-execution-graybox)
 
 - Confirmed **Hard Time Elsewhere** as the working title of the surreal FPS roguelite. [Overview](../README.md) · [Early concepts and names](concept-history.md)
 - Confirmed permanent weapon pickups in mid-level transition areas, including when a miniboss is bypassed. Unlocked weapons are available through the wheel and have separate in-run XP gauges. [Weapon roster](progression.md#weapon-roster) · [Weapon switching](combat.md#weapon-switching)

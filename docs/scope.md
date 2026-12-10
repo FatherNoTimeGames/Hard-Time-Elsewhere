@@ -8,11 +8,22 @@ Design and documentation. The first playable sequence, engine setup, platforms, 
 
 | Candidate | One question | Smallest playable test | Evidence to expand |
 | --- | --- | --- | --- |
-| Execution under pressure | Does choosing an enemy's power create an interesting decision during a fast fight? | One graybox room, one basic gun, one active-power slot, and two enemies that grant different active powers. Test a full-health target, an empty slot, and a preset high-rank swap that resets the incoming power to Rank 1, with placeholder animation and menus. | Players choose different targets for understandable reasons, understand the rank loss, and resume combat with their plan in mind. Test cancellation before contact and the immediate area pulse. |
+| [Execution under pressure](#first-execution-graybox) | Does choosing an enemy's power create an interesting decision during a fast fight? | One graybox room, one basic gun, one active-power slot, and two enemies that grant different active powers. Test a full-health target, an empty slot, and a preset high-rank swap that resets the incoming power to Rank 1, with placeholder animation and menus. | Players choose different targets for understandable reasons, understand the rank loss, and resume combat with their plan in mind. Test cancellation before contact and the immediate area pulse. |
 | Vertical combat and stealth | Can the same space support both a deliberate knife approach and a fast firefight? | One two-height room with a knife, a rifle, simple patrols, and placeholder XP drops. Give the player a high route, a close approach, and room to move after an alert. | Players can predict which attacks stay quiet, use height for more than one tactic, and recover from detection. Rifle players can collect enough XP without repeatedly retracing the room. |
 | Level bleed | Does one playable crossing make two distinct themes feel connected? | One room in the outgoing theme, one blended hall, and one room in the incoming theme. Reuse room geometry and give the player one earlier power they can try across the crossing. | Players notice the shift with little or no explanation, recognize what changed, and still read routes and threats at combat speed. |
 
-These are independent test targets. Choose one first, agree on what can be grayboxed, and use the findings to justify the next investment.
+Use findings from each test to decide where to expand.
+
+## First execution graybox
+
+**Confirmed layout.** One room with an open ground floor and a second-floor balcony overlooking it. The entrance and exit are on opposite sides of the ground floor. A stairwell near each door connects to the balcony.
+
+**Confirmed powers.**
+
+- **Dash.** Move in the player's look direction. While airborne, the direction includes looking up or down. For the first test, use the horizontal look direction while grounded.
+- **Area pulse.** Affect nearby enemies around the player. Test the immediate cast on acquisition using the [existing acquisition rule](progression.md#activation-on-acquisition).
+
+**Open.** Decide whether the pulse deals damage, stuns, or does both, and which enemy behaviors make the two powers worth choosing between.
 
 ## Provisional 1.0 target
 
