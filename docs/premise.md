@@ -13,6 +13,10 @@ The worlds have room for wildly different genres, weapons, powers, and enemies. 
 - If the homeworld appears, Judge Dredd is a reference for its authoritarian tone. Intake forms, company terminals, automated instructions, or cheerful work-release branding could establish it with little dialogue.
 - The character's voice and how much of the homeworld appears are open. Environmental details and short lines are enough to start testing the tone.
 
+## Death and return
+
+**Open.** Explain how the salvager can come back after dying. The explanation needs to fit the run loop and make sense throughout the story.
+
 ## Story arc
 
 <details>

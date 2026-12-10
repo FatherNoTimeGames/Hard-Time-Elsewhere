@@ -2,11 +2,12 @@
 
 - **Phase** Design and documentation
 - **Milestone** Initial design baseline
-- **Next task** Decide which weapons, gear, and passives persist between runs, then use that to settle when the player visits the hub. [Persistent gear](progression.md#persistent-gear) · [Hub](levels.md#hub)
+- **Next task** Decide how unlocked weapons are available in each run and which other gear or passives persist. Then settle when the player visits the hub. [Weapon roster](progression.md#weapon-roster) · [Persistent gear](progression.md#persistent-gear) · [Hub](levels.md#hub)
 
 ## Recent decisions
 
-- Set the working project name to **Hard Time Elsewhere** and framed it as a surreal FPS roguelite. [Premise](premise.md) · [Early concepts and names](concept-history.md)
+- Confirmed **Hard Time Elsewhere** as the working title of the surreal FPS roguelite. [Overview](../README.md) · [Early concepts and names](concept-history.md)
+- Chose a fixed roster of weapons with distinct base functions, XP-driven upgrades during runs, and major weapon upgrades unlocked with hub currency. [Progression](progression.md)
 - Established the corporate work-release salvager and the direction for the story reveal. [Premise](premise.md)
 - Chose themed levels, a hub, and a three-part stage transition. [Levels and hub](levels.md)
 - Defined sightline stealth, assassination, and the consequences of a failed one-shot. [Combat and stealth](combat.md)
@@ -14,7 +15,8 @@
 
 ## Open questions
 
-- Persistent gear and hub access are the next linked decisions.
+- Starting weapon access, which other gear and passives persist, and hub access are the next linked decisions. [Progression](progression.md) · [Hub](levels.md#hub)
+- Explain how the salvager returns after dying. [Death and return](premise.md#death-and-return)
 - Stolen-slot count and XP details, execution availability, and first-pass combat values need decisions or tests. [Progression](progression.md) · [Combat](combat.md)
 - Stage ordering, the prototype sequence, and the 1.0 content boundary are open. [Levels](levels.md) · [Scope](scope.md)
 

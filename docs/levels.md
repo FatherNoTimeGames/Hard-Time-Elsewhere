@@ -24,8 +24,8 @@ A monastery could open into a machine complex. In the connecting shaft, bell rop
 
 ## Hub
 
-**Confirmed.** The game includes a hub.
+**Confirmed.** The game includes a hub, where players can spend currency to [unlock major weapon upgrades](progression.md#persistent-gear).
 
-**Open.** Decide whether the hub is a base between runs, a place the player can visit during runs, or both. Settle [persistent gear](progression.md#persistent-gear) first so the hub has a clear purpose. A between-run hub would give the player a stable place to start and return to. Mid-run access could support resupply or gear changes, depending on how gear works.
+**Open.** Decide whether the hub is a base between runs, a place the player can visit during runs, or both. Settle the remaining gear and loadout rules first. A between-run hub would give the player a stable place to start and return to. Mid-run access could support resupply or gear changes, depending on how gear works.
 
 **Provisional.** A corporate staging bay could serve as a familiar anchor. Its role over the course of the game depends on the [story arc](premise.md#story-arc) and gear decisions.

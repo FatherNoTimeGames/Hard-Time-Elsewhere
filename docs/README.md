@@ -7,7 +7,7 @@ Start with [project status](status.md) when resuming. This folder is the source 
 | [Project status](status.md) | Phase, milestone, recent decisions, open questions, and next work |
 | [Premise and world](premise.md) | Player role, tone, and story beats. Contains a marked story spoiler. |
 | [Combat and stealth](combat.md) | Movement, weapons, detection, and assassination |
-| [Progression and execution](progression.md) | Pickups, ranks, stolen powers, and gear persistence |
+| [Progression and execution](progression.md) | Weapon roster, pickups, ranks, stolen powers, and gear persistence |
 | [Levels and hub](levels.md) | Run structure, theme transitions, and hub access |
 | [Prototype and release targets](scope.md) | Proposed prototype questions, success criteria, and 1.0 boundaries |
 | [Concept history](concept-history.md) | Earlier directions, design references, and working titles |

@@ -1,8 +1,14 @@
 # Progression and execution
 
+## Weapon roster
+
+**Confirmed.** The regular arsenal is a fixed roster of weapons that unlock as the player progresses through the game. Each weapon has a distinct base function. The Doom reference is an arsenal whose weapons have different combat roles as soon as they become available.
+
+**Open.** Decide the roster size, the milestones for individual unlocks, and which unlocked weapons are available at the start of a run or become available during it.
+
 ## Regular progression
 
-**Confirmed.** Offer regular weapon and power-up choices throughout a run. Weapons and ordinary passives gain ranks through XP pickups and have more ranks than stolen powers. Their upgrades are mostly stat changes, such as reload speed, damage, or shield strength. Favor enemy-dropped pickups over browsing equipment loot. This keeps the reward loop close to combat and movement.
+**Confirmed.** Keep XP-driven upgrade choices during a run. Regular weapons and ordinary passives gain ranks through XP pickups and have more ranks than stolen powers. These upgrades mostly affect stats such as reload speed, damage, or shield strength. Favor enemy-dropped pickups over browsing equipment loot. This keeps the reward loop close to combat and movement.
 
 **Provisional.** XP, ammo, and occasional health are candidates for enemy drops. Test a generous XP pickup range so rifle players can fight across differences in elevation without making a trip after every kill. Exact drop rules, rank counts, and upgrade pacing are open.
 
@@ -38,4 +44,6 @@ The free activation can buy space during the finish animation and make a situati
 
 ## Persistent gear
 
-**Open.** Decide which weapons, gear, and passives can persist between runs, how they are acquired or equipped, and which gains last only for the current run. Also resolve whether individual stolen powers or their slot progression reset at the end of a run. This decision comes before choosing when the player can access [the hub](levels.md#hub).
+**Confirmed.** Spend currency in the [hub](levels.md#hub) to unlock more substantial upgrades for regular weapons, including changes to how a weapon functions. These unlocks are part of progression across runs. [Regular progression](#regular-progression) defines the XP choices made during a run.
+
+**Open.** Decide how players earn currency, whether a purchased upgrade is always active or selected as part of a loadout, and which gear and ordinary passives carry between runs. Whether stolen powers and their slot progression reset after a run is also open. These choices inform when the hub is accessible.
