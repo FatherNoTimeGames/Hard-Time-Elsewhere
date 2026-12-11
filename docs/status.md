@@ -15,7 +15,7 @@
 - Chose Lightning Bolt as the monastery boss reward. Chain Lightning and stun on hit are proposed hub upgrades. [Lightning Bolt](progression.md#lightning-bolt)
 - Chose the dagger as the shield-compatible melee weapon. The starter riot shield is provisional. Grenades and jump boots are confirmed outside the weapon wheel. [Shield and usable equipment](combat.md#shield-compatibility)
 - Established the corporate work-release salvager and the direction for the story reveal. [Premise](premise.md)
-- Set the companion drone's voice as friendly and direct, with situational warnings and corporate gaslighting. Menu projection is provisional. [Companion drone](premise.md#companion-drone)
+- Set the companion drone's voice as warm and direct. It gives situational warnings and cites company policy to rewrite what just happened. Menu projection is provisional. [Companion drone](premise.md#companion-drone)
 - Refined the hub into an open-looking observatory deck, with worn industrial machinery and ceremonially operated equipment. [Hub visual direction](levels.md#hub-visual-direction) · [Hub stations](levels.md#hub-stations)
 - Chose a parallax surface distortion for the cathedral's first art test. [Opening level concept](levels.md#opening-level-concept)
 - Set the core level order and placed grenade, jump-boot, and railgun unlocks. The rifle, dagger, and shotgun get hub-purchased variants. [Themed weapon plan](progression.md#themed-weapon-plan)

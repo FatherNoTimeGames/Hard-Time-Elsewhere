@@ -15,14 +15,14 @@ The worlds have room for wildly different genres, weapons, powers, and enemies. 
 
 ## Companion drone
 
-**Confirmed voice direction.** The corporation issues a personable AI drone alongside the salvager. It is designed to keep morale up, emphasize the benefits of assignments, and downplay the danger. The delivery stays friendly and direct. It tells the salvager what they supposedly saw, felt, or agreed to, and treats their alarm as a mistake when it conflicts with the corporate account. Keep practical warnings clear enough to act on and let the drone distort the interpretation of events. The *Boltgun* servitor's hazard commentary is the reference for the timing of the jokes.
+**Confirmed voice direction.** The corporation issues a personable AI drone alongside the salvager. It is designed to keep morale up, emphasize the benefits of assignments, and downplay the danger. The delivery stays warm, familiar, and direct. The drone cites company policy as the deciding authority on what the salvager supposedly saw, felt, or agreed to. It treats any correction as a personal favor. Keep practical warnings clear enough to act on and let the drone distort the interpretation of events. The *Boltgun* servitor's hazard commentary is the reference for the timing of the jokes.
 
 **Provisional interface direction.** The drone can project most in-world menus, including the [Execution preview](progression.md#execution-and-replacement), weapon wheel, upgrade choices, and menus at [hub stations](levels.md#hub-stations). Use the standard interface for the system and pause menus.
 
 **Sample lines for tone.**
 
-- Catwalk. “Use the handrail. The walkway is within tolerance. Your sense of danger is the part we’re recalibrating.”
-- A room visibly shifts. “The door was always there. I’ve corrected your recollection in the expedition log.”
+- Catwalk. “Hey, grab the rail for me. Company policy says this crossing is safe. I’ll put you down as excited.”
+- A room visibly shifts. “I saw it too. Company policy says the door was always there. I’ve fixed the log for us.”
 
 ## Death and return
 
