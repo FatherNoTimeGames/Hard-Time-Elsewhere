@@ -10,6 +10,10 @@ Use height to change how players enter, observe, and fight in a space. A balcony
 
 **Provisional.** Start in a cathedral or monastery. As the player goes deeper, visual changes reveal that the site is used for occult worship. The medieval architecture and later details share a visual language with the [sacrificial dagger](progression.md#weapon-roster), found in the transition area after the first miniboss.
 
+**Confirmed for the first art test.** Try a masked parallax effect inspired by *Boltgun*. Bright pink, violet, and blue patterns should appear to have depth below solid stone, shifting as the player walks past. Begin with a small patch on the approach to the sacrificial dagger, where signs of the cathedral's occult worship start to show. Use the player crossing the patch as a readability check.
+
+**Open.** Tune how the distortion grows through the level and whether it reacts to the dagger.
+
 **Confirmed.** Defeating the monastery's end-of-level boss unlocks [Lightning Bolt](progression.md#lightning-bolt).
 
 ## Confirmed transition sequence
@@ -74,9 +78,9 @@ A monastery could open into a machine complex. In the connecting shaft, bell rop
 
 ### Hub visual direction
 
-**Confirmed.** Give the hub the feel of an orbital observatory, with recognizable machinery and materials from the homeworld set against open, star-filled space. The architecture, lighting, and uninterrupted star field create the impression of an artificial place. Use physical fixtures and controls throughout.
+**Confirmed art direction.** Build the hub around an open-looking observatory deck. Place physical stations around the floor and use a boundary wall roughly half the player's height. Above the wall, the view opens onto stars. Use *KIBORG* as a reference for worn industrial machinery and the Adeptus Mechanicus for the ceremonial character of the equipment. Keep the travel machine and the stations grounded in physical hardware.
 
-**Provisional.** A large viewing aperture can frame the stars behind the travel machine. The hub's relationship to the salvager's suspicions is covered in the [story arc](premise.md#story-arc).
+**Provisional.** A distant galaxy or distortion could interrupt the star field. The distortion can echo the [cathedral surface effect](#opening-level-concept). Communicate the connection through the environment. The implications are covered in the [story arc](premise.md#story-arc).
 
 ### Hub stations
 

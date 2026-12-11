@@ -26,6 +26,8 @@ The worlds have room for wildly different genres, weapons, powers, and enemies. 
 
 **Confirmed world state.** The character's voyages and experiences are real. The [hub's visual design](levels.md#hub-visual-direction) can raise the possibility of a simulation. After communication is lost, the salvager may voice that suspicion as a way of making sense of what they are experiencing.
 
+**Provisional reveal.** The corporation has been drawing on the same entity the cathedral's occult worship is connected to in order to power its interdimensional travel machine. The player can piece that together gradually through the cathedral and travel machine's shared visual effects. The timing and extent of the reveal are open.
+
 The emotional turn is the desire for familiarity. Even with a chance to become a free-roaming adventurer in the spirit of Space Dandy, the character is alone in places they barely understand. Home remains the place they recognize, even though they are a prisoner there.
 
 **Open.** The cause of the disruption, the exact milestone that triggers it, and the corporation's role afterward are undecided. See [the hub discussion](levels.md#hub) for a proposed way to make the change tangible.

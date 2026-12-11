@@ -82,9 +82,9 @@ Visual references for the [monastery slice](scope.md#first-execution-graybox), t
 
 ## Hub references
 
-Use these references for the physical machinery and stations in the [hub plan](levels.md#hub-stations).
+Use these references for the physical machinery in the [hub plan](levels.md#hub-stations). The current [hub visual direction](levels.md#hub-visual-direction) draws on *KIBORG* and the Adeptus Mechanicus.
 
-### Judge Dredd as theme inspiration
+### Earlier industrial reference from Dredd
 
 Andrew Lawson's *Dredd* (2012) production breakdown shows the Peach Trees atrium, the exterior megablock, and its lockdown shutters. Study the weight of the architecture, the repetition of structural bays, and how closures become part of the building's silhouette. For the hub, apply that language to thick frames, recessed hardware, blunt equipment labels, and fixtures that look institutionally issued. Keep the designs, symbols, and markings original. [Andrew Lawson's Dredd production breakdown](https://andrewlawson3d.blogspot.com/p/blog-page_3079.html)
 
@@ -101,9 +101,9 @@ Andrew Lawson's *Dredd* (2012) production breakdown shows the Peach Trees atrium
 
 [![Astronaut beside a window in the International Space Station Cupola](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/ISS-68_NASA_astronaut_Josh_Cassada_peers_through_a_window_in_the_cupola.jpg/960px-ISS-68_NASA_astronaut_Josh_Cassada_peers_through_a_window_in_the_cupola.jpg)](https://commons.wikimedia.org/wiki/File:ISS-68_NASA_astronaut_Josh_Cassada_peers_through_a_window_in_the_cupola.jpg)
 
-**Study.** Study the thick frames and the way the view from the Cupola becomes the room's focus. Give the hub one large aperture onto the stars and let the framing establish the scale.
+**Study.** Study the thick frames and the way the view from the Cupola becomes the room's focus. For the open deck, adapt the physical structure at the edge to a low boundary and use the star field to establish the scale.
 
-**Pieces.** Observation window bay, frame mullion, deep sill, and a perimeter floor segment.
+**Pieces.** Low perimeter wall, deck edge, and a perimeter floor segment.
 
 **Image credit.** [NASA / Nicole Mann](https://commons.wikimedia.org/wiki/File:ISS-68_NASA_astronaut_Josh_Cassada_peers_through_a_window_in_the_cupola.jpg), U.S. public domain.
 
