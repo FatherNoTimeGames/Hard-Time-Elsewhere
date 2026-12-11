@@ -72,4 +72,8 @@ A monastery could open into a machine complex. In the connecting shaft, bell rop
 
 **Open.** Decide which situations block return, what can interrupt the animation, and how to present run completion and the starting-level choices. Tune the return duration in play.
 
-**Provisional.** A corporate staging bay could serve as a familiar anchor. Its role over the course of the game depends on the [story arc](premise.md#story-arc) and gear decisions.
+### Hub visual direction
+
+**Confirmed.** Mix recognizable architecture and fixtures from the homeworld with open, star-filled space. The familiar pieces should feel slightly artificial in that setting, enough to invite the idea of a simulated space. The architecture, lighting, and uninterrupted star field should create that impression on their own. Keep signs and controls grounded in physical objects.
+
+**Provisional.** A work-release intake room or corporate staging bay could provide the familiar architecture. A lit doorway at the end of the room could open directly onto a platform against the stars. The hub's relationship to the character's suspicions is covered in the [story arc](premise.md#story-arc).

@@ -24,6 +24,8 @@ The worlds have room for wildly different genres, weapons, powers, and enemies. 
 
 **Confirmed.** The salvager unexpectedly loses contact mid-game and finds themself stranded. Their main goal changes from exploration to getting home. A normal expedition routine should first establish what contact with home feels like, so the player feels the disruption when it disappears.
 
+**Confirmed world state.** The character's voyages and experiences are real. The [hub's visual design](levels.md#hub-visual-direction) can raise the possibility of a simulation. After communication is lost, the salvager may voice that suspicion as a way of making sense of what they are experiencing.
+
 The emotional turn is the desire for familiarity. Even with a chance to become a free-roaming adventurer in the spirit of Space Dandy, the character is alone in places they barely understand. Home remains the place they recognize, even though they are a prisoner there.
 
 **Open.** The cause of the disruption, the exact milestone that triggers it, and the corporation's role afterward are undecided. See [the hub discussion](levels.md#hub) for a proposed way to make the change tangible.
