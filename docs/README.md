@@ -11,6 +11,7 @@ Start with [project status](status.md) when resuming. This folder is the source 
 | [Levels and hub](levels.md) | Run structure, theme transitions, and hub access |
 | [Prototype and release targets](scope.md) | Proposed prototype questions, success criteria, and 1.0 boundaries |
 | [Environment reference library](environment-references.md) | Image references and modular art notes for the monastery slice and hub |
+| [Character reference library](character-references.md) | Salvager workwear, harness, first-person hardware, and intake details |
 | [Concept history](concept-history.md) | Earlier directions, design references, and working titles |
 
 **Confirmed** means agreed design. **Provisional** means a proposed rule or test target. **Open** means a decision is still needed. **Deferred** means the current design phase sets the idea aside.

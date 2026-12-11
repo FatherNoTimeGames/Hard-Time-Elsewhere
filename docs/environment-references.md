@@ -1,5 +1,7 @@
 # Environment reference library
 
+See the [character reference library](character-references.md) for the salvager's outfit and first-person equipment.
+
 Visual references for the [monastery slice](scope.md#first-execution-graybox), the [level transition](levels.md#confirmed-transition-sequence), and the [orbital-observatory hub](#hub-references). Images link to their sources. Use them to study form, lighting, and staging for original game art.
 
 | If you are making… | Start here |
