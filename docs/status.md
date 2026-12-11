@@ -15,7 +15,7 @@
 - Chose Lightning Bolt as the monastery boss reward. Chain Lightning and stun on hit are proposed hub upgrades. [Lightning Bolt](progression.md#lightning-bolt)
 - Chose the dagger as the shield-compatible melee weapon. The starter riot shield is provisional. Grenades and jump boots are confirmed outside the weapon wheel. [Shield and usable equipment](combat.md#shield-compatibility)
 - Established the corporate work-release salvager and the direction for the story reveal. [Premise](premise.md)
-- Chose an orbital-observatory feel for the hub. The travel machine selects and starts runs, a fabricator handles weapon upgrades and variants, and a medical stasis tank is part of the space. [Hub stations](levels.md#hub-stations)
+- Chose an orbital-observatory hub with a travel machine, weapon fabricator, medical stasis tank, and encyclopedia terminal. An armory for armor, clothing, and weapons is provisional. [Hub stations](levels.md#hub-stations)
 - Set the core level order and placed grenade, jump-boot, and railgun unlocks. The rifle, dagger, and shotgun get hub-purchased variants. [Themed weapon plan](progression.md#themed-weapon-plan)
 - Confirmed that enemy damage, encounter makeup, and health scale during a run, with health growing more conservatively. Every clear advances scaling by one step, including bosses and minibosses. Clear-count thresholds change which enemy types can appear. [Run scaling](levels.md#run-scaling)
 - Confirmed that clearing every level unlocks random mode, with themes changing room by room. [Random mode](levels.md#random-mode)

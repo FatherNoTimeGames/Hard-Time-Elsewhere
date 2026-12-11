@@ -85,3 +85,7 @@ A monastery could open into a machine complex. In the connecting shaft, bell rop
 | **Interdimensional travel machine** | The physical doorway where the player selects a destination and starts a run. |
 | **Weapon fabricator** | A 3D-printer-like machine for purchasing and applying weapon upgrades, mods, and variants. See [persistent gear](progression.md#persistent-gear) for upgrade rules. |
 | **Medical stasis tank** | Medical equipment with a distinct silhouette. Its gameplay and story role remain open. |
+| **Encyclopedia terminal** | Opens an in-game reference screen where the player can look up documentation. |
+| **Armory (provisional)** | A space for armor, clothing, and weapons. If the game adds character selection, classes, loadouts, or skins, access them here. |
+
+**Open.** Decide what the encyclopedia covers and how entries become available. The armory's equipment rules and any character, class, loadout, or skin systems are open.
