@@ -10,7 +10,7 @@ Start with [project status](status.md) when resuming. This folder is the source 
 | [Progression and execution](progression.md) | Weapon roster, pickups, ranks, stolen powers, and gear persistence |
 | [Levels and hub](levels.md) | Run structure, theme transitions, and hub access |
 | [Prototype and release targets](scope.md) | Proposed prototype questions, success criteria, and 1.0 boundaries |
-| [Environment reference library](environment-references.md) | Image references and modular art notes for the first slice |
+| [Environment reference library](environment-references.md) | Image references and modular art notes for the monastery slice and hub |
 | [Concept history](concept-history.md) | Earlier directions, design references, and working titles |
 
 **Confirmed** means agreed design. **Provisional** means a proposed rule or test target. **Open** means a decision is still needed. **Deferred** means the current design phase sets the idea aside.

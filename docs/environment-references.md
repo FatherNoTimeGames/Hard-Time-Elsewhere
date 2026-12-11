@@ -1,6 +1,6 @@
 # Environment reference library
 
-Visual references for the proposed monastery slice, organized around the [first execution graybox](scope.md#first-execution-graybox) and [level transition](levels.md#confirmed-transition-sequence). Each image links to its original source. The reference photos inform original game art.
+Visual references for the [monastery slice](scope.md#first-execution-graybox), the [level transition](levels.md#confirmed-transition-sequence), and the [orbital-observatory hub](#hub-references). Each embedded photo links to its original source. The references inform original game art.
 
 | If you are making… | Start here |
 | --- | --- |
@@ -79,3 +79,80 @@ Visual references for the proposed monastery slice, organized around the [first 
 **Pieces.** Metal wall bay, floor panel, conduit bundle, and strip light.
 
 **Image credit.** [Juhanson](https://commons.wikimedia.org/wiki/File:Inside_the_CERN_LHC_tunnel.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+## Hub references
+
+Use these references for the physical machinery and stations in the [hub plan](levels.md#hub-stations).
+
+### Judge Dredd as theme inspiration
+
+Andrew Lawson's *Dredd* (2012) production breakdown shows the Peach Trees atrium, the exterior megablock, and its lockdown shutters. Study the weight of the architecture, the repetition of structural bays, and how closures become part of the building's silhouette. For the hub, apply that language to thick frames, recessed hardware, blunt equipment labels, and fixtures that look institutionally issued. Keep the designs, symbols, and markings original. [Andrew Lawson's Dredd production breakdown](https://andrewlawson3d.blogspot.com/p/blog-page_3079.html)
+
+| If you are making… | Start here |
+| --- | --- |
+| The room's main view | [Observatory and star field](#observatory-and-star-field) |
+| The doorway and destination controls | [Interdimensional travel machine](#interdimensional-travel-machine) |
+| The upgrade and variant station | [Weapon fabricator](#weapon-fabricator) |
+| The treatment bay | [Medical stasis tank](#medical-stasis-tank) |
+| The in-game documentation screen | [Encyclopedia terminal](#encyclopedia-terminal) |
+| Armor, clothing, or weapon storage | [Armory and gear storage](#armory-and-gear-storage) |
+
+### Observatory and star field
+
+[![Astronaut beside a window in the International Space Station Cupola](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/ISS-68_NASA_astronaut_Josh_Cassada_peers_through_a_window_in_the_cupola.jpg/960px-ISS-68_NASA_astronaut_Josh_Cassada_peers_through_a_window_in_the_cupola.jpg)](https://commons.wikimedia.org/wiki/File:ISS-68_NASA_astronaut_Josh_Cassada_peers_through_a_window_in_the_cupola.jpg)
+
+**Study.** Study the thick frames and the way the view from the Cupola becomes the room's focus. Give the hub one large aperture onto the stars and let the framing establish the scale.
+
+**Pieces.** Observation window bay, frame mullion, deep sill, and a perimeter floor segment.
+
+**Image credit.** [NASA / Nicole Mann](https://commons.wikimedia.org/wiki/File:ISS-68_NASA_astronaut_Josh_Cassada_peers_through_a_window_in_the_cupola.jpg), U.S. public domain.
+
+### Interdimensional travel machine
+
+[![CERN ATLAS detector endcap and toroid machinery](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/CERN_toroid_magnets_and_endcap.jpg/500px-CERN_toroid_magnets_and_endcap.jpg)](https://commons.wikimedia.org/wiki/File:CERN_toroid_magnets_and_endcap.jpg)
+
+**Study.** Study how the radial hardware gives the machine a strong center. In the hub, put a walkable opening at that center and a physical destination selector off to the side.
+
+**Pieces.** Gate frame, repeatable radial housing, cable junction, threshold plate, and selector pedestal.
+
+**Image credit.** [marco formento](https://commons.wikimedia.org/wiki/File:CERN_toroid_magnets_and_endcap.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+
+### Weapon fabricator
+
+[![Enclosed MakerBot Replicator Z18 3D printer](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/MakerBot_Replicator_Z18_3D-printer.jpg/960px-MakerBot_Replicator_Z18_3D-printer.jpg)](https://commons.wikimedia.org/wiki/File:MakerBot_Replicator_Z18_3D-printer.jpg)
+
+**Study.** Study the enclosed build chamber, access door, and small control area. Scale the opening to frame one weapon on a tray so the purpose reads from across the hub.
+
+**Pieces.** Enclosure, glazed door, print gantry, part tray, and control panel.
+
+**Image credit.** [Creative Tools](https://commons.wikimedia.org/wiki/File:MakerBot_Replicator_Z18_3D-printer.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+### Medical stasis tank
+
+[![Single-person hyperbaric chamber with a transparent section](https://upload.wikimedia.org/wikipedia/commons/e/e4/Hyperbaric_oxygen_therapy_1_person_chamber.jpg)](https://commons.wikimedia.org/wiki/File:Hyperbaric_oxygen_therapy_1_person_chamber.jpg)
+
+**Study.** Use the clear shell, solid end fittings, and person-sized bed as the visual starting point. The body silhouette and a quiet task light make the tank read as medical equipment.
+
+**Pieces.** Transparent shell, endcap, support cradle, sliding bed, and side panel.
+
+**Image credit.** [Mark.murphy](https://commons.wikimedia.org/wiki/File:Hyperbaric_oxygen_therapy_1_person_chamber.jpg), public domain dedication.
+
+### Encyclopedia terminal
+
+[![DEC VT100 terminal with a thick monitor housing and separate keyboard](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/DEC_VT100_terminal.jpg/960px-DEC_VT100_terminal.jpg)](https://commons.wikimedia.org/wiki/File:DEC_VT100_terminal.jpg)
+
+**Study.** Study the deep screen housing and physical keys. Recast it as a records terminal with a dark recessed display, readable labels, and a standing-height mount.
+
+**Pieces.** Screen housing, console stand, keypad, and records label plate.
+
+**Image credit.** [Jason Scott](https://commons.wikimedia.org/wiki/File:DEC_VT100_terminal.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+### Armory and gear storage
+
+[![A spacesuit set up in the International Space Station Quest airlock](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/A_spacesuit_is_configured_inside_the_Quest_airlock_for_an_upcoming_spacewalk_%28iss075e0250272%29.jpg/500px-A_spacesuit_is_configured_inside_the_Quest_airlock_for_an_upcoming_spacewalk_%28iss075e0250272%29.jpg)](https://commons.wikimedia.org/wiki/File:A_spacesuit_is_configured_inside_the_Quest_airlock_for_an_upcoming_spacewalk_%28iss075e0250272%29.jpg)
+
+**Study.** Study the utilitarian layout and how an upright suit takes up a bay. A repeatable bay could hold armor, clothing, or equipment, depending on what the armory eventually supports.
+
+**Pieces.** Gear bay, upright suit mount, drawer insert, weapon rail, and a numbered door or label plate.
+
+**Image credit.** [NASA Johnson Space Center](https://commons.wikimedia.org/wiki/File:A_spacesuit_is_configured_inside_the_Quest_airlock_for_an_upcoming_spacewalk_%28iss075e0250272%29.jpg), U.S. public domain.
