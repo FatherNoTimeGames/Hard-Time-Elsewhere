@@ -68,12 +68,20 @@ A monastery could open into a machine complex. In the connecting shaft, bell rop
 
 **Confirmed.** The player can initiate a return to the hub at most times, including during a run. Returning takes a relatively long animation so it is a poor escape option in active combat. Completing the return ends the current run. The return should feel like a natural conclusion to the expedition.
 
-**Confirmed.** The hub lets the player choose which level to start a fresh run on. For levels with a predecessor, select the post-boss transition room that leads into the chosen level. Enemy power follows the [fresh-run baseline](#run-scaling) from that entry point.
+**Confirmed.** The interdimensional travel machine serves as the hub's doorway, level selector, and launch point for fresh runs. For levels with a predecessor, select the post-boss transition room that leads into the chosen level. Enemy power follows the [fresh-run baseline](#run-scaling) from that entry point.
 
 **Open.** Decide which situations block return, what can interrupt the animation, and how to present run completion and the starting-level choices. Tune the return duration in play.
 
 ### Hub visual direction
 
-**Confirmed.** Mix recognizable architecture and fixtures from the homeworld with open, star-filled space. The familiar pieces should feel slightly artificial in that setting, enough to invite the idea of a simulated space. The architecture, lighting, and uninterrupted star field should create that impression on their own. Keep signs and controls grounded in physical objects.
+**Confirmed.** Give the hub the feel of an orbital observatory, with recognizable machinery and materials from the homeworld set against open, star-filled space. The architecture, lighting, and uninterrupted star field create the impression of an artificial place. Use physical fixtures and controls throughout.
 
-**Provisional.** A work-release intake room or corporate staging bay could provide the familiar architecture. A lit doorway at the end of the room could open directly onto a platform against the stars. The hub's relationship to the character's suspicions is covered in the [story arc](premise.md#story-arc).
+**Provisional.** A large viewing aperture can frame the stars behind the travel machine. The hub's relationship to the salvager's suspicions is covered in the [story arc](premise.md#story-arc).
+
+### Hub stations
+
+| Station | Role |
+| --- | --- |
+| **Interdimensional travel machine** | The physical doorway where the player selects a destination and starts a run. |
+| **Weapon fabricator** | A 3D-printer-like machine for purchasing and applying weapon upgrades, mods, and variants. See [persistent gear](progression.md#persistent-gear) for upgrade rules. |
+| **Medical stasis tank** | Medical equipment with a distinct silhouette. Its gameplay and story role remain open. |
