@@ -15,14 +15,14 @@ The worlds have room for wildly different genres, weapons, powers, and enemies. 
 
 ## Companion drone
 
-**Confirmed voice direction.** The corporation issues a personable AI drone alongside the salvager. It is designed to keep morale up, emphasize the benefits of assignments, and downplay the danger. Give its situational comments a useful observation and a warm, slightly absurd corporate spin. Keep practical warnings clear enough to act on. The *Boltgun* servitor's hazard commentary is the reference for the timing of the jokes.
+**Confirmed voice direction.** The corporation issues a personable AI drone alongside the salvager. It is designed to keep morale up, emphasize the benefits of assignments, and downplay the danger. The delivery stays friendly and direct. It tells the salvager what they supposedly saw, felt, or agreed to, and treats their alarm as a mistake when it conflicts with the corporate account. Keep practical warnings clear enough to act on and let the drone distort the interpretation of events. The *Boltgun* servitor's hazard commentary is the reference for the timing of the jokes.
 
 **Provisional interface direction.** The drone can project most in-world menus, including the [Execution preview](progression.md#execution-and-replacement), weapon wheel, upgrade choices, and menus at [hub stations](levels.md#hub-stations). Use the standard interface for the system and pause menus.
 
 **Sample lines for tone.**
 
-- Catwalk. “Stay on the catwalk. The lower route is a one-way trip. Lovely view from up here, though.”
-- Unfamiliar corruption. “That shimmer is an unclassified discovery. Let’s admire it from here.”
+- Catwalk. “Use the handrail. The walkway is within tolerance. Your sense of danger is the part we’re recalibrating.”
+- A room visibly shifts. “The door was always there. I’ve corrected your recollection in the expedition log.”
 
 ## Death and return
 
