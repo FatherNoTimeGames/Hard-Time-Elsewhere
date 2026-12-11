@@ -9,7 +9,7 @@ Visual references for the [monastery slice](scope.md#first-execution-graybox), t
 | The dagger hallway and repeated vault bays | [Fountains Abbey cellarium](#fountains-abbey-cellarium) |
 | Railing, gate, and ritual dressing | [Italian iron grille at The Met](#italian-iron-grille-at-the-met) and [Hallstatt ossuary](#hallstatt-ossuary) |
 | Spreading corruption and impossible stonework | [Cathedral corruption](#cathedral-corruption) |
-| The monastery-to-sci-fi crossing | [KIBORG industrial passage](#kiborg-industrial-passage) |
+| The monastery-to-sci-fi crossing | [Sector Mechanicus gantries](#sector-mechanicus-gantries) |
 
 ## Durham Cathedral nave
 
@@ -91,15 +91,15 @@ Visual references for the [monastery slice](scope.md#first-execution-graybox), t
 
 ## Sci-fi crossing
 
-### KIBORG industrial passage
+### Sector Mechanicus gantries
 
-[![KIBORG industrial passage with grated walkways and overhead piping](https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_1.5/store/software/switch/70010000079965/1e457d0a31a27ac6c5ac7f9b4b531f70c905d2bfb790af6e41e65c5f867b3b56)](https://www.nintendo.com/pt-br/store/products/kiborg-switch/)
+[![Games Workshop's Sector Mechanicus Transterranic Gantries](https://assets.warhammer-community.com/img/40k_mto-dec08-gantries-qgvuha3wdo.jpg?format=webp&width=2560)](https://www.warhammer-community.com/en-gb/articles/ofvfo32r/build-a-mechanicus-themed-battlezone-with-a-christmas-made-to-order-terrain-drop/)
 
-**Study.** Keep the clear route through the middle of the corridor, with overhead piping and equipment along the edges. In the blended hallway, let steel supports, conduit, and hard lights take over the rhythm of the monastery bays.
+**Study.** Look at how the raised walkways, braces, deck panels, and railing repeat. Let the monastery hallway's stone bays give way to these lighter steel supports while the path through the hall stays readable.
 
-**Pieces.** Metal wall bay, grated floor panel, conduit elbow, support rib, and recessed light.
+**Pieces.** Grated walkway, angled brace, support upright, railing segment, and cable run.
 
-**Source.** [*KIBORG*, Sobaka Studio screenshot on Nintendo](https://www.nintendo.com/pt-br/store/products/kiborg-switch/).
+**Source.** [Games Workshop, Transterranic Gantries](https://www.warhammer-community.com/en-gb/articles/ofvfo32r/build-a-mechanicus-themed-battlezone-with-a-christmas-made-to-order-terrain-drop/).
 
 ## Hub references
 
@@ -110,7 +110,9 @@ Use these alongside the [open-deck hub direction](levels.md#hub-visual-direction
 | The open perimeter and the distant distortion | [Scale against the void](#scale-against-the-void) |
 | The doorway and destination controls | [Adeptus Mechanicus command chamber](#adeptus-mechanicus-command-chamber) |
 | The fabricator or stasis tank | [Mechanicus reactor and equipment](#mechanicus-reactor-and-equipment) |
-| The encyclopedia terminal or armory | [KIBORG industrial fixtures](#kiborg-industrial-fixtures) |
+| The encyclopedia terminal or armory | [Galvanic Servohaulers](#galvanic-servohaulers) |
+| Low equipment along the edge of the observatory deck | [Galvanic Magnavent](#galvanic-magnavent) |
+| The approach to the travel machine | [Mechanicus Titan procession](#mechanicus-titan-procession) |
 
 ### Scale against the void
 
@@ -142,12 +144,30 @@ Use these alongside the [open-deck hub direction](levels.md#hub-visual-direction
 
 **Source.** [Games Workshop, Mechanicus-themed terrain](https://www.warhammer-community.com/en-gb/articles/ofvfo32r/build-a-mechanicus-themed-battlezone-with-a-christmas-made-to-order-terrain-drop/).
 
-### KIBORG industrial fixtures
+### Galvanic Servohaulers
 
-[![A KIBORG industrial interior with railings, crates, and stenciled labels](https://newcdn.igromania.ru/articles/pics/tmp/images/2025/6/16/af26f994-3b23-40bb-ae9d-c4b817d2f885.jpg)](https://www.igromania.ru/news/151759/k-kiborg-vyishlo-obnovlenie-s-beskonechnyim-rezhimom/)
+[![Games Workshop's Galvanic Servohaulers with compact bases, hoists, and exposed machinery](https://assets.warhammer-community.com/img/40k_mto-dec08-servohaulers-mhpcgqtjdl.jpg?format=webp&width=2560)](https://www.warhammer-community.com/en-gb/articles/ofvfo32r/build-a-mechanicus-themed-battlezone-with-a-christmas-made-to-order-terrain-drop/)
 
-**Study.** Use the worn materials and simple industrial labels to keep the small stations grounded. The encyclopedia can read as a recessed screen in a sturdy console. The armory can repeat one gear bay with different mounts or drawers.
+**Study.** Pull out the compact housings, brackets, and equipment mounts. Use a sturdy housing for a recessed records terminal and repeat the mounts across armory bays.
 
-**Pieces.** Console upright, recessed screen, replaceable label plate, gear bay shell, weapon rail, and drawer insert.
+**Pieces.** Control housing, upright bracket, tool mount, drawer insert, and equipment rack.
 
-**Source.** [*KIBORG*, Sobaka Studio screenshot via Igromania](https://www.igromania.ru/news/151759/k-kiborg-vyishlo-obnovlenie-s-beskonechnyim-rezhimom/).
+**Source.** [Games Workshop, Galvanic Servohaulers](https://www.warhammer-community.com/en-gb/articles/ofvfo32r/build-a-mechanicus-themed-battlezone-with-a-christmas-made-to-order-terrain-drop/).
+
+### Galvanic Magnavent
+
+[![Games Workshop's Galvanic Magnavent industrial terrain](https://assets.warhammer-community.com/img/40k_mto-dec08-magnavent-no7vy1xrzq.jpg?format=webp&width=2560)](https://www.warhammer-community.com/en-gb/articles/ofvfo32r/build-a-mechanicus-themed-battlezone-with-a-christmas-made-to-order-terrain-drop/)
+
+**Study.** Borrow the layered vent covers and service-access details for the low machinery around the deck. Group the taller pieces around the stations so the star field remains visible above the perimeter.
+
+**Pieces.** Vent cover, recessed grille, service hatch, equipment base, and short lengths of pipe.
+
+**Source.** [Games Workshop, Galvanic Magnavent](https://www.warhammer-community.com/en-gb/articles/ofvfo32r/build-a-mechanicus-themed-battlezone-with-a-christmas-made-to-order-terrain-drop/).
+
+### Mechanicus Titan procession
+
+[![A Mechanicus procession attends a towering Titan in a dark industrial hall](https://assets.warhammer-community.com/whart_23-titans-mar13-pic5-re1kawbhjv.jpg)](https://www.warhammer-community.com/en-gb/articles/vxdlug1l/warhammer-art-through-the-years-titans/)
+
+**Study.** An uncluttered approach and concentrated pools of light make one machine feel important. Use a clear path and small lights at the clamps and service points to stage the travel machine on the open deck.
+
+**Source.** [Games Workshop, *Warhammer art through the years: Titans*](https://www.warhammer-community.com/en-gb/articles/vxdlug1l/warhammer-art-through-the-years-titans/).
