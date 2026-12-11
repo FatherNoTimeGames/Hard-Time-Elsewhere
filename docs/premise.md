@@ -13,6 +13,17 @@ The worlds have room for wildly different genres, weapons, powers, and enemies. 
 - If the homeworld appears, Judge Dredd is a reference for its authoritarian tone. Intake forms, company terminals, automated instructions, or cheerful work-release branding could establish it with little dialogue.
 - The character's voice and how much of the homeworld appears are open. Environmental details and short lines are enough to start testing the tone.
 
+## Companion drone
+
+**Confirmed voice direction.** The corporation issues a personable AI drone alongside the salvager. It is designed to keep morale up, emphasize the benefits of assignments, and downplay the danger. Give its situational comments a useful observation and a warm, slightly absurd corporate spin. Keep practical warnings clear enough to act on. The *Boltgun* servitor's hazard commentary is the reference for the timing of the jokes.
+
+**Provisional interface direction.** The drone can project most in-world menus, including the [Execution preview](progression.md#execution-and-replacement), weapon wheel, upgrade choices, and menus at [hub stations](levels.md#hub-stations). Use the standard interface for the system and pause menus.
+
+**Sample lines for tone.**
+
+- Catwalk. “Stay on the catwalk. The lower route is a one-way trip. Lovely view from up here, though.”
+- Unfamiliar corruption. “That shimmer is an unclassified discovery. Let’s admire it from here.”
+
 ## Death and return
 
 **Open.** Explain how the salvager can come back after dying. The explanation needs to fit the run loop and make sense throughout the story.
