@@ -15,14 +15,14 @@ The worlds have room for wildly different genres, weapons, powers, and enemies. 
 
 ## Companion drone
 
-**Confirmed voice direction.** The corporation issues a personable AI drone alongside the salvager. It is designed to keep morale up, emphasize the benefits of assignments, and downplay the danger. The delivery stays warm, familiar, and direct. The drone cites company policy as the deciding authority on what the salvager supposedly saw, felt, or agreed to. It treats any correction as a personal favor. Keep practical warnings clear enough to act on and let the drone distort the interpretation of events. The *Boltgun* servitor's hazard commentary is the reference for the timing of the jokes.
+**Confirmed voice direction.** The corporation issues a personable AI drone alongside the salvager. It is designed to keep morale up, emphasize the benefits of assignments, and downplay the danger. Keep the delivery friendly, calm, and precise. Use GLaDOS from *Portal* as a tonal reference for measured delivery, dry praise, and unsettling logic. The drone's language comes from the corporation and its work-release program. The drone cites company policy as the deciding authority on what the salvager supposedly saw, felt, or agreed to. It treats any correction as a personal favor. Keep practical warnings clear enough to act on and let the drone distort the interpretation of events. The *Boltgun* servitor is a reference for commentary that responds to the player's immediate surroundings.
 
 **Provisional interface direction.** The drone can project most in-world menus, including the [Execution preview](progression.md#execution-and-replacement), weapon wheel, upgrade choices, and menus at [hub stations](levels.md#hub-stations). Use the standard interface for the system and pause menus.
 
 **Sample lines for tone.**
 
-- Catwalk. “Hey, grab the rail for me. Company policy says this crossing is safe. I’ll put you down as excited.”
-- A room visibly shifts. “I saw it too. Company policy says the door was always there. I’ve fixed the log for us.”
+- The salvager follows a mandatory instruction. “You followed every instruction. Company policy calls that voluntary participation. Excellent initiative.”
+- A room visibly shifts. “Yes, I saw the door move. Company policy says only one of us can be wrong. I’ve taken care of the paperwork.”
 
 ## Death and return
 
