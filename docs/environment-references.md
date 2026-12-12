@@ -7,6 +7,7 @@ Visual references for the [monastery slice](scope.md#first-execution-graybox), t
 | If you are making… | Start here |
 | --- | --- |
 | The open arena floor and upper balcony | [Durham Cathedral nave](#durham-cathedral-nave) and [Fontenay Abbey cloister](#fontenay-abbey-cloister) |
+| Everyday paving, inlaid borders, and geometric floor motifs | [Monastery floor references](#monastery-floor-references) |
 | The stairs at either end | [Wells Cathedral chapter-house stairs](#wells-cathedral-chapter-house-stairs) |
 | The dagger hallway and repeated vault bays | [Fountains Abbey cellarium](#fountains-abbey-cellarium) |
 | Railing, gate, and ritual dressing | [Italian iron grille at The Met](#italian-iron-grille-at-the-met) and [Hallstatt ossuary](#hallstatt-ossuary) |
@@ -32,6 +33,38 @@ Visual references for the [monastery slice](scope.md#first-execution-graybox), t
 **Pieces.** Arched opening, column pair, recessed bay, and trim.
 
 **Image credit.** [Tangopaso](https://commons.wikimedia.org/wiki/File:Fontenay_Abbey_-_Cloister_with_double_arcades.jpg), public domain dedication.
+
+## Monastery floor references
+
+### Lacock Abbey flagstones
+
+[![Broad, staggered stone flagstones in the Lacock Abbey cloister](https://media-assets.ad-italia.it/photos/60f00a6ab34e1abd5fad66ae/master/w_1600%2Cc_limit/Lacock-Abbey-England.jpg)](https://www.ad-italia.it/luoghi/architettura-e-monumenti-che-hanno-ispirato-e-ospitato-la-saga/)
+
+**Study.** Use the broad slabs, staggered joints, and subtle warm-gray variation for the everyday floor. A few worn edges and thin joints can carry the detail on a small repeating texture.
+
+**Pieces.** Plain repeating floor tile.
+
+**Source.** [Lacock Abbey cloister photograph via Architectural Digest Italia](https://www.ad-italia.it/luoghi/architettura-e-monumenti-che-hanno-ispirato-e-ospitato-la-saga/).
+
+### Cleeve Abbey tiled pavement
+
+[![Patterned tiles divided into panels by dark bands at Cleeve Abbey](https://www.uksouthwest.net/p1080/cleeve-abbey-tiled-pavement.jpg)](https://www.uksouthwest.net/somerset/cleeve-abbey/cleeve-abbey-tiled-pavement.html)
+
+**Study.** See how the dark bands frame panels of decorative tiles. Try a simple two-color diamond or checker pattern for a flush inlay along the aisle or around the altar.
+
+**Pieces.** Decorative floor tile and inlaid border.
+
+**Sources.** [Pavement photograph via UK Southwest](https://www.uksouthwest.net/somerset/cleeve-abbey/cleeve-abbey-tiled-pavement.html) and [English Heritage's Cleeve Tile Project](https://www.english-heritage.org.uk/visit/places/cleeve-abbey/things-to-do/cleeve-tile-project/).
+
+### Byland Abbey mosaic pavement
+
+[![Medieval geometric floor tiles at Byland Abbey](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Byland_Abbey%2C_medieval_floor_tiles_-_geograph.org.uk_-_6576307.jpg/960px-Byland_Abbey%2C_medieval_floor_tiles_-_geograph.org.uk_-_6576307.jpg)](https://commons.wikimedia.org/wiki/File:Byland_Abbey,_medieval_floor_tiles_-_geograph.org.uk_-_6576307.jpg)
+
+**Study.** Use the roundels and geometric bands as a reference for a large floor motif that reads from the balcony. One possible later treatment is for a ring to slip out of alignment into the parallax distortion.
+
+**Pieces.** Large floor medallion and geometric bands.
+
+**Sources.** [Gordon Hatton, via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Byland_Abbey,_medieval_floor_tiles_-_geograph.org.uk_-_6576307.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [English Heritage's account and photograph of the south transept pavement](https://www.english-heritage.org.uk/visit/places/byland-abbey/history/significance/#tiled-pavements).
 
 ## Wells Cathedral chapter-house stairs
 
