@@ -8,7 +8,8 @@ Visual references for the [monastery slice](scope.md#first-execution-graybox), t
 | --- | --- |
 | The open arena floor and upper balcony | [Durham Cathedral nave](#durham-cathedral-nave) and [Fontenay Abbey cloister](#fontenay-abbey-cloister) |
 | Everyday paving, inlaid borders, and geometric floor motifs | [Monastery floor references](#monastery-floor-references) |
-| The stairs at either end | [Wells Cathedral chapter-house stairs](#wells-cathedral-chapter-house-stairs) |
+| Main wall masonry and repeating stone | [Fontenay Abbey wall masonry](#fontenay-abbey-wall-masonry) and [Monastery wall texture references](#monastery-wall-texture-references) |
+| The stairs at either end | [Wells Cathedral chapter-house stairs](#wells-cathedral-chapter-house-stairs) and [Mont-Saint-Michel Grand Degré](#mont-saint-michel-grand-degr%C3%A9) |
 | The dagger hallway and repeated vault bays | [Fountains Abbey cellarium](#fountains-abbey-cellarium) |
 | Railing, gate, and ritual dressing | [Italian iron grille at The Met](#italian-iron-grille-at-the-met) and [Hallstatt ossuary](#hallstatt-ossuary) |
 | Spreading corruption and impossible stonework | [Cathedral corruption](#cathedral-corruption) |
@@ -33,6 +34,25 @@ Visual references for the [monastery slice](scope.md#first-execution-graybox), t
 **Pieces.** Arched opening, column pair, recessed bay, and trim.
 
 **Image credit.** [Tangopaso](https://commons.wikimedia.org/wiki/File:Fontenay_Abbey_-_Cloister_with_double_arcades.jpg), public domain dedication.
+
+### Fontenay Abbey wall masonry
+
+[![Stone masonry and projecting corner pillar at the Fontenay Abbey cloister](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Abbaye_de_Fontenay-Pilier_d%27angle_du_clo%C3%AEtre-20170601.jpg/960px-Abbaye_de_Fontenay-Pilier_d%27angle_du_clo%C3%AEtre-20170601.jpg)](https://commons.wikimedia.org/wiki/File:Abbaye_de_Fontenay-Pilier_d%27angle_du_clo%C3%AEtre-20170601.jpg)
+
+**Image credit.** [Daniel Villafruela](https://commons.wikimedia.org/wiki/File:Abbaye_de_Fontenay-Pilier_d%27angle_du_clo%C3%AEtre-20170601.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+**Study.** Use broad courses of warm-gray stone for the main hall. Keep the field of masonry quiet so the pilasters, window surrounds and aisle remain easy to pick out.
+
+## Monastery wall texture references
+
+| Texture | What to study |
+| --- | --- |
+| [Stone Brick Wall 001](https://polyhaven.com/a/stone_brick_wall_001) | Use the diffuse preview for staggered joints, restrained changes in block color and the shapes of the cut stone. |
+| [Stone Block Wall](https://polyhaven.com/a/stone_block_wall) | Study spots of rougher tooling and chisel wear for the lower passages. |
+
+Both textures are available under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+**Provisional paint test.** Paint a seamless 64 × 64 texture for a 32 × 32 Blockbench wall sample, equivalent to 2 × 2 m in the walkthrough. Try four staggered courses, two or three close warm grays and muted one-pixel mortar. Preview three repeats in both directions. If a chip repeats conspicuously, use it as a placed detail. Export a standalone tile for repetition and give trim its own UV region.
 
 ## Monastery floor references
 
@@ -78,6 +98,14 @@ See [the playable material setup](art-review.md#replace-the-art) to test these s
 
 **Image credit.** [Diliff](https://commons.wikimedia.org/wiki/File:Wells_Cathedral_Stairs_to_Chapter_House%2C_Somerset%2C_UK_-_Diliff.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
+### Mont-Saint-Michel Grand Degré
+
+[![Long stone staircase between high walls at Mont-Saint-Michel Abbey](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Escalier_du_Grand_Degr%C3%A9_%28Abbey_of_Mont_Saint-Michel%29_01.jpg/960px-Escalier_du_Grand_Degr%C3%A9_%28Abbey_of_Mont_Saint-Michel%29_01.jpg)](https://commons.wikimedia.org/wiki/File:Escalier_du_Grand_Degr%C3%A9_%28Abbey_of_Mont_Saint-Michel%29_01.jpg)
+
+**Image credit.** [John Samuel](https://commons.wikimedia.org/wiki/File:Escalier_du_Grand_Degr%C3%A9_%28Abbey_of_Mont_Saint-Michel%29_01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+**Study.** Use the long flight and tall enclosing walls to judge how the stairs read from the bottom. Take the worn leading edges from Wells and paint a few breaks in the edge highlight across otherwise consistent steps.
+
 ## Fountains Abbey cellarium
 
 [![Repeated stone vaults and piers in the cellarium at Fountains Abbey](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Fountains_Abbey_Cellarium.jpg/960px-Fountains_Abbey_Cellarium.jpg)](https://commons.wikimedia.org/wiki/File:Fountains_Abbey_Cellarium.jpg)
@@ -87,6 +115,14 @@ See [the playable material setup](art-review.md#replace-the-art) to test these s
 **Pieces.** Vault rib, short pier, floor strip, and stone trim.
 
 **Image credit.** [Michael D Beckwith](https://commons.wikimedia.org/wiki/File:Fountains_Abbey_Cellarium.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+### Rougher masonry at Fountains Abbey
+
+[![Stone walls and vaults in the monks’ cellarium at Fountains Abbey](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Monks%27_cellarium%2C_Fountains_Abbey.jpg/960px-Monks%27_cellarium%2C_Fountains_Abbey.jpg)](https://commons.wikimedia.org/wiki/File:Monks%27_cellarium%2C_Fountains_Abbey.jpg)
+
+**Image credit.** [Katie Chan](https://commons.wikimedia.org/wiki/File:Monks%27_cellarium%2C_Fountains_Abbey.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+**Study.** Use the rougher stone and deeper recesses for the lower passages toward the dagger. Keep the strongest surface wear localized so it reads in torchlight and stays subtle across repeated tiles.
 
 ## Italian iron grille at The Met
 
