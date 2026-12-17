@@ -1,0 +1,91 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Material" path="res://game/cathedral/materials/flagstone.tres" id="flagstone"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_1"]
+material = ExtResource("flagstone")
+size = Vector2(2, 2)
+
+[node name="FloorPanel" type="Node3D"]
+
+[node name="Art" type="Node3D" parent="."]
+
+[node name="Flagstone1_1" type="MeshInstance3D" parent="Art"]
+position = Vector3(-3, 0, -4)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone1_2" type="MeshInstance3D" parent="Art"]
+position = Vector3(-3, 0, -2)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone1_3" type="MeshInstance3D" parent="Art"]
+position = Vector3(-3, 0, 0)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone1_4" type="MeshInstance3D" parent="Art"]
+position = Vector3(-3, 0, 2)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone1_5" type="MeshInstance3D" parent="Art"]
+position = Vector3(-3, 0, 4)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone2_1" type="MeshInstance3D" parent="Art"]
+position = Vector3(-1, 0, -4)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone2_2" type="MeshInstance3D" parent="Art"]
+position = Vector3(-1, 0, -2)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone2_3" type="MeshInstance3D" parent="Art"]
+position = Vector3(-1, 0, 0)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone2_4" type="MeshInstance3D" parent="Art"]
+position = Vector3(-1, 0, 2)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone2_5" type="MeshInstance3D" parent="Art"]
+position = Vector3(-1, 0, 4)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone3_1" type="MeshInstance3D" parent="Art"]
+position = Vector3(1, 0, -4)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone3_2" type="MeshInstance3D" parent="Art"]
+position = Vector3(1, 0, -2)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone3_3" type="MeshInstance3D" parent="Art"]
+position = Vector3(1, 0, 0)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone3_4" type="MeshInstance3D" parent="Art"]
+position = Vector3(1, 0, 2)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone3_5" type="MeshInstance3D" parent="Art"]
+position = Vector3(1, 0, 4)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone4_1" type="MeshInstance3D" parent="Art"]
+position = Vector3(3, 0, -4)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone4_2" type="MeshInstance3D" parent="Art"]
+position = Vector3(3, 0, -2)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone4_3" type="MeshInstance3D" parent="Art"]
+position = Vector3(3, 0, 0)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone4_4" type="MeshInstance3D" parent="Art"]
+position = Vector3(3, 0, 2)
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Flagstone4_5" type="MeshInstance3D" parent="Art"]
+position = Vector3(3, 0, 4)
+mesh = SubResource("PlaneMesh_1")

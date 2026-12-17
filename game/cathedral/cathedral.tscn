@@ -1,0 +1,355 @@
+[gd_scene load_steps=25 format=3]
+
+[ext_resource type="PackedScene" path="res://game/cathedral/floor.tscn" id="floor"]
+[ext_resource type="PackedScene" path="res://game/cathedral/balcony.tscn" id="balcony"]
+[ext_resource type="Material" path="res://game/cathedral/materials/wall.tres" id="wall"]
+[ext_resource type="PackedScene" path="res://game/cathedral/stair.tscn" id="stair"]
+[ext_resource type="PackedScene" path="res://game/cathedral/gateway.tscn" id="gateway"]
+[ext_resource type="Material" path="res://game/cathedral/materials/exit.tres" id="exit"]
+[ext_resource type="Material" path="res://game/cathedral/materials/brass.tres" id="brass"]
+[ext_resource type="PackedScene" path="res://game/cathedral/window.tscn" id="window"]
+[ext_resource type="Material" path="res://game/cathedral/materials/entry.tres" id="entry"]
+[ext_resource type="PackedScene" path="res://game/cathedral/pillar.tscn" id="pillar"]
+[ext_resource type="Material" path="res://game/cathedral/materials/stone.tres" id="stone"]
+[ext_resource type="Material" path="res://game/cathedral/materials/dark.tres" id="dark"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+material = ExtResource("wall")
+size = Vector3(18, 10, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2"]
+size = Vector3(18, 10, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3"]
+material = ExtResource("exit")
+size = Vector3(0.65, 2, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4"]
+material = ExtResource("brass")
+size = Vector3(0.65, 0.1, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5"]
+material = ExtResource("entry")
+size = Vector3(0.65, 2, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6"]
+material = ExtResource("wall")
+size = Vector3(0.3, 10, 24)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7"]
+size = Vector3(0.3, 10, 24)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8"]
+material = ExtResource("stone")
+size = Vector3(0.28, 10, 0.56)
+
+[sub_resource type="BoxMesh" id="BoxMesh_9"]
+material = ExtResource("stone")
+size = Vector3(0.5, 5.1, 0.46)
+
+[sub_resource type="BoxMesh" id="BoxMesh_10"]
+material = ExtResource("stone")
+size = Vector3(0.28, 7, 0.56)
+
+[sub_resource type="BoxMesh" id="BoxMesh_11"]
+material = ExtResource("dark")
+size = Vector3(18, 0.55, 0.54)
+
+[sub_resource type="BoxMesh" id="BoxMesh_12"]
+material = ExtResource("dark")
+size = Vector3(18, 0.28, 24)
+
+[node name="Cathedral" type="Node3D"]
+
+[node name="Art" type="Node3D" parent="."]
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="Floor" parent="." instance=ExtResource("floor")]
+
+[node name="Balcony" parent="." instance=ExtResource("balcony")]
+
+[node name="EntranceSpawn" type="Marker3D" parent="."]
+position = Vector3(0, 0.025, 10)
+
+[node name="NorthWall" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 5, -12.15)
+mesh = SubResource("BoxMesh_1")
+
+[node name="NorthWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 5, -12.15)
+shape = SubResource("BoxShape3D_2")
+
+[node name="StairsNorth" parent="." instance=ExtResource("stair")]
+position = Vector3(-7.5, 0, -3)
+
+[node name="Exit" parent="Art" instance=ExtResource("gateway")]
+position = Vector3(0, 0, -11.93)
+
+[node name="NorthLeftBanner" type="MeshInstance3D" parent="Art"]
+position = Vector3(-2.25, 1.67, -11.95)
+mesh = SubResource("BoxMesh_3")
+
+[node name="NorthLeftBand" type="MeshInstance3D" parent="Art"]
+position = Vector3(-2.25, 0.82, -11.9)
+mesh = SubResource("BoxMesh_4")
+
+[node name="NorthRightBanner" type="MeshInstance3D" parent="Art"]
+position = Vector3(2.25, 1.67, -11.95)
+mesh = SubResource("BoxMesh_3")
+
+[node name="NorthRightBand" type="MeshInstance3D" parent="Art"]
+position = Vector3(2.25, 0.82, -11.9)
+mesh = SubResource("BoxMesh_4")
+
+[node name="NorthWindow1" parent="Art" instance=ExtResource("window")]
+position = Vector3(-3, 6.25, -11.95)
+
+[node name="NorthWindow2" parent="Art" instance=ExtResource("window")]
+position = Vector3(0, 6.25, -11.95)
+
+[node name="NorthWindow3" parent="Art" instance=ExtResource("window")]
+position = Vector3(3, 6.25, -11.95)
+
+[node name="SouthWall" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 5, 12.15)
+mesh = SubResource("BoxMesh_1")
+
+[node name="SouthWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 5, 12.15)
+shape = SubResource("BoxShape3D_2")
+
+[node name="StairsSouth" parent="." instance=ExtResource("stair")]
+position = Vector3(-7.5, 0, 3)
+rotation = Vector3(0, 3.14159, 0)
+
+[node name="Entrance" parent="Art" instance=ExtResource("gateway")]
+position = Vector3(0, 0, 11.93)
+rotation = Vector3(0, 3.14159, 0)
+
+[node name="SouthLeftBanner" type="MeshInstance3D" parent="Art"]
+position = Vector3(-2.25, 1.67, 11.95)
+mesh = SubResource("BoxMesh_5")
+
+[node name="SouthLeftBand" type="MeshInstance3D" parent="Art"]
+position = Vector3(-2.25, 0.82, 11.9)
+mesh = SubResource("BoxMesh_4")
+
+[node name="SouthRightBanner" type="MeshInstance3D" parent="Art"]
+position = Vector3(2.25, 1.67, 11.95)
+mesh = SubResource("BoxMesh_5")
+
+[node name="SouthRightBand" type="MeshInstance3D" parent="Art"]
+position = Vector3(2.25, 0.82, 11.9)
+mesh = SubResource("BoxMesh_4")
+
+[node name="SouthWindow1" parent="Art" instance=ExtResource("window")]
+position = Vector3(-3, 6.25, 11.95)
+rotation = Vector3(0, 3.14159, 0)
+
+[node name="SouthWindow2" parent="Art" instance=ExtResource("window")]
+position = Vector3(0, 6.25, 11.95)
+rotation = Vector3(0, 3.14159, 0)
+
+[node name="SouthWindow3" parent="Art" instance=ExtResource("window")]
+position = Vector3(3, 6.25, 11.95)
+rotation = Vector3(0, 3.14159, 0)
+
+[node name="WestWall" type="MeshInstance3D" parent="Art"]
+position = Vector3(-9.15, 5, 0)
+mesh = SubResource("BoxMesh_6")
+
+[node name="WestWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-9.15, 5, 0)
+shape = SubResource("BoxShape3D_7")
+
+[node name="WestWindow1" parent="Art" instance=ExtResource("window")]
+position = Vector3(-8.946, 6.25, -10)
+rotation = Vector3(0, 1.5708, 0)
+
+[node name="WestWindow2" parent="Art" instance=ExtResource("window")]
+position = Vector3(-8.946, 6.25, -6)
+rotation = Vector3(0, 1.5708, 0)
+
+[node name="WestWindow3" parent="Art" instance=ExtResource("window")]
+position = Vector3(-8.946, 6.25, -2)
+rotation = Vector3(0, 1.5708, 0)
+
+[node name="WestWindow4" parent="Art" instance=ExtResource("window")]
+position = Vector3(-8.946, 6.25, 2)
+rotation = Vector3(0, 1.5708, 0)
+
+[node name="WestWindow5" parent="Art" instance=ExtResource("window")]
+position = Vector3(-8.946, 6.25, 6)
+rotation = Vector3(0, 1.5708, 0)
+
+[node name="WestWindow6" parent="Art" instance=ExtResource("window")]
+position = Vector3(-8.946, 6.25, 10)
+rotation = Vector3(0, 1.5708, 0)
+
+[node name="EastWall" type="MeshInstance3D" parent="Art"]
+position = Vector3(9.15, 5, 0)
+mesh = SubResource("BoxMesh_6")
+
+[node name="EastWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(9.15, 5, 0)
+shape = SubResource("BoxShape3D_7")
+
+[node name="EastWindow1" parent="Art" instance=ExtResource("window")]
+position = Vector3(8.946, 6.25, -10)
+rotation = Vector3(0, -1.5708, 0)
+
+[node name="EastWindow2" parent="Art" instance=ExtResource("window")]
+position = Vector3(8.946, 6.25, -6)
+rotation = Vector3(0, -1.5708, 0)
+
+[node name="EastWindow3" parent="Art" instance=ExtResource("window")]
+position = Vector3(8.946, 6.25, -2)
+rotation = Vector3(0, -1.5708, 0)
+
+[node name="EastWindow4" parent="Art" instance=ExtResource("window")]
+position = Vector3(8.946, 6.25, 2)
+rotation = Vector3(0, -1.5708, 0)
+
+[node name="EastWindow5" parent="Art" instance=ExtResource("window")]
+position = Vector3(8.946, 6.25, 6)
+rotation = Vector3(0, -1.5708, 0)
+
+[node name="EastWindow6" parent="Art" instance=ExtResource("window")]
+position = Vector3(8.946, 6.25, 10)
+rotation = Vector3(0, -1.5708, 0)
+
+[node name="Pillar1" parent="." instance=ExtResource("pillar")]
+position = Vector3(6.6, 0, -8)
+
+[node name="West1Pier" type="MeshInstance3D" parent="Art"]
+position = Vector3(-8.86, 5, -8)
+mesh = SubResource("BoxMesh_8")
+
+[node name="West1Haunch" type="MeshInstance3D" parent="Art"]
+position = Vector3(-7.1, 8.15, -8)
+rotation = Vector3(0, 0, -0.785398)
+mesh = SubResource("BoxMesh_9")
+
+[node name="East1Pier" type="MeshInstance3D" parent="Art"]
+position = Vector3(8.86, 6.5, -8)
+mesh = SubResource("BoxMesh_10")
+
+[node name="East1Haunch" type="MeshInstance3D" parent="Art"]
+position = Vector3(7.1, 8.15, -8)
+rotation = Vector3(0, 0, 0.785398)
+mesh = SubResource("BoxMesh_9")
+
+[node name="Beam1" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 9.72, -8)
+mesh = SubResource("BoxMesh_11")
+
+[node name="Pillar2" parent="." instance=ExtResource("pillar")]
+position = Vector3(6.6, 0, -4)
+
+[node name="West2Pier" type="MeshInstance3D" parent="Art"]
+position = Vector3(-8.86, 5, -4)
+mesh = SubResource("BoxMesh_8")
+
+[node name="West2Haunch" type="MeshInstance3D" parent="Art"]
+position = Vector3(-7.1, 8.15, -4)
+rotation = Vector3(0, 0, -0.785398)
+mesh = SubResource("BoxMesh_9")
+
+[node name="East2Pier" type="MeshInstance3D" parent="Art"]
+position = Vector3(8.86, 6.5, -4)
+mesh = SubResource("BoxMesh_10")
+
+[node name="East2Haunch" type="MeshInstance3D" parent="Art"]
+position = Vector3(7.1, 8.15, -4)
+rotation = Vector3(0, 0, 0.785398)
+mesh = SubResource("BoxMesh_9")
+
+[node name="Beam2" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 9.72, -4)
+mesh = SubResource("BoxMesh_11")
+
+[node name="Pillar3" parent="." instance=ExtResource("pillar")]
+position = Vector3(6.6, 0, 0)
+
+[node name="West3Pier" type="MeshInstance3D" parent="Art"]
+position = Vector3(-8.86, 5, 0)
+mesh = SubResource("BoxMesh_8")
+
+[node name="West3Haunch" type="MeshInstance3D" parent="Art"]
+position = Vector3(-7.1, 8.15, 0)
+rotation = Vector3(0, 0, -0.785398)
+mesh = SubResource("BoxMesh_9")
+
+[node name="East3Pier" type="MeshInstance3D" parent="Art"]
+position = Vector3(8.86, 6.5, 0)
+mesh = SubResource("BoxMesh_10")
+
+[node name="East3Haunch" type="MeshInstance3D" parent="Art"]
+position = Vector3(7.1, 8.15, 0)
+rotation = Vector3(0, 0, 0.785398)
+mesh = SubResource("BoxMesh_9")
+
+[node name="Beam3" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 9.72, 0)
+mesh = SubResource("BoxMesh_11")
+
+[node name="Pillar4" parent="." instance=ExtResource("pillar")]
+position = Vector3(6.6, 0, 4)
+
+[node name="West4Pier" type="MeshInstance3D" parent="Art"]
+position = Vector3(-8.86, 5, 4)
+mesh = SubResource("BoxMesh_8")
+
+[node name="West4Haunch" type="MeshInstance3D" parent="Art"]
+position = Vector3(-7.1, 8.15, 4)
+rotation = Vector3(0, 0, -0.785398)
+mesh = SubResource("BoxMesh_9")
+
+[node name="East4Pier" type="MeshInstance3D" parent="Art"]
+position = Vector3(8.86, 6.5, 4)
+mesh = SubResource("BoxMesh_10")
+
+[node name="East4Haunch" type="MeshInstance3D" parent="Art"]
+position = Vector3(7.1, 8.15, 4)
+rotation = Vector3(0, 0, 0.785398)
+mesh = SubResource("BoxMesh_9")
+
+[node name="Beam4" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 9.72, 4)
+mesh = SubResource("BoxMesh_11")
+
+[node name="Pillar5" parent="." instance=ExtResource("pillar")]
+position = Vector3(6.6, 0, 8)
+
+[node name="West5Pier" type="MeshInstance3D" parent="Art"]
+position = Vector3(-8.86, 5, 8)
+mesh = SubResource("BoxMesh_8")
+
+[node name="West5Haunch" type="MeshInstance3D" parent="Art"]
+position = Vector3(-7.1, 8.15, 8)
+rotation = Vector3(0, 0, -0.785398)
+mesh = SubResource("BoxMesh_9")
+
+[node name="East5Pier" type="MeshInstance3D" parent="Art"]
+position = Vector3(8.86, 6.5, 8)
+mesh = SubResource("BoxMesh_10")
+
+[node name="East5Haunch" type="MeshInstance3D" parent="Art"]
+position = Vector3(7.1, 8.15, 8)
+rotation = Vector3(0, 0, 0.785398)
+mesh = SubResource("BoxMesh_9")
+
+[node name="Beam5" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 9.72, 8)
+mesh = SubResource("BoxMesh_11")
+
+[node name="WestPier1" parent="." instance=ExtResource("pillar")]
+position = Vector3(-4, 0, -10.4)
+
+[node name="WestPier2" parent="." instance=ExtResource("pillar")]
+position = Vector3(-4, 0, 10.4)
+
+[node name="Ceiling" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 10.14, 0)
+mesh = SubResource("BoxMesh_12")

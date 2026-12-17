@@ -2,13 +2,17 @@
 
 ## Current phase
 
-Design and documentation. The first playable sequence, engine setup, platforms, final control values, and release scope are open. Begin implementation when requested and after agreeing on the question the first prototype should answer.
+**Confirmed.** V1 prototype, Phase 1. Use the [cathedral art review](art-review.md) to test the [two-level arena](#first-execution-graybox) at player height before committing to more art.
+
+**Question.** Can the player judge scale, texture repetition and lighting comfortably from both floors on the tablet?
+
+**Provisional expansion criterion.** With one real floor texture installed, complete the aisle and both stairs using only a controller. Compare the same surface under both light presets and inspect it from the gallery. Discuss stick feel, visibility and tablet performance before expanding movement. Keep combat, powers, enemies, the hub and final art deferred for this pass.
 
 ## Provisional prototype candidates
 
 | Candidate | One question | Smallest playable test | Evidence to expand |
 | --- | --- | --- | --- |
-| [Execution under pressure](#first-execution-graybox) | Does choosing an enemy's power create an interesting decision during a fast fight? | One graybox room, one basic gun, one active-power slot, and two enemies that grant different active powers. Test a full-health target, an empty slot, and a preset high-rank swap that resets the incoming power to Rank 1, with placeholder animation and menus. | Players choose different targets for understandable reasons, understand the rank loss, and resume combat with their plan in mind. Test cancellation before contact and the immediate area pulse. |
+| [Execution under pressure](#first-execution-graybox) | Does choosing an enemy's power create an interesting decision during a fast fight? | One graybox room, one basic gun, one active-power slot, and a group of three with two distinct active powers. Test a full-health target, an empty slot, and a preset high-rank swap that resets the incoming power to Rank 1, with placeholder animation and menus. | Players choose different targets for understandable reasons, understand the rank loss, and resume combat with their plan in mind. Test cancellation before contact and the immediate area pulse. |
 | Vertical combat and stealth | Can the same space support both a deliberate knife approach and a fast firefight? | One two-height room with a knife, a rifle, simple patrols, and placeholder XP drops. Give the player a high route, a close approach, and room to move after an alert. | Players can predict which attacks stay quiet, use height for more than one tactic, and recover from detection. Rifle players can collect enough XP without repeatedly retracing the room. |
 | Level bleed | Does one playable crossing make two distinct themes feel connected? | One room in the outgoing theme, one blended hall, and one room in the incoming theme. Reuse room geometry and give the player one earlier power they can try across the crossing. | Players notice the shift with little or no explanation, recognize what changed, and still read routes and threats at combat speed. |
 

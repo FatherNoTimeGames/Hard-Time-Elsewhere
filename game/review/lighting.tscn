@@ -1,0 +1,63 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://game/review/lighting.gd" id="lighting"]
+[ext_resource type="PackedScene" path="res://game/cathedral/sconce.tscn" id="sconce"]
+
+[sub_resource type="Environment" id="Environment_1"]
+background_mode = 1
+background_color = Color(0.13725, 0.13725, 0.19216, 1)
+ambient_light_source = 2
+ambient_light_color = Color(1.00000, 0.98039, 0.95686, 1)
+ambient_light_energy = 0.66
+
+[sub_resource type="Environment" id="Environment_2"]
+background_mode = 1
+background_color = Color(0.13725, 0.13725, 0.19216, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.62353, 0.67843, 0.81176, 1)
+ambient_light_energy = 0.35
+
+[node name="Lighting" type="Node3D"]
+script = ExtResource("lighting")
+neutral = SubResource("Environment_1")
+torchlit = SubResource("Environment_2")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_1")
+
+[node name="Daylight" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.95, -0.52, 0)
+light_energy = 0.64
+
+[node name="Torches" type="Node3D" parent="."]
+visible = false
+
+[node name="NorthL" parent="Torches" instance=ExtResource("sconce")]
+position = Vector3(-3.25, 1.85, -11.86)
+
+[node name="NorthR" parent="Torches" instance=ExtResource("sconce")]
+position = Vector3(3.25, 1.85, -11.86)
+
+[node name="SouthL" parent="Torches" instance=ExtResource("sconce")]
+position = Vector3(-3.25, 1.85, 11.86)
+rotation = Vector3(0, 3.14159, 0)
+
+[node name="SouthR" parent="Torches" instance=ExtResource("sconce")]
+position = Vector3(3.25, 1.85, 11.86)
+rotation = Vector3(0, 3.14159, 0)
+
+[node name="West1" parent="Torches" instance=ExtResource("sconce")]
+position = Vector3(-8.7, 2, -4)
+rotation = Vector3(0, 1.5708, 0)
+
+[node name="West2" parent="Torches" instance=ExtResource("sconce")]
+position = Vector3(-8.7, 2, 4)
+rotation = Vector3(0, 1.5708, 0)
+
+[node name="East1" parent="Torches" instance=ExtResource("sconce")]
+position = Vector3(6.13, 2, -4)
+rotation = Vector3(0, -1.5708, 0)
+
+[node name="East2" parent="Torches" instance=ExtResource("sconce")]
+position = Vector3(6.13, 2, 4)
+rotation = Vector3(0, -1.5708, 0)

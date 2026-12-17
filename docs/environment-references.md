@@ -36,6 +36,8 @@ Visual references for the [monastery slice](scope.md#first-execution-graybox), t
 
 ## Monastery floor references
 
+See [the playable material setup](art-review.md#replace-the-art) to test these surfaces from both floors.
+
 ### Lacock Abbey flagstones
 
 [![Broad, staggered stone flagstones in the Lacock Abbey cloister](https://media-assets.ad-italia.it/photos/60f00a6ab34e1abd5fad66ae/master/w_1600%2Cc_limit/Lacock-Abbey-England.jpg)](https://www.ad-italia.it/luoghi/architettura-e-monumenti-che-hanno-ispirato-e-ospitato-la-saga/)

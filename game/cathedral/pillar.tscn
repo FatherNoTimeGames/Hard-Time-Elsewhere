@@ -1,0 +1,79 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Material" path="res://game/cathedral/materials/dark.tres" id="dark"]
+[ext_resource type="Material" path="res://game/cathedral/materials/stone.tres" id="stone"]
+[ext_resource type="Material" path="res://game/cathedral/materials/brass.tres" id="brass"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1"]
+material = ExtResource("dark")
+top_radius = 0.62
+bottom_radius = 0.62
+height = 0.3
+radial_segments = 8
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_2"]
+material = ExtResource("stone")
+top_radius = 0.56
+bottom_radius = 0.56
+height = 0.12
+radial_segments = 8
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_3"]
+material = ExtResource("stone")
+top_radius = 0.47
+bottom_radius = 0.47
+height = 2.06
+radial_segments = 8
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_4"]
+material = ExtResource("brass")
+top_radius = 0.54
+bottom_radius = 0.54
+height = 0.1
+radial_segments = 8
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_5"]
+material = ExtResource("dark")
+top_radius = 0.63
+bottom_radius = 0.63
+height = 0.12
+radial_segments = 8
+rings = 0
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_6"]
+height = 2.7
+radius = 0.58
+
+[node name="Pillar" type="Node3D"]
+
+[node name="Art" type="Node3D" parent="."]
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="Base" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0.15, 0)
+mesh = SubResource("CylinderMesh_1")
+
+[node name="Foot" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0.36, 0)
+mesh = SubResource("CylinderMesh_2")
+
+[node name="Shaft" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 1.45, 0)
+mesh = SubResource("CylinderMesh_3")
+
+[node name="Neck" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 2.53, 0)
+mesh = SubResource("CylinderMesh_4")
+
+[node name="Capital" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 2.64, 0)
+mesh = SubResource("CylinderMesh_5")
+
+[node name="Solid" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 1.35, 0)
+shape = SubResource("CylinderShape3D_6")

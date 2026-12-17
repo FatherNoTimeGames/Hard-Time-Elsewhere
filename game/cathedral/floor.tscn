@@ -1,0 +1,147 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="PackedScene" path="res://game/cathedral/floor_panel.tscn" id="floor_panel"]
+[ext_resource type="Material" path="res://game/cathedral/materials/flagstone.tres" id="flagstone"]
+[ext_resource type="Material" path="res://game/cathedral/materials/dark.tres" id="dark"]
+[ext_resource type="Material" path="res://game/cathedral/materials/aisle.tres" id="aisle"]
+[ext_resource type="Material" path="res://game/cathedral/materials/medallion.tres" id="medallion"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1"]
+size = Vector3(18, 0.4, 24)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_2"]
+material = ExtResource("flagstone")
+size = Vector2(2, 2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3"]
+material = ExtResource("dark")
+size = Vector3(1, 0.08, 4)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_4"]
+material = ExtResource("aisle")
+size = Vector2(2, 2)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_5"]
+material = ExtResource("medallion")
+size = Vector2(4, 4)
+
+[node name="Floor" type="Node3D"]
+
+[node name="Art" type="Node3D" parent="."]
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="Slab" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, -0.2, 0)
+shape = SubResource("BoxShape3D_1")
+
+[node name="WestNorth" parent="Art" instance=ExtResource("floor_panel")]
+position = Vector3(-5, 0, -7)
+
+[node name="WestSouth" parent="Art" instance=ExtResource("floor_panel")]
+position = Vector3(-5, 0, 7)
+
+[node name="West1_1" type="MeshInstance3D" parent="Art"]
+position = Vector3(-3, 0, -1)
+mesh = SubResource("PlaneMesh_2")
+
+[node name="West1_2" type="MeshInstance3D" parent="Art"]
+position = Vector3(-3, 0, 1)
+mesh = SubResource("PlaneMesh_2")
+
+[node name="West2_1" type="MeshInstance3D" parent="Art"]
+position = Vector3(-5, 0, -1)
+mesh = SubResource("PlaneMesh_2")
+
+[node name="West2_2" type="MeshInstance3D" parent="Art"]
+position = Vector3(-5, 0, 1)
+mesh = SubResource("PlaneMesh_2")
+
+[node name="West3_1" type="MeshInstance3D" parent="Art"]
+position = Vector3(-7, 0, -1)
+mesh = SubResource("PlaneMesh_2")
+
+[node name="West3_2" type="MeshInstance3D" parent="Art"]
+position = Vector3(-7, 0, 1)
+mesh = SubResource("PlaneMesh_2")
+
+[node name="WestBorder" type="MeshInstance3D" parent="Art"]
+position = Vector3(-8.5, -0.04, 0)
+mesh = SubResource("BoxMesh_3")
+
+[node name="EastNorth" parent="Art" instance=ExtResource("floor_panel")]
+position = Vector3(5, 0, -7)
+
+[node name="EastSouth" parent="Art" instance=ExtResource("floor_panel")]
+position = Vector3(5, 0, 7)
+
+[node name="East1_1" type="MeshInstance3D" parent="Art"]
+position = Vector3(3, 0, -1)
+mesh = SubResource("PlaneMesh_2")
+
+[node name="East1_2" type="MeshInstance3D" parent="Art"]
+position = Vector3(3, 0, 1)
+mesh = SubResource("PlaneMesh_2")
+
+[node name="East2_1" type="MeshInstance3D" parent="Art"]
+position = Vector3(5, 0, -1)
+mesh = SubResource("PlaneMesh_2")
+
+[node name="East2_2" type="MeshInstance3D" parent="Art"]
+position = Vector3(5, 0, 1)
+mesh = SubResource("PlaneMesh_2")
+
+[node name="East3_1" type="MeshInstance3D" parent="Art"]
+position = Vector3(7, 0, -1)
+mesh = SubResource("PlaneMesh_2")
+
+[node name="East3_2" type="MeshInstance3D" parent="Art"]
+position = Vector3(7, 0, 1)
+mesh = SubResource("PlaneMesh_2")
+
+[node name="EastBorder" type="MeshInstance3D" parent="Art"]
+position = Vector3(8.5, -0.04, 0)
+mesh = SubResource("BoxMesh_3")
+
+[node name="Aisle1" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0, -11)
+mesh = SubResource("PlaneMesh_4")
+
+[node name="Aisle2" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0, -9)
+mesh = SubResource("PlaneMesh_4")
+
+[node name="Aisle3" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0, -7)
+mesh = SubResource("PlaneMesh_4")
+
+[node name="Aisle4" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0, -5)
+mesh = SubResource("PlaneMesh_4")
+
+[node name="Aisle5" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0, -3)
+mesh = SubResource("PlaneMesh_4")
+
+[node name="Aisle6" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0, 3)
+mesh = SubResource("PlaneMesh_4")
+
+[node name="Aisle7" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0, 5)
+mesh = SubResource("PlaneMesh_4")
+
+[node name="Aisle8" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0, 7)
+mesh = SubResource("PlaneMesh_4")
+
+[node name="Aisle9" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0, 9)
+mesh = SubResource("PlaneMesh_4")
+
+[node name="Aisle10" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0, 11)
+mesh = SubResource("PlaneMesh_4")
+
+[node name="Medallion" type="MeshInstance3D" parent="Art"]
+mesh = SubResource("PlaneMesh_5")

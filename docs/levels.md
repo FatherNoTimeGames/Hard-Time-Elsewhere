@@ -78,7 +78,7 @@ A monastery could open into a machine complex. In the connecting shaft, bell rop
 
 ### Hub visual direction
 
-**Confirmed art direction.** Build the hub around an open-looking observatory deck. Place physical stations around the floor and use a boundary wall roughly half the player's height. Above the wall, the view opens onto stars. Use *KIBORG* as a reference for worn industrial machinery and the Adeptus Mechanicus for the ceremonial character of the equipment. Keep the travel machine and the stations grounded in physical hardware.
+**Confirmed art direction.** Build the hub around an open-looking observatory deck. Place physical stations around the floor and use a boundary wall roughly half the player's height. Above the wall, the view opens onto stars. Use the [Adeptus Mechanicus references](environment-references.md#hub-references) for worn industrial machinery and the ceremonial character of the equipment. Keep the travel machine and the stations grounded in physical hardware.
 
 **Provisional.** A distant galaxy or distortion could interrupt the star field. The distortion can echo the [cathedral surface effect](#opening-level-concept). Communicate the connection through the environment. The implications are covered in the [story arc](premise.md#story-arc).
 

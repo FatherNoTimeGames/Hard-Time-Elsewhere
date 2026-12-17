@@ -1,0 +1,43 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Material" path="res://game/cathedral/materials/dark.tres" id="dark"]
+[ext_resource type="Material" path="res://game/cathedral/materials/flame.tres" id="flame"]
+[ext_resource type="Material" path="res://game/cathedral/materials/brass.tres" id="brass"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+material = ExtResource("dark")
+size = Vector3(0.3, 0.65, 0.18)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2"]
+material = ExtResource("flame")
+size = Vector3(0.2, 0.44, 0.25)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3"]
+material = ExtResource("brass")
+size = Vector3(0.29, 0.06, 0.31)
+
+[node name="Sconce" type="Node3D"]
+
+[node name="Art" type="Node3D" parent="."]
+
+[node name="Bracket" type="MeshInstance3D" parent="Art"]
+mesh = SubResource("BoxMesh_1")
+
+[node name="Cage" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0, 0.19)
+mesh = SubResource("BoxMesh_2")
+
+[node name="Top" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, 0.25, 0.19)
+mesh = SubResource("BoxMesh_3")
+
+[node name="Bottom" type="MeshInstance3D" parent="Art"]
+position = Vector3(0, -0.25, 0.19)
+mesh = SubResource("BoxMesh_3")
+
+[node name="Light" type="OmniLight3D" parent="."]
+position = Vector3(0, 0, 0.7)
+light_color = Color(1, 0.59, 0.29, 1)
+light_energy = 4.5
+omni_range = 9.0
+omni_attenuation = 1.3

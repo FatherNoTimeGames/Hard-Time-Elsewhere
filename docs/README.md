@@ -5,6 +5,7 @@ Start with [project status](status.md) when resuming. This folder is the source 
 | Page | Owns |
 | --- | --- |
 | [Project status](status.md) | Phase, milestone, recent decisions, open questions, and next work |
+| [Cathedral art review](art-review.md) | Run the first build, tune controls, replace art and test traversal |
 | [Premise and world](premise.md) | Player role, tone, and story beats. Contains a marked story spoiler. |
 | [Combat and stealth](combat.md) | Movement, weapons, detection, and assassination |
 | [Progression and execution](progression.md) | Weapon roster, pickups, ranks, stolen powers, and gear persistence |
@@ -18,6 +19,6 @@ Start with [project status](status.md) when resuming. This folder is the source 
 
 ## Maintenance
 
-Read the status page and relevant design pages. Discuss, decide, document, and verify in that order. Keep each decision and its rationale in one place and link from related pages. Update affected documentation and code together when implementation begins. Review related docs, links, and dependencies with every commit, then push and verify the remote changes.
+Read the status page and relevant design pages. Discuss, decide, document, and verify in that order. Keep each decision and its rationale in one place and link from related pages. Update affected documentation and code together as the project evolves. Review related docs, links, and dependencies with every commit, then push and verify the remote changes.
 
 Run a full consistency audit at major milestones and every 20 commits. Record the exact audited commit in [project status](status.md) and use `git rev-list --count <audited-commit>..HEAD` to count from it.
