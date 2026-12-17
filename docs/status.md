@@ -21,4 +21,4 @@ Godot 4.8 headless import, startup and [synthetic traversal](art-review.md#regre
 
 ## Consistency audit
 
-**Last full audit** `2c5da39d4f69ea7aabd2831ca2b6a0b7136b2859`. The first playable milestone triggers the next [audit](README.md#maintenance).
+**Last full audit** [`ae91a4bcdfe863898e755ed35b0e4b4afb8ddce6`](https://github.com/FatherNoTimeGames/Hard-Time-Elsewhere/commit/ae91a4bcdfe863898e755ed35b0e4b4afb8ddce6). The first playable milestone came 18 commits after the previous audit. Reviewed 12 Markdown pages, decision ownership, 116 internal links and anchors, 50 resource references and the Godot dependency. Verified clean import, startup and the controller route in both directions. See the [counting procedure](README.md#maintenance). The audit record itself is the first subsequent commit.
