@@ -49,7 +49,7 @@ Use distinct blockers and alternate paths that make the route change understanda
 
 **Open.** Exact topology, which wall/route leads back, whether the miniboss must be defeated or may be bypassed, how to avoid trapping the player when the old wall closes, and what happens to the destroyed medieval wall on a full shift cycle. Prefer a short meaningful reconnection to a known space over a long forced retrace. The player should not need to memorize unmarked walls. Prototype wall persistence and blocked-space handling before expanding.
 
-**Open.** Central landmark, how the architecture changes with elevation, exact ascent finale, encounter bypasses/boss requirements, death/checkpoint interaction and shortcut persistence. Hub, level select, procedural rooms, randomized run structure and clear-count scaling are not current requirements; see [archive](concept-history.md#december-2026-pivot-archive).
+**Open.** Central landmark, how the architecture changes with elevation, exact ascent finale, encounter bypasses/boss requirements, exact shortcut placement. Saved world changes, including shortcuts, follow [checkpoints and death](progression.md#checkpoints-and-death); persistence through live shifts still needs testing. Hub, level select, procedural rooms, randomized run structure and clear-count scaling are not current requirements; see [archive](concept-history.md#december-2026-pivot-archive).
 
 ## Visual direction
 

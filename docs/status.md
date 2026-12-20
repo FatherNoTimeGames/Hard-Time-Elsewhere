@@ -28,6 +28,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - **Confirmed:** Area pulse is the first power; the isolated enemy demonstrates it, then a low-health teaching pause prompts the manual finisher and automatic pulse. First reward-wall demonstration and three weak follow-up enemies precede the required manual pulse gate to the firearm and shift unlock. This is the single onboarding exception to the optional-power main climb. See [opening progression](levels.md#opening-progression) and [first absorption tutorial](progression.md#first-absorption-tutorial).
 - **Confirmed:** Pause only during the first absorption tutorial; automatic activation only on first-ever power acquisition. Enemy casts cannot trigger power-specific environmental interactions. [Power source rules and tutorial](progression.md#permanent-powers).
 - **Confirmed:** [Inventory and recovery](progression.md#inventory-and-recovery-items): stack-based stored consumables, quick use/cycling anywhere, authored item availability fits inventory capacity so no capacity management. Healing scales off max HP: medieval baseline percentage, cyberpunk half plus armor that absorbs damage one-for-one before health, carries excess damage over to health and persists until depleted (no decay), biopunk three-quarter plus one ailment cure. Exact percentage, armor/ailment, capacities and execution-healing remain open.
+- **Confirmed:** [Checkpoints and death](progression.md#checkpoints-and-death): automatic saves, death reloads the coherent saved world and player state, resources preserved exactly; safe pre/post-encounter placement proposed, full implementation deferred beyond first prototype.
 - **Confirmed:** [Introductory enemy roles](combat.md#introductory-enemy-roles): basic melee pursuer, avoidable-projectile ranged attacker, separate pulse-bearing third type after dagger.
 - **Provisional:** Miniboss, specific firearm, reward (e.g., health), exact layout and short return to familiar geography. 
 - **Confirmed:** [Shift safety](levels.md#shift-cycle-and-blending): reject solid-geometry overlap with in-world drone feedback; allow natural falling if support disappears.
@@ -39,7 +40,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - How to guarantee completion of the first low-health tutorial if the player would kill the enemy normally.
 - Finisher threshold and payoff, power selection input, concrete weapon sidegrades and loadout spots.
 - Exact recovery percentages, armor amount/cap, possible permanent stat upgrades (fixed stats proposed for the first slice), ailment design, inventory UI/stack limits (no management), and health regeneration/finisher recovery.
-- Narrative cause of blending, story trajectory, checkpoints/death and final release scope.
+- Narrative cause of blending, story trajectory, death fiction, exact checkpoint triggers/low-resource safeguards and final release scope.
 - How the prototype feels with the existing room scale, physical controller and actual tablet.
 
 ## Known issues / verification
