@@ -10,7 +10,7 @@ The protagonist is an inmate offered special work release by a corporation testi
 
 ## Presentation and companion drone
 
-**Confirmed retained direction.** The corporation issues a personable AI drone to keep morale up, emphasize the assignment benefits and downplay danger. Friendly, calm, precise delivery contrasts with company policy and danger. Let the drone distort interpretations, but keep practical warnings clear.
+**Confirmed retained direction.** The corporation issues a personable AI drone to keep morale up, emphasize the assignment benefits and downplay danger. Friendly, calm, precise delivery contrasts with company policy and danger. Let the drone distort interpretations, but keep practical warnings clear. When [shift safety](levels.md#shift-cycle-and-blending) rejects a shift because destination geometry obstructs the player, give immediate in-world feedback, preferably through the drone; keep the warning brief and non-pausing. Exact wording, voice/text presentation and repeat behavior are open.
 
 **Confirmed new role.** The drone calls out a newly available power once per unlearned enemy type; see [finisher and absorption](progression.md#manual-finisher-and-absorption). Teach the [first absorption](progression.md#first-absorption-tutorial) through a staged low-health teaching pause that prompts the manual finisher button, not a forced execution or choice menu.
 

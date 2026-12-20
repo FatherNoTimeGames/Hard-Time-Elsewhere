@@ -2,7 +2,7 @@
 
 - **Milestone:** Dimension-shift pivot (documentation only)
 - **Phase:** Design reconciliation complete; existing cathedral art review retained. Next gameplay prototype is proposed, not approved.
-- **Next task:** Confirm the [cathedral shift prototype](scope.md#cathedral-shift-prototype), including first shift-safety test and tutorial completion safeguards. No implementation until approval.
+- **Next task:** Confirm the [cathedral shift prototype](scope.md#cathedral-shift-prototype), including the confirmed shift-safety behavior and tutorial completion safeguards. No implementation until approval.
 
 ## Implementation baseline
 
@@ -26,11 +26,12 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - **Confirmed:** Area pulse is the first power; the isolated enemy demonstrates it, then a low-health teaching pause prompts the manual finisher and automatic pulse. First reward-wall demonstration and three weak follow-up enemies precede the required manual pulse gate to the firearm and shift unlock. This is the single onboarding exception to the optional-power main climb. See [opening progression](levels.md#opening-progression) and [first absorption tutorial](progression.md#first-absorption-tutorial).
 - **Confirmed:** Pause only during the first absorption tutorial; automatic activation only on first-ever power acquisition. Enemy casts cannot trigger power-specific environmental interactions. [Power source rules and tutorial](progression.md#permanent-powers).
 - **Provisional:** Two pre-dagger enemy types, miniboss, specific firearm, reward (e.g., health), exact layout and short return to familiar geography. 
-- **Provisional:** [One small cathedral prototype](scope.md#cathedral-shift-prototype); specific test gate, power and safety behavior are not final designs.
+- **Confirmed:** [Shift safety](levels.md#shift-cycle-and-blending): reject solid-geometry overlap with in-world drone feedback; allow natural falling if support disappears.
+- **Provisional:** [One small cathedral prototype](scope.md#cathedral-shift-prototype); specific layout and safety implementation await testing. Independent loadable world sections and local persistent records are the proposed scale-up approach.
 
 ## Open questions
 
-- Landmark, second shift unlock's location and presentation, onset of blending, shift into blocked geometry/unsupported space, enemy return timing/alert state and encounter activation in blended areas, attacks in flight and other world-state persistence during shifts.
+- Landmark, second shift unlock's location and presentation, onset of blending, fall damage/lethal drops, enemy-body overlap during shifts, enemy return timing/alert state and encounter activation in blended areas, attacks in flight and other world-state persistence during shifts.
 - How to guarantee completion of the first low-health tutorial if the player would kill the enemy normally.
 - Finisher threshold and payoff, power selection input, concrete weapon sidegrades and loadout spots.
 - Narrative cause of blending, story trajectory, checkpoints/death and final release scope.
