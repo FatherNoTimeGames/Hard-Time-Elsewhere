@@ -8,9 +8,9 @@ Progression is discovery, new permanent capabilities and access to alternate rou
 
 **Confirmed.** Each eligible enemy type grants a specific signature power. The first successful [finisher](#manual-finisher-and-absorption) on that type permanently learns its power. Learned powers are retained and never replaced or lost when switching. Equip one at a time and cycle among learned powers whenever desired, including mid-combat. A normal kill does not forfeit a power; another eligible enemy of the type can teach it.
 
-Powers can change combat tactics and unlock optional routes/shortcuts, sometimes in combination with a shift. They should be meaningfully distinct capabilities rather than stronger ranks of the same effect. The main climb will not require any power.
+Powers can change combat tactics and unlock optional routes/shortcuts, sometimes in combination with a shift. They should be meaningfully distinct capabilities rather than stronger ranks of the same effect. The main climb will not require any power. A single early area-pulse teaching gate before shifting is available is proposed but not yet agreed; see [opening progression](levels.md#opening-progression).
 
-**Open.** Final power roster, how many are needed, activation input/normal power cooldowns, active versus passive designs under the one-equipped rule, first automatic equipment versus player selection after absorption, and save/checkpoint persistence implementation. Permanent learning is the requirement; persistence architecture and death handling are not yet chosen. The earlier dash and area pulse are useful candidates, not implemented or approved for the new prototype (see [scope](scope.md#cathedral-shift-prototype)).
+**Open.** Final power roster, how many are needed, activation input/normal power cooldowns, active versus passive designs under the one-equipped rule, first automatic equipment versus player selection after absorption, and save/checkpoint persistence implementation. Permanent learning is the requirement; persistence architecture and death handling are not yet chosen. **Confirmed traversal capability:** Area pulse can destroy a clearly identifiable wall to open a route. **Provisional:** it is the first learned power; its combat behavior and balance (earlier damage/knockback/stun concept) need testing. Dash remains a candidate. The first pulse lesson is separate from dimension shifting. See [opening progression](levels.md#opening-progression) and [prototype scope](scope.md#cathedral-shift-prototype). None of these powers are implemented.
 
 ## Manual finisher and absorption
 
@@ -28,7 +28,7 @@ Powers can change combat tactics and unlock optional routes/shortcuts, sometimes
 
 ## Arsenal
 
-**Confirmed retained direction.** The corporation issues a basic pistol and the sacrificial dagger is acquired in the world as a melee weapon and the prerequisite for the finisher. The dagger's exact placement is open. The prior fixed-role arsenal and variants can inform combat, but the old themed award schedule is superseded.
+**Confirmed retained direction.** The corporation issues a basic pistol and the sacrificial dagger is acquired in the world as a melee weapon and the prerequisite for the finisher. The dagger is the first weapon pickup (after the issued pistol); it remains an actual melee weapon as well as unlocking the finisher. The next acquired weapon is a firearm (shotgun is an example, not a locked choice). See the [opening progression](levels.md#opening-progression) for their proposed pacing and placement. The prior fixed-role arsenal and variants can inform combat, but the old themed award schedule is superseded.
 
 **Provisional candidates carried from earlier design.** Pistol, dagger, rifle, shotgun, shield-compatible one-handed variants, sniper rifle, sawn-off shotgun and larger two-handed melee variant. Bio launcher, railgun, grenades, shield issue timing, lightning and other old equipment ideas require review; none are release promises. Lightning could be reconsidered as an enemy power, not a boss/level unlock or upgrade tree. Traversal gear such as jump boots is not part of the active weapon progression.
 

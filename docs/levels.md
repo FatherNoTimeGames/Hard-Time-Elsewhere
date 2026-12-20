@@ -28,6 +28,21 @@ For example, a landing starts with medieval flooring, cyberpunk railing and biop
 
 Use distinct blockers and alternate paths that make the route change understandable. Design side routes to reconnect to known spaces or offer useful rewards; reserve final decisions on rewards and exact route layouts. Designate weapon-only [loadout locations](progression.md#weapon-loadouts-and-variants) in the map; they do not restrict shifting or power access.
 
+**Open onboarding exception.** The opening below proposes using the first stolen power before shifting is available. Decide whether that single tutorial gate is mandatory or has a non-power route. Do not generalize a mandatory power gate to the subsequent climb until agreed.
+
+## Opening progression
+
+**Confirmed direction.** Begin slowly, in the medieval version, with time to explore, recognize routes and learn combat. The sacrificial dagger is the first weapon to acquire after the issued pistol. Introduce its finisher and first power before introducing a subsequent firearm pickup (e.g., shotgun; exact weapon open) and only then unlock dimension shifting. The first pulse-based traversal lesson must be independent of shifting; introduce combinations later, after the player understands both.
+
+**Provisional opening sequence** (exact layout, encounter placement, miniboss and gate dependency to confirm):
+
+1. A small explorable area with two enemy types, then a larger area reusing those types plus a miniboss. After passing that encounter, collect the sacrificial dagger.
+2. Meet an isolated eligible enemy and manually finish it to absorb the first power, area pulse. Follow with a comparable amount of exploration and combat to practice the new tool.
+3. Discover a visibly destructible wall. Area pulse can break it in medieval; the passage leads to the next acquired weapon (another firearm, e.g., shotgun), then shortly afterward to the dimension-shift unlock. **Provisional:** this route is a single required onboarding gate versus an alternative route; that decision is open under the main-climb rule. If mandatory, provide repeated eligible enemies or another fair way to obtain the power if the first is killed normally.
+4. Almost immediately shift to cyberpunk to reveal a route unavailable in medieval. The counterpart of the previously destroyed wall is intact/closed; a different wall is absent, opening another path. Either backtrack to a previously noticed blockage or take the new route back into a familiar area where another route unlocks. This example teaches that shifting changes geography rather than merely changing appearance.
+
+**Open.** Exact topology, which wall/route leads back, whether the miniboss must be defeated or may be bypassed, how to avoid trapping the player when the old wall closes, and what happens to the destroyed medieval wall on a full shift cycle. Prefer a short meaningful reconnection to a known space over a long forced retrace. The player should not need to memorize unmarked walls. Prototype wall persistence and blocked-space handling before expanding.
+
 **Open.** Central landmark, how the architecture changes with elevation, exact ascent finale, encounter bypasses/boss requirements, death/checkpoint interaction and shortcut persistence. Hub, level select, procedural rooms, randomized run structure and clear-count scaling are not current requirements; see [archive](concept-history.md#december-2026-pivot-archive).
 
 ## Visual direction
