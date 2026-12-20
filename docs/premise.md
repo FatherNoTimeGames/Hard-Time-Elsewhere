@@ -12,7 +12,7 @@ The protagonist is an inmate offered special work release by a corporation testi
 
 **Confirmed retained direction.** The corporation issues a personable AI drone to keep morale up, emphasize the assignment benefits and downplay danger. Friendly, calm, precise delivery contrasts with company policy and danger. Let the drone distort interpretations, but keep practical warnings clear.
 
-**Confirmed new role.** The drone calls out a newly available power once per unlearned enemy type; see [finisher and absorption](progression.md#manual-finisher-and-absorption). Teach the first absorption in a staged encounter without taking control away from the player.
+**Confirmed new role.** The drone calls out a newly available power once per unlearned enemy type; see [finisher and absorption](progression.md#manual-finisher-and-absorption). Teach the [first absorption](progression.md#first-absorption-tutorial) through a staged low-health teaching pause that prompts the manual finisher button, not a forced execution or choice menu.
 
 **Provisional presentation.** Sparse environmental storytelling, issued workwear and corporate industrial hardware, intake labels and short contextual lines. A voiced protagonist, presentation of the homeworld, drone-projected non-pausing interfaces and exact dialogue remain open. The old paused execution preview and hub menu roles are not active plans.
 

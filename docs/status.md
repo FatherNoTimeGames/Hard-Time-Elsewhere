@@ -2,7 +2,7 @@
 
 - **Milestone:** Dimension-shift pivot (documentation only)
 - **Phase:** Design reconciliation complete; existing cathedral art review retained. Next gameplay prototype is proposed, not approved.
-- **Next task:** Resolve the proposed [opening gate](levels.md#opening-progression) (mandatory first pulse lesson or alternate route), then confirm the [cathedral shift prototype](scope.md#cathedral-shift-prototype) and first shift-safety test. No implementation until approval.
+- **Next task:** Confirm the [first absorption tutorial](progression.md#first-absorption-tutorial) pause/automatic-cast scope and [cathedral shift prototype](scope.md#cathedral-shift-prototype), including first shift-safety test. No implementation until approval.
 
 ## Implementation baseline
 
@@ -22,14 +22,15 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - **Confirmed:** [Deliberate combat and controller-first/tablet-friendly development](combat.md); retain [salvager, drone, dagger and shifting technology](premise.md).
 - **Superseded:** Earlier separate-level roguelite, XP/ranks, power replacement and timed/modal execution, and hub-dependent upgrade/return structure. See [historical archive](concept-history.md#december-2026-pivot-archive).
 - **Confirmed:** Slow opening; first acquired weapon is the sacrificial dagger (an actual melee weapon); next weapon pickup is another firearm. Teach the pulse's destructible-wall traversal separately before unlocking shifting. [Opening progression](levels.md#opening-progression).
-- **Provisional:** Two enemy types, miniboss, isolated absorption encounter, pulse-gated firearm/shift path and short return to familiar geography; exact first power and firearm, layout and mandatory gate remain open. See [opening progression](levels.md#opening-progression).
+- **Confirmed:** Area pulse is the first power; the isolated enemy demonstrates it, then a low-health teaching pause prompts the manual finisher and automatic pulse. First reward-wall demonstration and three weak follow-up enemies precede the required manual pulse gate to the firearm and shift unlock. This is the single onboarding exception to the optional-power main climb. See [opening progression](levels.md#opening-progression) and [first absorption tutorial](progression.md#first-absorption-tutorial).
+- **Provisional:** Two pre-dagger enemy types, miniboss, specific firearm, reward (e.g., health), exact layout and short return to familiar geography. Whether the introductory pause and automatic acquisition cast apply to later power unlocks needs confirmation.
 - **Provisional:** [One small cathedral prototype](scope.md#cathedral-shift-prototype); specific test gate, power and safety behavior are not final designs.
 
 ## Open questions
 
 - Landmark, shift into blocked geometry/unsupported space, enemy and world-state persistence during shifts.
-- Whether the first pulse lesson is mandatory as an onboarding-only exception to the main-climb rule; reliable reacquisition if the first eligible enemy is killed normally.
-- First power, finisher threshold and payoff, power selection input, concrete weapon sidegrades and loadout spots.
+- Teaching-only pause/automatic-cast versus later new-power acquisitions, and how to guarantee completion of the first low-health tutorial if the player would kill the enemy normally.
+- Finisher threshold and payoff, power selection input, concrete weapon sidegrades and loadout spots.
 - Narrative cause of blending, story trajectory, checkpoints/death and final release scope.
 - How the prototype feels with the existing room scale, physical controller and actual tablet.
 
