@@ -10,11 +10,17 @@ Keep the existing cathedral work where it fits. Reuse dimensions, collision foot
 
 ## Shift cycle and blending
 
-**Confirmed.** Shifting is a player action that can be invoked anywhere, including combat; no automatic timer or requirement to visit a station. The cycle is:
+**Confirmed.** Shifting is a player action that can be invoked anywhere after its first unlock, including combat; no automatic timer or requirement to visit a station. Access is progressive rather than granting all three dimensions at once:
 
-Medieval → Cyberpunk → Biopunk → Medieval.
+| Progression state | Available shift cycle |
+| --- | --- |
+| Start, before unlock | Medieval only; no shift |
+| First shift unlock in the opening | Medieval ↔ Cyberpunk |
+| Second shift unlock later in the ascent | Medieval → Cyberpunk → Biopunk → Medieval |
 
-At lower elevations the versions are predominantly distinct: the pieces of a local area largely start in the same version. As the player ascends, pieces originating in different versions coexist. A shift advances **each piece from its own current version** by one step. It does not replace the entire world with a single global version.
+The first unlock introduces cyberpunk; the second grants access to biopunk. Shifting cycles only available versions, so the player can return to known places without needing the second unlock. These are traversal capability unlocks, not ranks or XP. The exact location, fiction and pacing of the second unlock are open.
+
+At lower elevations the versions are predominantly distinct: the pieces of a local area largely start in the same version. **Provisional presentation:** introduce substantial three-way blending after biopunk is unlocked; any earlier two-way blending or non-traversable hints of biopunk need separate design approval and must not make biopunk travel available early. As the player ascends, pieces originating in different versions coexist. A shift advances **each piece from its own current version** by one step. It does not replace the entire world with a single global version.
 
 For example, a landing starts with medieval flooring, cyberpunk railing and biopunk doorway. The next shift changes these to cyberpunk flooring, biopunk railing and medieval doorway respectively. Three shifts return the pieces to their original versions, in the absence of other world changes. Frequency and initial placement of mixed regions are authored progression, not a timed cycle.
 
@@ -39,7 +45,7 @@ Use distinct blockers and alternate paths that make the route change understanda
 1. A small explorable area with two enemy types, then a larger area reusing those types plus a miniboss. After passing that encounter, collect the sacrificial dagger.
 2. Teach the [first absorption and area pulse](progression.md#first-absorption-tutorial) in an isolated enemy encounter. The enemy demonstrates the pulse; the player manually triggers the prompted finisher after it reaches low health. The resulting automatic pulse reveals a small nearby reward alcove (health pickup proposed). The next enemy room contains three weak enemies, a deliberate opportunity to manually use the newly learned pulse in combat. Continue with a comparable amount of exploration and combat to practice the new tool.
 3. Reach a second, visibly destructible wall. Manually using pulse to break this wall in medieval is required for progression; it opens the route to the next acquired weapon (another firearm, e.g., shotgun), then shortly afterward to the dimension-shift unlock. The tutorial's automatic wall reveal and this later manual gate are separate. Ensure the tutorial power cannot be permanently missed or the player softlocked; see [first absorption tutorial](progression.md#first-absorption-tutorial).
-4. Almost immediately shift to cyberpunk to reveal a route unavailable in medieval. The counterpart of the previously destroyed wall is intact/closed; a different wall is absent, opening another path. Either backtrack to a previously noticed blockage or take the new route back into a familiar area where another route unlocks. This example teaches that shifting changes geography rather than merely changing appearance.
+4. Almost immediately use the first unlock to shift to cyberpunk (only medieval/cyberpunk are available at this stage) to reveal a route unavailable in medieval. The counterpart of the previously destroyed wall is intact/closed; a different wall is absent, opening another path. Either backtrack to a previously noticed blockage or take the new route back into a familiar area where another route unlocks. This example teaches that shifting changes geography rather than merely changing appearance. Later in the ascent, a distinct second unlock grants biopunk access and expands the cycle as described in [shift cycle and blending](#shift-cycle-and-blending); the second unlock is not part of the opening tutorial.
 
 **Open.** Exact topology, which wall/route leads back, whether the miniboss must be defeated or may be bypassed, how to avoid trapping the player when the old wall closes, and what happens to the destroyed medieval wall on a full shift cycle. Prefer a short meaningful reconnection to a known space over a long forced retrace. The player should not need to memorize unmarked walls. Prototype wall persistence and blocked-space handling before expanding.
 
