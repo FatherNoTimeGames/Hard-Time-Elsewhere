@@ -2,7 +2,7 @@
 
 ## Confirmed progression model
 
-Progression is discovery, new permanent capabilities and access to alternate routes, not numerical growth. There are **no XP systems, ranks, character levels, or linear weapon upgrades**. Enemy combat tuning, weapon availability and optional rewards still need design. Never require a weapon variant to traverse an environmental obstacle; the [main and optional routes](levels.md#routes-and-progression) define traversal progression.
+Progression prioritizes discovery, new permanent capabilities and access to alternate routes over numerical growth. Permanent stat upgrades (such as max health or armor capacity) remain open; fixed stats are proposed for the first vertical slice. There are **no XP systems, ranks, character levels, or linear weapon upgrades**. Enemy combat tuning, weapon availability and optional rewards still need design. Never require a weapon variant to traverse an environmental obstacle; the [main and optional routes](levels.md#routes-and-progression) define traversal progression.
 
 ## Permanent powers
 
@@ -45,10 +45,10 @@ Recovery items come in three thematic forms based on the dimension in which they
 | Origin | Health restored | Additional effect |
 | --- | --- | --- |
 | Medieval | H (% of maximum HP) | None |
-| Cyberpunk | 0.5 × H | Adds temporary health to a separate armor bar that persists until depleted by damage; no time decay |
+| Cyberpunk | 0.5 × H | Adds temporary health to a separate armor bar that absorbs damage before health; excess damage carries over to health. No time decay |
 | Biopunk | 0.75 × H | Cures one ailment |
 
-**Rationale.** Give different dimensions meaningful resource identity and choices besides raw healing. Armor persists until damage depletes it and does not decay while exploring. Exact cyberpunk armor amount, cap and damage absorption formula; ailment types and cure selection; actual healing percentage, UI/bindings and exact inventory capacities remain open. No inventory capacity management as gameplay. Automatic health regeneration and any reward from executions (including healing) remain open. Weapon loadout spots remain weapon-only; inventory is not a return to XP, ranks or linear upgrades.
+**Rationale.** Give different dimensions meaningful resource identity and choices besides raw healing. Armor absorbs incoming damage one-for-one before health, with any excess damage applied to health. It persists until damage depletes it and does not decay while exploring. Exact cyberpunk armor amount and cap; ailment types and cure selection; actual healing percentage, UI/bindings and exact inventory capacities remain open. No inventory capacity management as gameplay. Automatic health regeneration and any reward from executions (including healing) remain open. Weapon loadout spots remain weapon-only; inventory is not a return to XP, ranks or linear upgrades.
 
 ## Arsenal
 
