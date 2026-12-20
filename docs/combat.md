@@ -14,6 +14,10 @@ Use height, cover and different approaches across the [interconnected geography]
 
 **Provisional sprint controls and feedback.** Hold-to-sprint by default with a toggle option. End toggle sprint when movement stops, and cancel on crouch or execution as well as the confirmed firing/aim actions. Do not automatically resume sprint after canceling an aimed or fired action without an intentional sprint input (test hold re-arm behavior). Give unmistakable sprint feedback, e.g. lowered weapon pose, with restrained camera bob/FOV changes. Exact controls and animations remain open.
 
+## Introductory enemy roles
+
+**Confirmed.** The two pre-dagger enemies are a straightforward melee pursuer with readable telegraphed close-range attacks and a ranged attacker with visible, avoidable projectiles. The first teaches spacing/strafe; the second teaches cover and target prioritization. Together they create pressure without complex individual AI. Introduce them separately in the small opening area, then reuse them together in the larger encounter; see [opening progression](levels.md#opening-progression). A separate pulse-bearing third type appears in the isolated first absorption encounter after the dagger is acquired. Enemy visual designs, exact attacks/timing, stats, miniboss and whether the early types have learnable powers later are open.
+
 ## Dimension-specific encounters
 
 **Confirmed direction.** Ordinary enemies belong to their own dimensions. Corresponding areas should generally contain encounters of comparable scope, placement and difficulty, while enemy types, individual positions and behaviors may differ. Shifting to an unengaged counterpart does not transfer aggression from the previous version; its enemies use their normal detection behavior. The player can use a shift to gain breathing room, but should not find an empty equivalent route merely because they changed dimensions.
