@@ -27,6 +27,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - **Confirmed:** Slow opening; first acquired weapon is the sacrificial dagger (an actual melee weapon); next weapon pickup is another firearm. Teach the pulse's destructible-wall traversal separately before unlocking shifting. [Opening progression](levels.md#opening-progression).
 - **Confirmed:** Area pulse is the first power; the isolated enemy demonstrates it, then a low-health teaching pause prompts the manual finisher and automatic pulse. First reward-wall demonstration and three weak follow-up enemies precede the required manual pulse gate to the firearm and shift unlock. This is the single onboarding exception to the optional-power main climb. See [opening progression](levels.md#opening-progression) and [first absorption tutorial](progression.md#first-absorption-tutorial).
 - **Confirmed:** Pause only during the first absorption tutorial; automatic activation only on first-ever power acquisition. Enemy casts cannot trigger power-specific environmental interactions. [Power source rules and tutorial](progression.md#permanent-powers).
+- **Confirmed:** Simple [inventory and recovery](progression.md#inventory-and-recovery-items); medieval flat healing, cyberpunk half healing plus temporary armor health, biopunk three-quarter healing plus one ailment cure. Exact quantities, item handling, armor/ailment and execution-healing rules remain open.
 - **Confirmed:** [Introductory enemy roles](combat.md#introductory-enemy-roles): basic melee pursuer, avoidable-projectile ranged attacker, separate pulse-bearing third type after dagger.
 - **Provisional:** Miniboss, specific firearm, reward (e.g., health), exact layout and short return to familiar geography. 
 - **Confirmed:** [Shift safety](levels.md#shift-cycle-and-blending): reject solid-geometry overlap with in-world drone feedback; allow natural falling if support disappears.
@@ -37,6 +38,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - Landmark, second shift unlock's location and presentation, onset of blending, fall damage/lethal drops, enemy-body overlap during shifts, enemy return timing/alert state and encounter activation in blended areas, attacks in flight and other world-state persistence during shifts.
 - How to guarantee completion of the first low-health tutorial if the player would kill the enemy normally.
 - Finisher threshold and payoff, power selection input, concrete weapon sidegrades and loadout spots.
+- Recovery item pickup/use, inventory constraints, temporary armor behavior, ailment design and health regeneration/finisher recovery.
 - Narrative cause of blending, story trajectory, checkpoints/death and final release scope.
 - How the prototype feels with the existing room scale, physical controller and actual tablet.
 

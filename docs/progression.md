@@ -36,6 +36,18 @@ Powers can change combat tactics and unlock optional routes/shortcuts, sometimes
 
 **Provisional implementation.** Automatically equip the first learned power (there is no other learned power yet) and teach its activation without another modal break. During this special encounter, guarantee the low-health prompt cannot be skipped by lethal overshoot (e.g., temporarily protect the target at the threshold); this is an implementation candidate, not a rule for ordinary enemies. If protection is not used, a reliable retry or another eligible enemy must let the player complete the required unlock. Normal kills must not permanently forfeit acquisition.
 
+## Inventory and recovery items
+
+**Confirmed direction.** Use a relatively simple inventory system (Verho and Queen's Domain are user references for the desired simplicity), not a detailed loot/gear management system. Recovery items come in three thematic forms based on the dimension in which they are found. Let H represent the medieval item healing amount; exact values are not yet fixed.
+
+| Origin | Health restored | Additional effect |
+| --- | --- | --- |
+| Medieval | H (flat health) | None |
+| Cyberpunk | 0.5 × H | Adds temporary health to a separate armor bar |
+| Biopunk | 0.75 × H | Cures one ailment |
+
+**Rationale.** Give different dimensions meaningful resource identity and choices besides raw healing. Exact cyberpunk armor amount, cap, absorption/decay rules; ailment types and cure selection; inventory item stacks/limits, pickup versus manual use, quick-access UI and cross-dimension use remain open. Automatic health regeneration and any reward from executions (including healing) remain open. Weapon loadout spots remain weapon-only; inventory is not a return to XP, ranks or linear upgrades.
+
 ## Arsenal
 
 **Confirmed retained direction.** The corporation issues a basic pistol and the sacrificial dagger is acquired in the world as a melee weapon and the prerequisite for the finisher. The dagger is the first weapon pickup (after the issued pistol); it remains an actual melee weapon as well as unlocking the finisher. The next acquired weapon is a firearm (shotgun is an example, not a locked choice). See the [opening progression](levels.md#opening-progression) for their proposed pacing and placement. The prior fixed-role arsenal and variants can inform combat, but the old themed award schedule is superseded.
@@ -46,4 +58,4 @@ Powers can change combat tactics and unlock optional routes/shortcuts, sometimes
 
 **Confirmed.** Variants are combat sidegrades, not power increases: trade one combat function for another (e.g., sightline/range versus handling, not a universal better rifle). Select or change the weapon loadout/variants only at designated locations in the map; those locations serve weapons, not powers. Switching among already carried weapons during play is distinct from changing the loadout; see [combat](combat.md#weapon-switching).
 
-**Open.** Final weapon and variant roster, which locations grant access, any economy, how many weapons may be carried, wheel layout, ammo/health pickup rules and loadout UI. No XP/rank pickups, hub upgrade trees, or mandatory weapon-specific gates.
+**Open.** Final weapon and variant roster, which locations grant access, any economy, how many weapons may be carried, wheel layout, ammo pickup rules and loadout UI. Health recovery item effects are defined in [inventory and recovery](#inventory-and-recovery-items); exact handling remains open. No XP/rank pickups, hub upgrade trees, or mandatory weapon-specific gates.

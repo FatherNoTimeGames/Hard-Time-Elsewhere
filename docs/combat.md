@@ -32,6 +32,10 @@ When the player leaves a dimension while pursued, its living enemies break pursu
 
 **Confirmed retained direction.** Quick access to weapons in the current loadout during combat; changing the loadout itself is restricted to [designated map spots](progression.md#weapon-loadouts-and-variants). Earlier input proposal: weapon wheel, quick swap between last distinct weapons, next and previous weapon. Exact controller mapping and selection UI are **open**; prioritize controller readability and avoid conflating weapon selection with power cycling or world shifting.
 
+## Recovery and defense
+
+The [inventory and recovery items](progression.md#inventory-and-recovery-items) page owns the confirmed three themed health effects and open rules for temporary armor and ailments. The effect of ordinary executions on health and automatic regeneration is not yet determined.
+
 ## Shield compatibility
 
 **Confirmed.** Include the riot shield as a later optional equipment unlock, not part of the starting pistol kit. It introduces a defensive combat playstyle after the player learns movement, positioning and basic combat; it is never required for traversal or the main climb. One-handed dagger and compatible one-handed ranged weapons (including the pistol) can pair with it; two-handed melee cannot. **Open:** exact acquisition point, how it is selected within equipment/loadout rules, block/attack interaction, durability or other defense tradeoffs, and input bindings. See [arsenal](progression.md#arsenal).
