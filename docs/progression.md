@@ -38,15 +38,17 @@ Powers can change combat tactics and unlock optional routes/shortcuts, sometimes
 
 ## Inventory and recovery items
 
-**Confirmed direction.** Use a relatively simple inventory system (Verho and Queen's Domain are user references for the desired simplicity), not a detailed loot/gear management system. Recovery items come in three thematic forms based on the dimension in which they are found. Let H represent the medieval item healing amount; exact values are not yet fixed.
+**Confirmed direction.** Use a simple stack-based inventory (Verho and Queen's Domain are user references for the desired simplicity), not a detailed loot/gear management system. Collect recovery items into inventory, select/cycle consumables and activate the selected item with a dedicated quick-use input, without opening inventory mid-fight. Items can be used in any dimension regardless of origin. Plan item variety and total authored collectible quantities to fit inventory capacity; do not require players to discard, juggle slots, manage weight, or choose which useful items to leave behind because storage is full. Fixed item-type slots with sufficient stack capacity are a proposed implementation; precise limits and UI remain open.
+
+Recovery items come in three thematic forms based on the dimension in which they are found. Healing scales with maximum health, not a fixed absolute HP amount. Let H represent a yet-to-be-balanced percentage of maximum HP restored by the medieval item, and apply the other ratios to that percentage.
 
 | Origin | Health restored | Additional effect |
 | --- | --- | --- |
-| Medieval | H (flat health) | None |
+| Medieval | H (% of maximum HP) | None |
 | Cyberpunk | 0.5 × H | Adds temporary health to a separate armor bar |
 | Biopunk | 0.75 × H | Cures one ailment |
 
-**Rationale.** Give different dimensions meaningful resource identity and choices besides raw healing. Exact cyberpunk armor amount, cap, absorption/decay rules; ailment types and cure selection; inventory item stacks/limits, pickup versus manual use, quick-access UI and cross-dimension use remain open. Automatic health regeneration and any reward from executions (including healing) remain open. Weapon loadout spots remain weapon-only; inventory is not a return to XP, ranks or linear upgrades.
+**Rationale.** Give different dimensions meaningful resource identity and choices besides raw healing. Exact cyberpunk armor amount, cap, absorption/decay rules; ailment types and cure selection; actual healing percentage, UI/bindings and exact inventory capacities remain open. No inventory capacity management as gameplay. Automatic health regeneration and any reward from executions (including healing) remain open. Weapon loadout spots remain weapon-only; inventory is not a return to XP, ranks or linear upgrades.
 
 ## Arsenal
 
