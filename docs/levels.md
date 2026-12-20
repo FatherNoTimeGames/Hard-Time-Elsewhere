@@ -26,7 +26,7 @@ For example, a landing starts with medieval flooring, cyberpunk railing and biop
 
 **Design rationale.** The player's mental map persists even as routes change, and the mixed areas add new route combinations without introducing another control or randomizing the map. Clear silhouettes, consistent placement and immediately legible changes in traversability matter more than spectacle.
 
-**Open prototype question.** What happens when a requested shift would enclose the player in geometry or remove support? Test collision validation and clear immediate feedback; compare refusing an unsafe shift, shifting with a small safe displacement, or another fair recovery. Do not settle the rule until tested; preserve the on-demand intent, avoid trapping, clipping or punishing an unreadable change. Also determine how enemies, attacks, pickups, doors, damage and previously opened shortcuts persist across shifts. No decision yet that everything exists in every version.
+**Open prototype question.** What happens when a requested shift would enclose the player in geometry or remove support? Test collision validation and clear immediate feedback; compare refusing an unsafe shift, shifting with a small safe displacement, or another fair recovery. Do not settle the rule until tested; preserve the on-demand intent, avoid trapping, clipping or punishing an unreadable change. [Dimension-specific encounter behavior](combat.md#dimension-specific-encounters) defines the general enemy rule, including comparable encounters and enemies returning toward their home positions when absent. Attacks in flight, pickups, doors, damage and previously opened shortcuts across shifts remain open, as does encounter activation in blended areas.
 
 ## Routes and progression
 

@@ -19,6 +19,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 - **Confirmed:** [One interconnected three-version geography and per-piece shift cycle](levels.md#shift-cycle-and-blending), readable ascent and optional power routes. Progressive dimension access: medieval only initially, first unlock toggles medieval/cyberpunk, later second unlock adds biopunk to the cycle.
 - **Confirmed:** [Permanent powers, single equipped power, manual low-health finisher, no XP/ranks, weapon-only loadout spots](progression.md).
+- **Confirmed:** [Dimension-specific encounters](combat.md#dimension-specific-encounters), generally comparable scope/placement/difficulty per version; unengaged populations have independent aggression and pursued enemies return toward home while absent. Low-cost dormant-state simulation is proposed, subject to playtest.
 - **Confirmed:** [Deliberate combat and controller-first/tablet-friendly development](combat.md); retain [salvager, drone, dagger and shifting technology](premise.md).
 - **Superseded:** Earlier separate-level roguelite, XP/ranks, power replacement and timed/modal execution, and hub-dependent upgrade/return structure. See [historical archive](concept-history.md#december-2026-pivot-archive).
 - **Confirmed:** Slow opening; first acquired weapon is the sacrificial dagger (an actual melee weapon); next weapon pickup is another firearm. Teach the pulse's destructible-wall traversal separately before unlocking shifting. [Opening progression](levels.md#opening-progression).
@@ -29,7 +30,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 ## Open questions
 
-- Landmark, second shift unlock's location and presentation, onset of blending, shift into blocked geometry/unsupported space, enemy and world-state persistence during shifts.
+- Landmark, second shift unlock's location and presentation, onset of blending, shift into blocked geometry/unsupported space, enemy return timing/alert state and encounter activation in blended areas, attacks in flight and other world-state persistence during shifts.
 - How to guarantee completion of the first low-health tutorial if the player would kill the enemy normally.
 - Finisher threshold and payoff, power selection input, concrete weapon sidegrades and loadout spots.
 - Narrative cause of blending, story trajectory, checkpoints/death and final release scope.

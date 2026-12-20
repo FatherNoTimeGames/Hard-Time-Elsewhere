@@ -6,6 +6,16 @@ Retain deliberate Doom-like first-person action: responsive movement, impactful 
 
 Use height, cover and different approaches across the [interconnected geography](levels.md). Make rooms approachable from different angles and allow space to learn enemy patterns. Weapon variants change fighting style, while traversal choice belongs to shifting and powers.
 
+## Dimension-specific encounters
+
+**Confirmed direction.** Ordinary enemies belong to their own dimensions. Corresponding areas should generally contain encounters of comparable scope, placement and difficulty, while enemy types, individual positions and behaviors may differ. Shifting to an unengaged counterpart does not transfer aggression from the previous version; its enemies use their normal detection behavior. The player can use a shift to gain breathing room, but should not find an empty equivalent route merely because they changed dimensions.
+
+When the player leaves a dimension while pursued, its living enemies break pursuit of the absent player and return toward their original encounter positions. On returning, the player finds the same enemies, with their ongoing encounter state rather than a freshly spawned fight; previously defeated enemies do not revive simply on shift. Persistence of damage/health is the intended starting rule; exact reset/regen rules around death/checkpoints remain open. This makes luring enemies away and shifting back behind them an unreliable way to skip an encounter, rather than guaranteeing that every fight is mandatory. Encounter geometry, detection and return behavior must support this goal.
+
+**Provisional low-cost simulation.** Save a lightweight record of each inactive enemy (identity, home and last position, health/alive state, return route/progress and time absent). Disable its render, collision, full AI, animation and navigation processing while its dimension is inactive. Approximate return-to-home progress using elapsed time and authored waypoints or a cached valid path; restore the enemy at a plausible point, not inside a wall or player, if the player quickly returns. An instant reset to home is simpler but less convincing for immediate shifts. Compare approaches with a small playtest and measured tablet frame time/memory; avoid simulating all three worlds continuously.
+
+**Open.** Return duration and whether suspicion persists, exact constraints on bypasses, position safety and attacks in flight when shifting, and how enemy encounter groups cycle with blended local geometry. Cross-dimensional pursuers may be introduced later as a distinct enemy type but are not required. See [world shift rules](levels.md#shift-cycle-and-blending).
+
 ## Weapon switching
 
 **Confirmed retained direction.** Quick access to weapons in the current loadout during combat; changing the loadout itself is restricted to [designated map spots](progression.md#weapon-loadouts-and-variants). Earlier input proposal: weapon wheel, quick swap between last distinct weapons, next and previous weapon. Exact controller mapping and selection UI are **open**; prioritize controller readability and avoid conflating weapon selection with power cycling or world shifting.
