@@ -30,7 +30,7 @@ When the player leaves a dimension while pursued, its living enemies break pursu
 
 ## Shield compatibility
 
-**Retained candidate.** One-handed dagger and compatible one-handed ranged weapons (including the pistol) can pair with a shield; a two-handed melee variant cannot. Whether to ship the shield, its initial availability and other equipment decisions are **open**; consult the [arsenal candidates](progression.md#arsenal).
+**Confirmed.** Include the riot shield as a later optional equipment unlock, not part of the starting pistol kit. It introduces a defensive combat playstyle after the player learns movement, positioning and basic combat; it is never required for traversal or the main climb. One-handed dagger and compatible one-handed ranged weapons (including the pistol) can pair with it; two-handed melee cannot. **Open:** exact acquisition point, how it is selected within equipment/loadout rules, block/attack interaction, durability or other defense tradeoffs, and input bindings. See [arsenal](progression.md#arsenal).
 
 ## Detection and alert
 
