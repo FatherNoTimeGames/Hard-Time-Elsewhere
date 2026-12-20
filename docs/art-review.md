@@ -1,6 +1,6 @@
-# Phase 1 · Cathedral art review
+# Existing playable cathedral art review
 
-**Confirmed.** Start the [v1 prototype](scope.md#current-phase) with a controller-first walkthrough. Use keyboard and mouse as the alternative. The Mobile renderer keeps the lighting test close to the tablet workflow. Dimensions, bindings and movement values are provisional. No art imports or add-ons are required.
+**Implemented baseline (retained).** This controller-first art walkthrough predates the dimension-shift pivot and remains playable without modification. Keyboard and mouse are alternatives; the Mobile renderer supports the tablet workflow. Dimensions, bindings and movement values are provisional. No art imports or add-ons are required. It has no combat or shifting; the [proposed new prototype](scope.md#cathedral-shift-prototype) is separate and awaits approval.
 
 ## Run on the tablet
 

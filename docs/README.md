@@ -1,21 +1,21 @@
 # Design index
 
-Start with [project status](status.md) when resuming. This folder is the source of truth for Hard Time Elsewhere.
+Start with [project status](status.md) when resuming. This folder is the source of truth for Hard Time Elsewhere. The December 20, 2026 pivot continues the existing project in place.
 
 | Page | Owns |
 | --- | --- |
-| [Project status](status.md) | Phase, milestone, recent decisions, open questions, and next work |
-| [Cathedral art review](art-review.md) | Run the first build, tune controls, replace art and test traversal |
-| [Premise and world](premise.md) | Player role, tone, and story beats. Contains a marked story spoiler. |
-| [Combat and stealth](combat.md) | Movement, weapons, detection, and assassination |
-| [Progression and execution](progression.md) | Weapon roster, pickups, ranks, stolen powers, and gear persistence |
-| [Levels and hub](levels.md) | Run structure, theme transitions, and hub access |
-| [Prototype and release targets](scope.md) | Proposed prototype questions, success criteria, and 1.0 boundaries |
-| [Environment reference library](environment-references.md) | Image references and modular art notes for the monastery slice and hub |
-| [Character reference library](character-references.md) | Salvager workwear, harness, first-person hardware, and intake details |
-| [Concept history](concept-history.md) | Earlier directions, design references, and working titles |
+| [Project status](status.md) | Phase, implementation baseline, recent decisions, open questions, next work and audits |
+| [Premise and world](premise.md) | Salvager, corporation, drone, technology and story direction |
+| [Interconnected world and shifting](levels.md) | Shared geography, blending rules, traversal and landmark |
+| [Combat and stealth](combat.md) | Combat feel, controls, weapons in combat and detection |
+| [Progression, powers and weapons](progression.md) | Permanent power learning, manual finisher and weapon loadouts |
+| [Prototype and release targets](scope.md) | Proposed cathedral test, success criteria, boundaries and provisional 1.0 target |
+| [Cathedral art review](art-review.md) | Run the unchanged build, tune controls, replace art and test traversal |
+| [Environment reference library](environment-references.md) | Modular architecture, textures, dimension art and historical references |
+| [Character reference library](character-references.md) | Salvager workwear, harness, first-person hardware and intake details |
+| [Concept history and archive](concept-history.md) | Earlier directions, superseded decisions, pinned pre-pivot documents and working names |
 
-**Confirmed** means agreed design. **Provisional** means a proposed rule or test target. **Open** means a decision is still needed. **Deferred** means the current design phase sets the idea aside.
+**Confirmed** means agreed design, not necessarily implemented. **Provisional** means a proposed rule or test target. **Open** means a decision is still needed. **Deferred** means outside the current phase; **Superseded / Archived** means historical material, not an active requirement. See status for what the code actually contains.
 
 ## Maintenance
 

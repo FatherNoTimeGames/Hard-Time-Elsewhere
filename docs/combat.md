@@ -2,53 +2,34 @@
 
 ## Confirmed combat direction
 
-Movement should feel smooth and quick in the spirit of Doom. Guns, a knife, and vertical spaces support different approaches. A rifle can exploit long sightlines and high ground, and a knife can be the basis for most of a run. Stealth should be viable with good positioning and build choices. A failed opening leads into fast first-person combat.
+Retain deliberate Doom-like first-person action: responsive movement, impactful firearms and melee, readable enemy silhouettes, telegraphs, lines of fire and room geometry. Favor a manageable number of threats and deliberate decisions over hordes or twitch execution. Chunky low-poly enemies and pixel textures support combat readability. The player may shift dimensions and [switch learned powers](progression.md#permanent-powers) during fights. There is no XP/rank grind to support the combat loop.
+
+Use height, cover and different approaches across the [interconnected geography](levels.md). Make rooms approachable from different angles and allow space to learn enemy patterns. Weapon variants change fighting style, while traversal choice belongs to shifting and powers.
 
 ## Weapon switching
 
-**Confirmed.** The wheel gives direct access to any unlocked regular weapon at any time, including during combat.
-
-| Input | Result |
-| --- | --- |
-| Weapon wheel | Draw the selected weapon. |
-| Quick swap | Toggle between the current weapon and the last distinct weapon used. |
-| Next weapon | Draw the next unlocked weapon in wheel order. |
-| Previous weapon | Draw the previous unlocked weapon in wheel order. |
+**Confirmed retained direction.** Quick access to weapons in the current loadout during combat; changing the loadout itself is restricted to [designated map spots](progression.md#weapon-loadouts-and-variants). Earlier input proposal: weapon wheel, quick swap between last distinct weapons, next and previous weapon. Exact controller mapping and selection UI are **open**; prioritize controller readability and avoid conflating weapon selection with power cycling or world shifting.
 
 ## Shield compatibility
 
-**Confirmed.** The one-handed sacrificial dagger is the shield-compatible melee weapon. Its two-handed variant requires both hands. The shield also pairs with compatible one-handed ranged weapons, including the starting pistol.
-
-**Provisional.** The corporation issues a riot shield alongside the starter pistol.
-
-## Usable equipment
-
-**Confirmed.** Throwable grenades and jump boots are usable outside the weapon wheel. See the [themed weapon plan](progression.md#themed-weapon-plan) for their unlock points.
-
-**Open.** Decide how these items are activated and how their uses recharge or replenish.
+**Retained candidate.** One-handed dagger and compatible one-handed ranged weapons (including the pistol) can pair with a shield; a two-handed melee variant cannot. Whether to ship the shield, its initial availability and other equipment decisions are **open**; consult the [arsenal candidates](progression.md#arsenal).
 
 ## Detection and alert
 
-**Confirmed for the initial design.** Use sightlines for direct detection. Standing players can be spotted from any direction within sight range. Crouching narrows direct detection to a forward cone. Nearby enemies can investigate a crouched kill from any direction, simulating one consequence of noise through a death event. A dedicated sound and footstep system is deferred.
+**Retained design direction; details provisional for the pivot.** The existing stealth proposal uses sightlines, crouching, quiet lethal openings and local investigation after deaths; ordinary combat begins when quiet kills fail. Stealth should offer a different approach, not require ranks or damage upgrades. Evaluate these rules against on-demand shifting before committing implementation:
 
-| Opening attack | Result |
+| Opening attack | Prior rule to revalidate |
 | --- | --- |
-| Crouched and lethal in one hit | Enemies inside their death-detection radius move toward the kill location. The kill triggers a local investigation. An enemy that sees the player can engage. |
-| Standing and lethal in one hit | The whole room alerts and engages. |
-| The target survives the opening hit in either stance | The target has time to cry out. The whole room alerts and engages. A quick follow-up shot still counts as a multi-hit kill. |
+| Crouched and lethal in one hit | Nearby enemies investigate the location; only detected players are engaged. |
+| Standing and lethal in one hit | The room alerts. |
+| Target survives the opening hit | Target can cry out; room alerts. |
 
-The one-hit requirement makes assassination a calculated risk. Opening on a target that survives gives up the quiet approach, even when the player was crouched. A local investigation can also open a route as enemies leave their posts.
+Prior direct detection proposal: standing players detectable in all directions within range, crouching narrows direct vision to a forward cone (about 90° as an initial test value). Investigations use a separate all-direction death detector. A dedicated sound/footstep system remains **deferred**. Detection ranges, line-of-sight blocking and how alert state follows shifting are **open**. Room-wide alert needs rethinking for interconnected spaces.
 
-**Provisional.** Start testing with a crouched vision cone of about 90°. The 360° death detector is separate from direct vision while crouched. Twice the normal sight range is one interpretation of the proposed detector and remains a tuning assumption. Test an immediate alert on a surviving hit.
+## Assassination versus finisher
 
-**Open.** Decide how walls, floors, and room boundaries affect death detection, whether ordinary visual detection spreads to the room, and how multi-projectile attacks are grouped into one opening attack. Tune detection ranges and investigation behavior in rooms with height changes.
+**Retained stealth candidate.** A guaranteed lethal attack may show an Assassinate cue, factoring in predictable backstab damage, not random critical hits. Backstabs reward positioning regardless of stance. This is distinct from the [manual dagger finisher](progression.md#manual-finisher-and-absorption), which is now a low-health action used for power absorption and repeat eligible takedowns. No stealth or assassination implementation yet; exact rules and boss interactions remain open.
 
-## Assassination and backstabs
+## Controls and combat feedback
 
-**Confirmed.** Provide an **Assassinate** prompt or equivalent cue when an attack can kill in one hit on guaranteed damage. Include the applicable backstab bonus in that calculation and exclude random critical damage. Backstabs grant bonus damage regardless of stance. Crouching controls the alert response under the rules above. Reliable backstab damage gives knife builds room to invest in stealth and survivability as well as damage.
-
-**Provisional.** Show the cue on the regular knife attack while crouched and in range, updating it if the target moves or turns. Start tuning around ordinary targets being reliable backstab kills and tougher targets rewarding knife upgrades. A quiet kill can produce normal enemy pickups through [regular progression](progression.md#regular-progression).
-
-**Provisional boss interaction.** An assassin may be able to open a boss fight with a high-damage backstab. The opener gives the build an advantage for the [required boss fight](levels.md#encounter-bypasses).
-
-**Terminology.** Assassination is a guaranteed lethal attack under the stealth rules. [Execution](progression.md#execution-and-replacement) is the separate action used to steal a power.
+**Confirmed development direction.** Controller first with keyboard and mouse alternatives; keep the Godot project modular, tablet-friendly, and frequently tuned values exposed in the Inspector. Shifting and power selection must stay accessible during combat without station visits. Do not repurpose review-only controls permanently before designing the combat input map. Use clear contextual prompts rather than modal pauses for absorption. Exact bindings, power activation and movement options await prototype design. Current controls are only the [walkthrough controls](art-review.md#controls).

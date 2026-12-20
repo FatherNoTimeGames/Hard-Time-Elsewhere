@@ -1,6 +1,6 @@
 # Character reference library
 
-Working visual direction for the [salvager](premise.md#confirmed-direction). Use inexpensive institutional workwear as the base, with heavy hardware where the corporation needs a tool to work reliably. The hardware, stamped labels, and layers of repairs can carry the industrial tone established by the [hub references](environment-references.md#hub-references).
+Working visual direction for the [salvager](premise.md#confirmed-direction). Use inexpensive institutional workwear as the base, with heavy hardware where the corporation needs a tool to work reliably. The hardware, stamped labels, and layers of repairs can carry the industrial tone illustrated by the [historical hub references](environment-references.md#hub-references).
 
 | Study | Start here |
 | --- | --- |
@@ -67,4 +67,4 @@ Working visual direction for the [salvager](premise.md#confirmed-direction). Use
 
 ## First asset pass
 
-Start with one sleeve and glove silhouette, then check the wrist terminal with the pistol and dagger raised. The full coveralls and harness can be blocked out on the same body reference. Add the intake details where the player can see them. The [Execution transformation](progression.md#execution-and-replacement) needs a clear starting forearm silhouette.
+Start with one sleeve and glove silhouette, then check the wrist terminal with the pistol and dagger raised. The full coveralls and harness can be blocked out on the same body reference. Add the intake details where the player can see them. A clear starting forearm silhouette may support the [manual dagger finisher](progression.md#manual-finisher-and-absorption). The previous transformation treatment is a historical candidate, not an approved finisher animation.

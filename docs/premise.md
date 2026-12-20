@@ -2,45 +2,24 @@
 
 ## Confirmed direction
 
-The protagonist is an inmate offered a special work release by a corporation testing new interdimensional travel technology. They serve their sentence as an indentured salvager. The deal gets them outside prison and sends them through the crossings on corporate terms.
+The protagonist is an inmate offered special work release by a corporation testing interdimensional travel technology. They serve their sentence as an indentured salvager, exploring hostile reality variants on corporate terms. Keep the work-release framing, the companion drone, the sacrificial dagger, and entity-powered technology. The early expedition can feel exciting and pioneering before the corporate conditions and strangeness take on more weight.
 
-The early expedition should feel genuinely exciting. The salvager gets to be a pioneer, discover impossible places, and fight monsters. If the character has a voice, the first level can make that excitement more apparent as they see what the technology lets them do. The gap between the corporation's offer of freedom and the conditions attached to it gives the player character a reason to have mixed feelings about home.
+**Confirmed pivot.** The technology now enables on-demand dimension shifting, not portal travel between separate levels. The medieval, cyberpunk and biopunk versions share one geography and progressively coexist as the player ascends; the rules and still-undecided landmark live in [world design](levels.md).
 
-The worlds have room for wildly different genres, weapons, powers, and enemies. The strange part can be hinted at by what happens to the space around the player as [one level gives way to another](levels.md#confirmed-transition-sequence). The visual direction began with low-poly solo horror. It remains a useful starting point for eerie atmosphere and a manageable asset workload. The stronger setting reference is now the gradual environmental transformation described in [the Voin discussion](concept-history.md#references-and-concept-shifts).
+**Provisional lore.** The corporation's entity-powered technology may cause the worlds to blend. It is a working explanation, not a settled cause or new story beat. The earlier idea that cathedral occult worship and the company's technology draw on the same entity remains useful, but the entity's nature, connection, reveal and consequences are open. Preserve existing art and story material without assuming the former level sequence.
 
-## Provisional presentation
+## Presentation and companion drone
 
-- If the homeworld appears, Judge Dredd is a reference for its authoritarian tone. Intake forms, company terminals, automated instructions, or cheerful work-release branding could establish it with little dialogue.
-- The character's voice and how much of the homeworld appears are open. Environmental details and short lines are enough to start testing the tone.
+**Confirmed retained direction.** The corporation issues a personable AI drone to keep morale up, emphasize the assignment benefits and downplay danger. Friendly, calm, precise delivery contrasts with company policy and danger. Let the drone distort interpretations, but keep practical warnings clear.
 
-## Companion drone
+**Confirmed new role.** The drone calls out a newly available power once per unlearned enemy type; see [finisher and absorption](progression.md#manual-finisher-and-absorption). Teach the first absorption in a staged encounter without taking control away from the player.
 
-**Confirmed voice direction.** The corporation issues a personable AI drone alongside the salvager. It is designed to keep morale up, emphasize the benefits of assignments, and downplay the danger. Keep the delivery friendly, calm, and precise. Use GLaDOS from *Portal* as a tonal reference for measured delivery, dry praise, and unsettling logic. The drone's language comes from the corporation and its work-release program. The drone cites company policy as the deciding authority on what the salvager supposedly saw, felt, or agreed to. It treats any correction as a personal favor. Keep practical warnings clear enough to act on and let the drone distort the interpretation of events. The *Boltgun* servitor is a reference for commentary that responds to the player's immediate surroundings.
+**Provisional presentation.** Sparse environmental storytelling, issued workwear and corporate industrial hardware, intake labels and short contextual lines. A voiced protagonist, presentation of the homeworld, drone-projected non-pausing interfaces and exact dialogue remain open. The old paused execution preview and hub menu roles are not active plans.
 
-**Provisional interface direction.** The drone can project most in-world menus, including the [Execution preview](progression.md#execution-and-replacement), weapon wheel, upgrade choices, and menus at [hub stations](levels.md#hub-stations). Use the standard interface for the system and pause menus.
+Tone examples retained from earlier design:
+- “You followed every instruction. Company policy calls that voluntary participation. Excellent initiative.”
+- “Yes, I saw the door move. Company policy says only one of us can be wrong. I’ve taken care of the paperwork.”
 
-**Sample lines for tone.**
+## Story and death
 
-- The salvager follows a mandatory instruction. “You followed every instruction. Company policy calls that voluntary participation. Excellent initiative.”
-- A room visibly shifts. “Yes, I saw the door move. Company policy says only one of us can be wrong. I’ve taken care of the paperwork.”
-
-## Death and return
-
-**Open.** Explain how the salvager can come back after dying. The explanation needs to fit the run loop and make sense throughout the story.
-
-## Story arc
-
-<details>
-<summary>Mid-game story spoiler</summary>
-
-**Confirmed.** The salvager unexpectedly loses contact mid-game and finds themself stranded. Their main goal changes from exploration to getting home. A normal expedition routine should first establish what contact with home feels like, so the player feels the disruption when it disappears.
-
-**Confirmed world state.** The character's voyages and experiences are real. The [hub's visual design](levels.md#hub-visual-direction) can raise the possibility of a simulation. After communication is lost, the salvager may voice that suspicion as a way of making sense of what they are experiencing.
-
-**Provisional reveal.** The corporation has been drawing on the same entity the cathedral's occult worship is connected to in order to power its interdimensional travel machine. The player can piece that together gradually through the cathedral and travel machine's shared visual effects. The timing and extent of the reveal are open.
-
-The emotional turn is the desire for familiarity. Even with a chance to become a free-roaming adventurer in the spirit of Space Dandy, the character is alone in places they barely understand. Home remains the place they recognize, even though they are a prisoner there.
-
-**Open.** The cause of the disruption, the exact milestone that triggers it, and the corporation's role afterward are undecided. See [the hub discussion](levels.md#hub) for a proposed way to make the change tangible.
-
-</details>
+**Open.** Keep the established premise but do not invent a replacement plot. The previous loss-of-contact/stranded motivation and return-home arc are carry-forward candidates for review against the new climb, not a required mid-level event. The cause and timing, homeworld role, ascent destination, ending, death/return fiction and checkpoint structure are unresolved. The prior narrative and marked spoiler are preserved in the [pre-pivot premise](https://github.com/FatherNoTimeGames/Hard-Time-Elsewhere/blob/5d29eebb00336aa15e54d8c7ca522ca0c511f08e/docs/premise.md#story-arc).

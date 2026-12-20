@@ -2,7 +2,7 @@
 
 See the [character reference library](character-references.md) for the salvager's outfit and first-person equipment.
 
-Visual references for the [monastery slice](scope.md#first-execution-graybox), the [level transition](levels.md#confirmed-transition-sequence), and the [orbital-observatory hub](#hub-references). Images link to their sources. Use them to study form, lighting, and staging for original game art.
+Visual references for the [retained cathedral](art-review.md), [three-version geography](levels.md#visual-direction), and [historical orbital-observatory hub](#hub-references). Images link to their sources. These are studies for original art, not a fixed asset list. Earlier transition and hub references are retained for potential reuse, not active level/hub requirements.
 
 | If you are making… | Start here |
 | --- | --- |
@@ -10,10 +10,10 @@ Visual references for the [monastery slice](scope.md#first-execution-graybox), t
 | Everyday paving, inlaid borders, and geometric floor motifs | [Monastery floor references](#monastery-floor-references) |
 | Main wall masonry and repeating stone | [Fontenay Abbey wall masonry](#fontenay-abbey-wall-masonry) and [Monastery wall texture references](#monastery-wall-texture-references) |
 | The stairs at either end | [Wells Cathedral chapter-house stairs](#wells-cathedral-chapter-house-stairs) and [Mont-Saint-Michel Grand Degré](#mont-saint-michel-grand-degr%C3%A9) |
-| The dagger hallway and repeated vault bays | [Fountains Abbey cellarium](#fountains-abbey-cellarium) |
+| Repeated vault bays and potential dagger staging | [Fountains Abbey cellarium](#fountains-abbey-cellarium) |
 | Railing, gate, and ritual dressing | [Italian iron grille at The Met](#italian-iron-grille-at-the-met) and [Hallstatt ossuary](#hallstatt-ossuary) |
 | Spreading corruption and impossible stonework | [Cathedral corruption](#cathedral-corruption) |
-| The monastery-to-sci-fi crossing | [Sector Mechanicus gantries](#sector-mechanicus-gantries) |
+| A cyberpunk version of raised walkways | [Sector Mechanicus gantries](#sector-mechanicus-gantries) |
 
 ## Durham Cathedral nave
 
@@ -150,7 +150,7 @@ See [the playable material setup](art-review.md#replace-the-art) to test these s
 
 [![A violet warp portal lights nearby flooring in Warhammer 40,000: Boltgun](https://images.squarespace-cdn.com/content/v1/6344dddb07485b0c13fc78c5/739b8efd-d0ec-4db4-a1e3-1b6b70063dcd/Warhammer%2B40%2C000_%2BBoltgun_20250609195118.jpg)](https://www.zacharygillis.com/filetwo/warhammer-40000-boltgun)
 
-**Study.** Use this still for saturated violet against dark masonry. Watch the moving footage for how shifting color changes the sense of depth as the camera moves. Our first test is a masked parallax patch that appears to sit below solid stone on the approach to the dagger.
+**Study.** Use this still for saturated violet against dark masonry. Watch the moving footage for how shifting color changes the sense of depth as the camera moves. The earlier masked parallax patch is a deferred art test, not part of the shift prototype.
 
 **Sources.** *Warhammer 40,000: Boltgun* screenshot via [Zachary Gillis](https://www.zacharygillis.com/filetwo/warhammer-40000-boltgun). [Touched By The Warp gameplay by Shadefyre](https://www.youtube.com/watch?v=oW4VclhAk94).
 
@@ -158,17 +158,17 @@ See [the playable material setup](art-review.md#replace-the-art) to test these s
 
 [![M. C. Escher's Relativity lithograph with staircases pointing in incompatible directions](https://api.nga.gov/iiif/e6eb5003-aa1d-4425-b604-aef1c71d0346/full/%21800%2C800/0/default.jpg)](https://www.nga.gov/artworks/54256-relativity)
 
-**Study.** See how recognizable stairs and landings can appear indoors at impossible orientations. A provisional monastery test could start with one duplicated arch at an angle, then use more arches or stair pieces to make the spread visible across a room.
+**Study.** See how recognizable stairs and landings can appear indoors at impossible orientations. The prior impossible-masonry experiment is deferred; prioritize legible shared geometry and routes first.
 
 **Source.** [M. C. Escher, *Relativity*, National Gallery of Art](https://www.nga.gov/artworks/54256-relativity).
 
-## Sci-fi crossing
+## Cyberpunk architecture references
 
 ### Sector Mechanicus gantries
 
 [![Games Workshop's Sector Mechanicus Transterranic Gantries](https://assets.warhammer-community.com/img/40k_mto-dec08-gantries-qgvuha3wdo.jpg?format=webp&width=2560)](https://www.warhammer-community.com/en-gb/articles/ofvfo32r/build-a-mechanicus-themed-battlezone-with-a-christmas-made-to-order-terrain-drop/)
 
-**Study.** Look at how the raised walkways, braces, deck panels, and railing repeat. Let the monastery hallway's stone bays give way to these lighter steel supports while the path through the hall stays readable.
+**Study.** Look at how the raised walkways, braces, deck panels, and railing repeat. Study how a cyberpunk version of existing stone bays could use lighter steel supports while retaining the original spatial references.
 
 **Pieces.** Grated walkway, angled brace, support upright, railing segment, and cable run.
 
@@ -176,7 +176,7 @@ See [the playable material setup](art-review.md#replace-the-art) to test these s
 
 ## Hub references
 
-Use these alongside the [open-deck hub direction](levels.md#hub-visual-direction) and [hub station plan](levels.md#hub-stations).
+**Archived context.** The former observatory hub and station plan are not active requirements. Keep these sources for industrial hardware and cyberpunk art studies; see the [historic design archive](concept-history.md#december-2026-pivot-archive).
 
 | If you are making… | Start here |
 | --- | --- |

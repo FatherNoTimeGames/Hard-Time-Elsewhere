@@ -1,21 +1,46 @@
-# Concept history
+# Concept history and archive
 
-The current design is in the [design index](README.md). This page records the routes that led to it and names that were considered.
+The [design index](README.md) is the current source of truth. This page is historical, not a feature backlog.
+
+## December 2026 pivot archive
+
+The complete exact pre-pivot design and code are retained in [main at commit 5d29eebb](https://github.com/FatherNoTimeGames/Hard-Time-Elsewhere/tree/5d29eebb00336aa15e54d8c7ca522ca0c511f08e). No history rewrite, deletion of game assets, or new repository is needed. Historical decisions below are superseded, not active requirements.
+
+| Archived design | Replacement / disposition |
+| --- | --- |
+| Separate themed roguelite stages, transition rooms/halls, mid-level reward halls, four core levels plus possible finale, procedural assembly/random mode, clear-count enemy scaling | [One authored interconnected dimension-shifting ascent](levels.md); old generation and run rules superseded. |
+| Hub return ending a run, level selection, weapon fabricator purchases, hub station plan, observatory and upgrades | Not an active loop. [Weapon-only map loadout locations](progression.md#weapon-loadouts-and-variants) replace hub-dependent loadouts; hub art references retained, hub/return and story presentation deferred/open. |
+| Weapon XP, ranks, pickups and linear upgrades, regular/passive progression, stolen rank 1–5, active/passive slot proposals | [Permanent one-equipped powers](progression.md#permanent-powers) and combat-only weapon sidegrades. No XP, ranks or levels. |
+| Full-health execution, pause preview and confirmation, long cooldown, forced replacement/reset, automatic power activation at acquisition | [Manual low-health finisher](progression.md#manual-finisher-and-absorption); no replacement or forfeiture. Automatic acquisition effects deferred for review. |
+| Old boss-awarded Lightning Bolt, themed weapon rollouts, jump boots, hub spells and persistent gear economy | Superseded schedule/upgrade rules. [Arsenal candidates](progression.md#arsenal) retained for review; no weapon variants as traversal gates. |
+| Old execution-pressure and transition-hall prototypes, rank and XP stealth tests | [New cathedral shift prototype](scope.md#cathedral-shift-prototype) proposed; existing playable art review preserved. |
+| Portal machine as a door to separate expeditions; old fixed mid-game contact-loss sequence | [Dimension-shift technology](premise.md); prior personal arc is a candidate for review, no new story invented. |
+| Historical environment art concepts including occult parallax and the hub | References remain for study; specific scene/level/hub plans are archived or deferred. |
+
+### Original documents (archived snapshots)
+
+- [Premise and story (includes marked spoiler)](https://github.com/FatherNoTimeGames/Hard-Time-Elsewhere/blob/5d29eebb00336aa15e54d8c7ca522ca0c511f08e/docs/premise.md)
+- [Levels, hub and random mode](https://github.com/FatherNoTimeGames/Hard-Time-Elsewhere/blob/5d29eebb00336aa15e54d8c7ca522ca0c511f08e/docs/levels.md)
+- [Progression and execution](https://github.com/FatherNoTimeGames/Hard-Time-Elsewhere/blob/5d29eebb00336aa15e54d8c7ca522ca0c511f08e/docs/progression.md)
+- [Combat and stealth](https://github.com/FatherNoTimeGames/Hard-Time-Elsewhere/blob/5d29eebb00336aa15e54d8c7ca522ca0c511f08e/docs/combat.md)
+- [Earlier prototype and release scope](https://github.com/FatherNoTimeGames/Hard-Time-Elsewhere/blob/5d29eebb00336aa15e54d8c7ca522ca0c511f08e/docs/scope.md)
+- [Prior status](https://github.com/FatherNoTimeGames/Hard-Time-Elsewhere/blob/5d29eebb00336aa15e54d8c7ca522ca0c511f08e/docs/status.md)
 
 ## References and concept shifts
 
 | Status | Discussion | What carried forward |
 | --- | --- | --- |
-| Deferred | The original idea paired solo low-poly horror with Witcher-like rural folklore. The possible player roles were a traveling hunter, a rural warden, or a villager. A suggested first encounter was a mill investigation. A later systems-first variant used noise and a trap to make a creature hunt the player. | The small-team production goal and an interest in eerie environmental storytelling. The setting moved beyond Witcher-style folklore, and the single-monster trap pitch gave way to a run-based game. |
-| Deferred | Other run-based options were a survivors-like with persistent spatial wards and a turn-based roguelite about redirecting enemy attacks into each other. | The preference for one clear hook, reusable assets, and interactions that generate different outcomes. |
-| Confirmed reference | Doom supplied the movement and shooter reference. An early FPS concept made the last kill change the next shot. Other versions let the player bind a power mid-fight or draft a kill reward after a room. | Deliberate target selection and the consequences of taking a new ability became the separate [execution mechanic](progression.md#execution-and-replacement). |
-| Confirmed reference | Mortal Sin supplied the stage-to-stage shorthand. Its developer describes building levels from handcrafted rooms and varying enemy, trap, and reward placements. | Distinct levels with more verticality, guns, and an emphasis on enemy pickups. The exact room-generation model remains provisional. [Mortal Sin on Steam](https://store.steampowered.com/app/1494810/Mortal_Sin/) |
-| Confirmed reference | In Voin, the player described an ice castle whose ceilings and walls gradually take on a star field, then lead into a related space with a cosmic sky. | The gradual shift between environments inspired the [themed transition hallway](levels.md#confirmed-transition-sequence). The project uses its own settings and layouts. |
-| Deferred | Player roles included a monster hunter, warden, villager, refuge keeper, and stranded traveler, as well as a salvage runner. | The chosen [premise](premise.md) pairs an indentured salvager with an understated personal arc. |
+| Archived | Solo low-poly horror and Witcher-like rural folklore; systems-first noise and traps. | Eerie atmosphere, environmental storytelling, manageable production. |
+| Archived | Survivors-like persistent spatial wards, turn-based roguelite redirecting enemy attacks. | One clear hook and reusable interactions. |
+| Retained reference | Doom movement and FPS combat; earlier last-kill power or reward-draft concepts. | Deliberate target choice and signature powers, now permanently learned. |
+| Archived structure reference | Mortal Sin stage-to-stage handcrafted room variation. | Modular authored geometry, not randomized runs. [Mortal Sin on Steam](https://store.steampowered.com/app/1494810/Mortal_Sin/) |
+| Retained reference | Voin's gradual ice/cosmic environmental blending. | Readable shared geography and visual transitions, now on-demand cycling of individual pieces. |
+| Confirmed reference | King's Field / Queen's Domain exploration. | Shortcuts and familiar places seen from unexpected angles. |
+| Archived | Earlier player roles: hunter, warden, villager, refuge keeper, stranded traveler. | The work-release salvager remains. |
 
 ## Working names
 
-**Selected for the repository.** Hard Time Elsewhere. **Short description.** Surreal FPS roguelite.
+**Selected for the repository.** Hard Time Elsewhere. **Original short description (archived).** Surreal FPS roguelite. Current: surreal first-person action-exploration.
 
 The search moved from folklore terms toward surreal world transitions, then toward the combination of combat, prison work release, and interdimensional travel. Foreign Matter was an early favorite for its clinical, eerie tone.
 

@@ -1,24 +1,39 @@
 # Project status
 
-- **Milestone** V1 prototype
-- **Phase** 1 · [Cathedral art review](art-review.md), ready for the first tablet playtest
-- **Next task** Swap in one floor texture and walk the [review route](art-review.md#first-pass) with a controller. Compare the two lighting presets and report stick feel, floor readability and frame pacing.
+- **Milestone:** Dimension-shift pivot (documentation only)
+- **Phase:** Design reconciliation complete; existing cathedral art review retained. Next gameplay prototype is proposed, not approved.
+- **Next task:** Confirm the [cathedral shift prototype](scope.md#cathedral-shift-prototype), including the candidate optional power route and first shift-safety test. No implementation until approval.
+
+## Implementation baseline
+
+Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGames/Hard-Time-Elsewhere/commit/5d29eebb00336aa15e54d8c7ca522ca0c511f08e).
+
+| Implemented in Godot | Designed only / absent |
+| --- | --- |
+| [Playable cathedral review](../game/review/art_review.tscn): 18 × 24 m room, aisle, medallion, two stairs, 3 m balcony/landings, placeholder materials, closed door markers and collision | Interconnected ascent and actual routes outside the room; three dimension versions, on-demand shifting, local blending, shift safety |
+| [Walker](../game/player/walker.gd): analog walk/strafe, controller/mouse look, inspection speed, gravity/collision, Inspector tuning, reset; keyboard alternative | Combat, weapons, melee, enemies/AI, health, damage, stealth, finisher/absorption, powers, loadouts or persistence |
+| [Review script](../game/review/art_review.gd): reset, guide and neutral/torchlit lighting toggle, controller-aware guide; [project](../project.godot) uses Mobile renderer | Story, drone dialogue, dagger pickup, hub, progression and final textures/models |
+| [Synthetic traversal regression](../game/tests/walkthrough.gd) | Gameplay prototype tests |
 
 ## Recent decisions
 
-- **Confirmed** Start with a walkable [two-floor room](scope.md#current-phase) to review modular art before expanding movement or combat.
-- **Confirmed** Use a controller first, with keyboard and mouse available. [Setup and controls](art-review.md#controls)
-- **Provisional** Test Godot Mobile, separate visual meshes and collision, and shared materials so edits can be checked across the room. [Art workflow](art-review.md#replace-the-art)
+- **Confirmed:** [One interconnected three-version geography and per-piece shift cycle](levels.md#shift-cycle-and-blending), readable ascent and optional power routes.
+- **Confirmed:** [Permanent powers, single equipped power, manual low-health finisher, no XP/ranks, weapon-only loadout spots](progression.md).
+- **Confirmed:** [Deliberate combat and controller-first/tablet-friendly development](combat.md); retain [salvager, drone, dagger and shifting technology](premise.md).
+- **Superseded:** Earlier separate-level roguelite, XP/ranks, power replacement and timed/modal execution, and hub-dependent upgrade/return structure. See [historical archive](concept-history.md#december-2026-pivot-archive).
+- **Provisional:** [One small cathedral prototype](scope.md#cathedral-shift-prototype); specific test gate, power and safety behavior are not final designs.
 
 ## Open questions
 
-- Does the walkthrough meet the [expansion criterion](scope.md#current-phase) on the tablet?
-- Which enemy behaviors and positions will make the [execution test](scope.md#first-execution-graybox) useful? Final tuning, [stealth bypasses](levels.md#encounter-bypasses), [stolen slots](progression.md#stolen-power-progression), [death and return](premise.md#death-and-return) and [release scope](scope.md#provisional-10-target) remain open.
+- Landmark, shift into blocked geometry/unsupported space, enemy and world-state persistence during shifts.
+- First power, finisher threshold and payoff, power selection input, concrete weapon sidegrades and loadout spots.
+- Narrative cause of blending, story trajectory, checkpoints/death and final release scope.
+- How the prototype feels with the existing room scale, physical controller and actual tablet.
 
-## Known issues
+## Known issues / verification
 
-Godot 4.8 headless import, startup and [synthetic traversal](art-review.md#regression-check) pass. Tablet graphics, physical controls and mouse capture are unverified. The room has placeholder art and closed doors. Combat and touch controls are outside this phase.
+Godot 4.8 headless import, startup and synthetic walkthrough pass on the pre-pivot tree, reconstructed and checked against its Git blob hashes. Tablet graphics, physical input, pointer capture, and graphical performance remain unverified. No gameplay or art files were changed by the documentation pivot. The cathedral doors are closed, and the room is placeholder art.
 
 ## Consistency audit
 
-**Last full audit** [`ae91a4bcdfe863898e755ed35b0e4b4afb8ddce6`](https://github.com/FatherNoTimeGames/Hard-Time-Elsewhere/commit/ae91a4bcdfe863898e755ed35b0e4b4afb8ddce6). The first playable milestone came 18 commits after the previous audit. Reviewed 12 Markdown pages, decision ownership, 116 internal links and anchors, 50 resource references and the Godot dependency. Verified clean import, startup and the controller route in both directions. See the [counting procedure](README.md#maintenance). The audit record itself is the first subsequent commit.
+Previous full audit: [`ae91a4bcdfe863898e755ed35b0e4b4afb8ddce6`](https://github.com/FatherNoTimeGames/Hard-Time-Elsewhere/commit/ae91a4bcdfe863898e755ed35b0e4b4afb8ddce6). Two subsequent commits preceded this pivot, from Git's compare history. A new full audit accompanies this milestone; record the audited pivot commit after remote verification. See [counting procedure](README.md#maintenance).
