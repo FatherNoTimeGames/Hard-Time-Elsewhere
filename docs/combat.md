@@ -6,6 +6,14 @@ Retain deliberate Doom-like first-person action: responsive movement, impactful 
 
 Use height, cover and different approaches across the [interconnected geography](levels.md). Make rooms approachable from different angles and allow space to learn enemy patterns. Weapon variants change fighting style, while traversal choice belongs to shifting and powers.
 
+## Baseline movement and sprint
+
+**Agreed direction.** Responsive, moderate walking and strafing with unlimited sprinting as a traversal aid, not a stamina system. Firing or entering aim must cancel sprint and return the player to normal movement; sprinting cannot persist while firing/aiming. Keep combat movement predictable and make backtracking less tedious.
+
+**Provisional starting kit.** Modest normal jump and crouch for stealth/low passages; reserve special dashes/dodges for learned powers; omit sliding and mantling initially. Test the baseline movement speeds, jump, acceleration and camera response on controller.
+
+**Provisional sprint controls and feedback.** Hold-to-sprint by default with a toggle option. End toggle sprint when movement stops, and cancel on crouch or execution as well as the confirmed firing/aim actions. Do not automatically resume sprint after canceling an aimed or fired action without an intentional sprint input (test hold re-arm behavior). Give unmistakable sprint feedback, e.g. lowered weapon pose, with restrained camera bob/FOV changes. Exact controls and animations remain open.
+
 ## Dimension-specific encounters
 
 **Confirmed direction.** Ordinary enemies belong to their own dimensions. Corresponding areas should generally contain encounters of comparable scope, placement and difficulty, while enemy types, individual positions and behaviors may differ. Shifting to an unengaged counterpart does not transfer aggression from the previous version; its enemies use their normal detection behavior. The player can use a shift to gain breathing room, but should not find an empty equivalent route merely because they changed dimensions.
