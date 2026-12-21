@@ -24,7 +24,7 @@ Tone examples retained from earlier design:
 
 ## Story and death
 
-**Confirmed (December 21).** On a shift or other-dimension respawn, the protagonist awakens in a different cloned body. The previous body remains in the departed reality and is never encountered by the player. Introduce the apparent equivalence of chamber travel and death/respawn before explaining it. Much later, a former subject in the protagonist's position reveals the corporation's extensive cloning research. The exact NPC, timing, transfer mechanism and nature of the corporation's motives remain open.
+**Confirmed (December 21).** On a shift or other-dimension respawn, the protagonist awakens in a different cloned body. The previous body remains in the departed reality and is never encountered by the player. **Confirmed cloning rule:** the process copies the body as-is; it does not heal, repair or otherwise change it. The timing of the copied state relative to fatal damage is unresolved; see [respawn mechanics](progression.md#checkpoints-and-death). Introduce the apparent equivalence of chamber travel and death/respawn before explaining it. Much later, a former subject in the protagonist's position reveals the corporation's extensive cloning research. The exact NPC, timing, transfer mechanism and nature of the corporation's motives remain open.
 
 **Provisional:** Each shift may lead to a different parallel instance of the same themed geography, not necessarily the original instance. Its gameplay implications (especially enemies and route persistence) remain open; see [chambers and respawn](levels.md#chambers-and-respawn).
 
