@@ -6,6 +6,8 @@ One authored, interconnected area ascends through the same underlying geography 
 
 Between deliberate fights, prioritize the exploration of King's Field and Queen's Domain: finding shortcuts, side passages, optional destinations and seeing familiar places from new angles. Use authored vertical connections and memorable reference points, not a succession of unrelated themed stages. The player should build one mental map with variations rather than memorize three unrelated maps.
 
+**Confirmed scope principle:** if a player sees a recognizable place presented as a destination, they should eventually be able to reach it. Avoid inaccessible scenic buildings, districts, walkways or other implied explorable destinations; prefer a compact authored world and carefully framed sightlines over a vast nonplayable skyline. Access need not be immediate or available in the current dimension. Natural boundaries and non-destination environmental scenery are distinct from apparent playable places; exact treatment remains a level-design decision. Plan visible destinations as actual graybox routes before dressing the skyline.
+
 Keep the existing cathedral work where it fits. Reuse dimensions, collision footprints and modular pieces wherever appropriate; design meaningful route differences before producing three complete art sets. A balcony can change combat sightlines and provide a route to a lower familiar place.
 
 ## Landmark candidates

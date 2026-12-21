@@ -55,6 +55,8 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 - **Confirmed:** [Equipment selection](progression.md#weapon-loadouts-and-variants): one wheel with main/off-hand categories, stations select variants, RT main attack, off-hand melee/defense only; ranged dual wielding deferred. Two-handed weapons restrict incompatible off-hand equipment but retain a punch fallback. LB contextual execution/off-hand action is confirmed; universal ADS on LT and RB tap primary swap/hold paused wheel remain proposed; one-handed base crossbow and two-handed variant are confirmed for the slice; exact compatibility and wheel controls open.
 
+- **Confirmed:** [Visible destinations should be reachable](levels.md#confirmed-structure); prioritize compact playable geography over inaccessible scenic places.
+
 ## Open questions
 
 - [Landmark](levels.md#landmark-candidates): eventual entry and grotesque biopunk creature confirmed, appearing imprisoned with some counterpart supports becoming apparently siphoning biomass tubes; wealthy enclaves with ordinary-looking architecture in medieval/cyberpunk confirmed to preserve the creature reveal, with increasing prestige along the ascent; exact forms, bowl layout and creature behavior open. Second shift unlock's location and presentation, onset of blending, fall damage/lethal drops, enemy-body overlap during shifts, enemy return timing/alert state and encounter activation in blended areas, attacks in flight, transient world state and blended object identity during shifts.
