@@ -2,7 +2,7 @@
 
 ## Confirmed combat direction
 
-Retain deliberate Doom-like first-person action: responsive movement, impactful firearms and melee, readable enemy silhouettes, telegraphs, lines of fire and room geometry. Favor a manageable number of threats and deliberate decisions over hordes or twitch execution. Chunky low-poly enemies and pixel textures support combat readability. The player may [switch learned powers](progression.md#permanent-powers) during fights; free combat shifting is under review (see [chambers and respawn](levels.md#chambers-and-respawn)). There is no XP/rank grind to support the combat loop.
+Retain deliberate Doom-like first-person action: responsive movement, impactful firearms and melee, readable enemy silhouettes, telegraphs, lines of fire and room geometry. Favor a manageable number of threats and deliberate decisions over hordes or twitch execution. Chunky low-poly enemies and pixel textures support combat readability. The player may [switch learned powers](progression.md#permanent-powers) during fights; chamber use is allowed in combat; whether chambers are the exclusive voluntary travel method is under review (see [chambers and respawn](levels.md#chambers-and-respawn)). There is no XP/rank grind to support the combat loop.
 
 Use height, cover and different approaches across the [interconnected geography](levels.md). Make rooms approachable from different angles and allow space to learn enemy patterns. Weapon variants change fighting style, while traversal choice belongs primarily to shifting and powers; rare optional gauntlet barriers are an exception.
 
