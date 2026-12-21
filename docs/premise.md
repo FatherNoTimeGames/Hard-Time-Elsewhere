@@ -6,7 +6,7 @@ The protagonist is an inmate offered special work release by a corporation testi
 
 **Confirmed pivot.** The technology enables dimension shifting, not portal travel between separate levels. Voluntary shifting uses [chambers](levels.md#chambers-and-respawn) exclusively; other-dimension respawn is a death-menu alternative. The medieval, cyberpunk and biopunk versions share one geography and progressively coexist as the player ascends; the rules and still-undecided landmark live in [world design](levels.md).
 
-**Confirmed:** The biopunk/demonic dimension is the origin of the ability to shift between realities. The relationship between that origin, the entity, the corporation's technology and cloning research remains open.
+**Confirmed:** The biopunk/demonic dimension is the origin of the ability to shift between realities. The relationship between that origin, the entity, the corporation's technology and cloning research remains open. The [biopunk landmark's apparent restraints and siphoning biomass tubes](levels.md#landmark-candidates) are confirmed imagery, not confirmation that this creature is the entity or the corporation's power source.
 
 **Provisional lore.** The corporation's entity-powered technology may cause the worlds to blend. It is a working explanation, not a settled cause or new story beat. The earlier idea that cathedral occult worship and the company's technology draw on the same entity remains useful, but the entity's nature, connection, reveal and consequences are open. Preserve existing art and story material without assuming the former level sequence.
 
