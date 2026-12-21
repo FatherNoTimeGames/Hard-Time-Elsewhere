@@ -2,7 +2,7 @@
 
 - **Milestone:** Dimension-shift pivot (documentation only)
 - **Phase:** Travel design under review; existing cathedral art review retained. Next gameplay prototype is proposed, not approved.
-- **Next task:** Review and resolve the [vertical-slice readiness decisions](scope.md#vertical-slice-readiness), starting with the travel trigger and slice endpoint; reconcile the [cathedral shift prototype](scope.md#cathedral-shift-prototype) before implementation approval.
+- **Next task:** Review and resolve the [vertical-slice readiness decisions](scope.md#vertical-slice-readiness), starting with the travel trigger; reconcile the [cathedral shift prototype](scope.md#cathedral-shift-prototype) before implementation approval.
 
 ## Implementation baseline
 
@@ -39,6 +39,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - **Confirmed:** [Introductory enemy roles](combat.md#introductory-enemy-roles): basic melee pursuer, avoidable-projectile ranged attacker, separate pulse-bearing third type after dagger.
 - **Provisional:** Miniboss, spell mechanics, reward (e.g., health), exact layout and short return to familiar geography. 
 - **Prior confirmed baseline, under review for chamber/respawn travel:** [Shift safety](levels.md#shift-cycle-and-blending): reject solid-geometry overlap with in-world drone feedback; allow natural falling if support disappears.
+- **Confirmed:** [Opening vertical slice](scope.md#opening-vertical-slice): medieval opening through first cyberpunk shift, cyberpunk-specific unlock and miniboss, secrets/alternate routes and a purposeful return to medieval; biopunk/blending tested separately. Exact unlock, boss mechanics, layout and duration remain open.
 - **Provisional:** [One small cathedral prototype](scope.md#cathedral-shift-prototype); specific layout and safety implementation await testing. Independent loadable world sections and local persistent records are the proposed scale-up approach.
 
 - **Confirmed:** [Off-hand progression](combat.md#weapon-switching): left-trigger punch initially, dagger after pickup; later shield occupies off hand. Shield melee variants and drawing the dagger for finishers are proposed.
