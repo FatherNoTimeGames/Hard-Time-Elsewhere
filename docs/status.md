@@ -2,7 +2,7 @@
 
 - **Milestone:** Dimension-shift pivot (documentation only)
 - **Phase:** Medieval combat foundation development order approved; design discussion continues before coding. Existing cathedral art review retained.
-- **Next task:** Discuss central landmark and user-authored graybox needs; on explicit instruction, begin the [medieval combat foundation](scope.md#current-phase). Tanner owns grayboxing, level design and art; assistant handles programming and technical guidance. Reconcile the historical travel prototype before the later shifting phase.
+- **Next task:** Discuss user-authored graybox needs; on explicit instruction, begin the [medieval combat foundation](scope.md#current-phase). Tanner owns grayboxing, level design and art; assistant handles programming and technical guidance. Reconcile the historical travel prototype before the later shifting phase.
 
 ## Implementation baseline
 
@@ -57,7 +57,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 ## Open questions
 
-- [Landmark](levels.md#landmark-candidates): eventual entry and grotesque biopunk creature confirmed, appearing imprisoned with some counterpart supports becoming apparently siphoning biomass tubes; provisional wealthy enclaves with ordinary-looking architecture in medieval/cyberpunk to preserve the creature reveal; exact forms, bowl layout and creature behavior open. Second shift unlock's location and presentation, onset of blending, fall damage/lethal drops, enemy-body overlap during shifts, enemy return timing/alert state and encounter activation in blended areas, attacks in flight, transient world state and blended object identity during shifts.
+- [Landmark](levels.md#landmark-candidates): eventual entry and grotesque biopunk creature confirmed, appearing imprisoned with some counterpart supports becoming apparently siphoning biomass tubes; wealthy enclaves with ordinary-looking architecture in medieval/cyberpunk confirmed to preserve the creature reveal, with increasing prestige along the ascent; exact forms, bowl layout and creature behavior open. Second shift unlock's location and presentation, onset of blending, fall damage/lethal drops, enemy-body overlap during shifts, enemy return timing/alert state and encounter activation in blended areas, attacks in flight, transient world state and blended object identity during shifts.
 - Test the confirmed first tutorial protection against lethal overshoot and follow-up bolts, and tune the generous execution range. Ordinary new-power enemies visibly daze without invulnerability or a freeze.
 - Finisher threshold and animation/commitment, airborne execution path/landing tests and optional gap recovery rules, power selection input, concrete weapon sidegrades, weapon-specific hand compatibility, wheel controls and loadout spots.
 - Exact recovery percentages, armor amount/cap, possible permanent stat upgrades (fixed stats proposed for the first slice), ailment design, inventory UI/stack limits (no management), and health regeneration and proposed upgraded finisher recovery details.
