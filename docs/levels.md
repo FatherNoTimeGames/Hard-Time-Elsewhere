@@ -8,6 +8,12 @@ Between deliberate fights, prioritize the exploration of King's Field and Queen'
 
 Keep the existing cathedral work where it fits. Reuse dimensions, collision footprints and modular pieces wherever appropriate; design meaningful route differences before producing three complete art sets. A balcony can change combat sightlines and provide a route to a lower familiar place.
 
+## Landmark candidates
+
+**Open (December 21).** Tanner proposed a tower, a pit with a giant chain or beam descending into the center, a colossal statue, and a pit/bowl with a city, vessel, spire, creature or another structure suspended over its center by chains. All remain candidates. A bowl allows the player to ascend along the surrounding terrain rather than inside a tower; the suspended structure supplies a recurring reference from different elevations.
+
+**Proposed design study, not approved setting or lore:** a suspended citadel or other recognizable mass with a consistent silhouette, elevation and support positions in all three dimensions, reinterpreted as stone/iron, industrial construction and demonic organic material. Compare a few simple graybox silhouettes and views from low, middle and high elevations before committing. Use intermittent sightlines and distinct local landmarks for orientation along the rim; do not imply a mandatory spiral route, a visit to the structure or a story explanation. Consider occlusion and distant low-detail meshes for tablet performance. See [collaboration and development order](scope.md#current-phase); Tanner owns layout and art.
+
 ## Shift cycle and blending
 
 **Confirmed travel trigger:** Voluntary shifting requires a designated chamber; no automatic timer. See [chambers and respawn](#chambers-and-respawn). **Confirmed destination access:** Unlock dimensions in the original order, but choose a different unlocked destination directly whenever travel is available.
@@ -87,4 +93,4 @@ The initial cyberpunk exploration and meaningful return to medieval are included
 
 Keep gothic-industrial weight, chunky low-poly forms and pixel textures. The biopunk dimension is also demonic, with organic and occult forms; use purple and blue alongside red and bone tones rather than a red/bone-only palette. See [origin of shifting](premise.md#confirmed-direction). A medieval stone arch might become a steel service arch or a ribbed organic structure, preserving the outline and its relationship to neighboring spaces. Treat decoration and changes that affect collision separately. Use the [reference library](environment-references.md) as a study source, not a fixed asset list. The previous masked parallax experiment is a deferred art idea, not an active requirement.
 
-See the [proposed cathedral prototype](scope.md#cathedral-shift-prototype) before expanding the world.
+See the [confirmed development order](scope.md#current-phase) before expanding the world; revisit the historical cathedral shift test for the later travel phase.

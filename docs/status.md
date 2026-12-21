@@ -1,8 +1,8 @@
 # Project status
 
 - **Milestone:** Dimension-shift pivot (documentation only)
-- **Phase:** Travel design under review; existing cathedral art review retained. Next gameplay prototype is proposed, not approved.
-- **Next task:** Review and resolve the [vertical-slice readiness decisions](scope.md#vertical-slice-readiness), starting with safe arrival and chamber interaction, then core combat; reconcile the [cathedral shift prototype](scope.md#cathedral-shift-prototype) before implementation approval.
+- **Phase:** Medieval combat foundation development order approved; design discussion continues before coding. Existing cathedral art review retained.
+- **Next task:** Discuss central landmark and user-authored graybox needs; on explicit instruction, begin the [medieval combat foundation](scope.md#current-phase). Tanner owns grayboxing, level design and art; assistant handles programming and technical guidance. Reconcile the historical travel prototype before the later shifting phase.
 
 ## Implementation baseline
 
@@ -45,7 +45,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - **Prior confirmed baseline, under review for chamber/respawn travel:** [Shift safety](levels.md#shift-cycle-and-blending): reject solid-geometry overlap with in-world drone feedback; allow natural falling if support disappears.
 - **Confirmed:** [Opening vertical slice](scope.md#opening-vertical-slice): medieval opening through first cyberpunk shift, two-handed crossbow variant, cyberpunk armor-piercing bolts and miniboss, secrets/alternate routes and a purposeful return to medieval; biopunk/blending tested separately. Exact armor resistance/bolt balance, weapon tradeoffs, boss mechanics, layout and duration remain open.
 - **Confirmed:** [Enemy armor](combat.md#enemy-armor-and-hit-regions) uses localized resistance and exposed hit regions, not a separate enemy armor bar. Exact multipliers and armor-piercing behavior await tuning.
-- **Provisional:** [One small cathedral prototype](scope.md#cathedral-shift-prototype); specific layout and safety implementation await testing. Independent loadable world sections and local persistent records are the proposed scale-up approach.
+- **Superseded as first phase:** [Historical cathedral shift prototype](scope.md#cathedral-shift-prototype); travel mechanics and safety test scope to be reconciled after the combat foundation. Independent loadable world sections and local persistent records are the proposed scale-up approach.
 
 - **Confirmed:** [Off-hand progression](combat.md#weapon-switching): off-hand action punches initially, dagger after pickup; later shield occupies off hand. Two-handed weapons retain punch or later power-fist fallback rather than disabling the action. Exact gauntlet fallback selection open. Shield melee variants remain proposed. [Finisher equipment and movement](progression.md#manual-finisher-and-absorption) confirmed: use the configured dagger-family variant even while another weapon is held, and allow airborne executions for rare optional gaps.
 - **Confirmed:** [Ammo economy](progression.md#arsenal): crossbow teaches finite ammunition; bolts hitting enemies are recovered automatically near their corpse, misses are lost, supplies are grounded in the environment. Spell ammo-free; no crafting for now. Other ammo supply/drop rules remain open; no respawn-based replenishment.
