@@ -2,7 +2,7 @@
 
 *Working title.*
 
-**Surreal first-person action-exploration game.** A corporate work-release salvager climbs one interconnected location across medieval, cyberpunk and biopunk versions of its geography. Shift dimensions at will, fight deliberate battles, and absorb enemy powers with a sacrificial dagger to discover optional routes.
+**Surreal first-person action-exploration game.** A corporate work-release salvager climbs one interconnected location across medieval, cyberpunk and biopunk/demonic versions of its geography. Travel across realities, fight deliberate battles, and absorb enemy powers with a sacrificial dagger to discover optional routes.
 
 [Design index](docs/README.md) · [Project status](docs/status.md)
 

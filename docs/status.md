@@ -10,14 +10,14 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 | Implemented in Godot | Designed only / absent |
 | --- | --- |
-| [Playable cathedral review](../game/review/art_review.tscn): 18 × 24 m room, aisle, medallion, two stairs, 3 m balcony/landings, placeholder materials, closed door markers and collision | Interconnected ascent and actual routes outside the room; three dimension versions, on-demand shifting, local blending, shift safety |
+| [Playable cathedral review](../game/review/art_review.tscn): 18 × 24 m room, aisle, medallion, two stairs, 3 m balcony/landings, placeholder materials, closed door markers and collision | Interconnected ascent and actual routes outside the room; three dimension versions, shifting, local blending, travel safety |
 | [Walker](../game/player/walker.gd): analog walk/strafe, controller/mouse look, inspection speed, gravity/collision, Inspector tuning, reset; keyboard alternative | Combat, weapons, melee, enemies/AI, health, damage, stealth, finisher/absorption, powers, loadouts or persistence |
 | [Review script](../game/review/art_review.gd): reset, guide and neutral/torchlit lighting toggle, controller-aware guide; [project](../project.godot) uses Mobile renderer | Story, drone dialogue, dagger pickup, hub, progression and final textures/models |
 | [Synthetic traversal regression](../game/tests/walkthrough.gd) | Gameplay prototype tests |
 
 ## Recent decisions
 
-- **Confirmed:** [Hands-off corporation](premise.md#confirmed-direction), no routine prisoner resupply; avoid Doom-style pickup presentation; ammunition pickups are welcome when plausibly located and presented in-world. [Item collection](progression.md#inventory-and-recovery-items) and ammo source remain open.
+- **Confirmed:** [Hands-off corporation](premise.md#confirmed-direction), no routine prisoner resupply; avoid Doom-style pickup presentation; ammunition pickups are welcome when plausibly located and presented in-world. [Item collection](progression.md#inventory-and-recovery-items) and other ammunition sources remain open.
 
 - **Confirmed (December 21):** [Cloned bodies and delayed cloning reveal](premise.md#story-and-death); previous bodies remain behind, never encountered. Most [shifting chambers](levels.md#chambers-and-respawn) match locations across themes.
 - **Provisional:** Chamber-based travel and other-dimension respawn replacing unrestricted shifts; parallel-reality instances, shift-count ending thresholds and exact death-menu behavior under review. Prior live-shift and enemy-persistence decisions are the baseline, not yet reconciled.
@@ -29,7 +29,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - **Confirmed:** [Baseline movement and sprint](combat.md#baseline-movement-and-sprint): unlimited sprint, aiming and firing cancel it; proposed jump/crouch and hold/toggle behavior await test.
 - **Confirmed:** [Deliberate combat and controller-first/tablet-friendly development](combat.md); retain [salvager, drone, dagger and shifting technology](premise.md).
 - **Superseded:** Earlier separate-level roguelite, XP/ranks, power replacement and timed/modal execution, and hub-dependent upgrade/return structure. See [historical archive](concept-history.md#december-2026-pivot-archive).
-- **Confirmed:** Slow opening; first acquired weapon is the sacrificial dagger (an actual melee weapon); next main-hand weapon pickup is the ammo-free spell, after the issued energy pistol. Teach the pulse's destructible-wall traversal separately before unlocking shifting. [Opening progression](levels.md#opening-progression).
+- **Confirmed:** Slow opening; start unarmed, crossbow is the first weapon unlock after weak introductory encounters, then sacrificial dagger off hand and the ammo-free spell after pulse onboarding. Issued-pistol start superseded. Teach the pulse's destructible-wall traversal separately before unlocking shifting. [Opening progression](levels.md#opening-progression).
 - **Confirmed:** Area pulse is the first power; the isolated enemy demonstrates it, then a low-health teaching pause prompts the manual finisher and automatic pulse. First reward-wall demonstration and three weak follow-up enemies precede the required manual pulse gate to the spell and shift unlock. This is the single onboarding exception to the optional-power main climb. See [opening progression](levels.md#opening-progression) and [first absorption tutorial](progression.md#first-absorption-tutorial).
 - **Confirmed:** Pause only during the first absorption tutorial; automatic activation only on first-ever power acquisition. Enemy casts cannot trigger power-specific environmental interactions. [Power source rules and tutorial](progression.md#permanent-powers).
 - **Confirmed:** [Inventory and recovery](progression.md#inventory-and-recovery-items): stack-based stored consumables, quick use/cycling anywhere, authored item availability fits inventory capacity so no capacity management. Healing scales off max HP: medieval baseline percentage, cyberpunk half plus armor that absorbs damage one-for-one before health, carries excess damage over to health and persists until depleted (no decay), biopunk three-quarter plus one ailment cure. Exact percentage, armor/ailment, capacities and execution-healing remain open.
@@ -40,9 +40,10 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - **Provisional:** [One small cathedral prototype](scope.md#cathedral-shift-prototype); specific layout and safety implementation await testing. Independent loadable world sections and local persistent records are the proposed scale-up approach.
 
 - **Confirmed:** [Off-hand progression](combat.md#weapon-switching): left-trigger punch initially, dagger after pickup; later shield occupies off hand. Shield melee variants and drawing the dagger for finishers are proposed.
-- **Open:** [Ammo economy](progression.md#arsenal): energy pistol, ammo-free spell; if finite ammo is selected, teach it from the beginning. Enemy repopulation and supply are separate decisions.
+- **Confirmed:** [Ammo economy](progression.md#arsenal): crossbow teaches finite ammunition; bolts hitting enemies are recovered automatically near their corpse, misses are lost, supplies are grounded in the environment. Spell ammo-free; no crafting for now. Other ammo supply/repopulation rules remain open.
+- **Provisional:** Dimension-themed ammunition sidegrades across compatible weapon families and a power gauntlet off-hand option with knockback and prop-launching; traversal exception not yet approved. [Arsenal](progression.md#arsenal).
 
-- **Provisional:** [Fists-to-crossbow opening](levels.md#opening-progression), with finite bolts introduced early and the previous issued-pistol start under review.
+- **Confirmed:** Biopunk is also demonic; the origin of shifting is that reality, with purple/blue as well as red/bone in its palette. [Premise](premise.md#confirmed-direction) and [visual direction](levels.md#visual-direction).
 
 ## Open questions
 

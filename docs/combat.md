@@ -16,7 +16,7 @@ Use height, cover and different approaches across the [interconnected geography]
 
 ## Introductory enemy roles
 
-**Confirmed.** The two pre-dagger enemies are a straightforward melee pursuer with readable telegraphed close-range attacks and a ranged attacker with visible, avoidable projectiles. The first teaches spacing/strafe; the second teaches cover and target prioritization. Together they create pressure without complex individual AI. Introduce them separately in the small opening area, then reuse them together in the larger encounter; see [opening progression](levels.md#opening-progression). A separate pulse-bearing third type appears in the isolated first absorption encounter after the dagger is acquired. Enemy visual designs, exact attacks/timing, stats, miniboss and whether the early types have learnable powers later are open.
+**Confirmed.** The two pre-dagger enemies are a straightforward melee pursuer with readable telegraphed close-range attacks and a ranged attacker with visible, avoidable projectiles. The first teaches spacing/strafe; the second teaches cover and target prioritization. Together they create pressure without complex individual AI. Introduce weak encounters during the unarmed opening, then ranged combat after the crossbow discovery; exact placement of the two enemy roles is open. Reuse those roles together in the larger encounter; see [opening progression](levels.md#opening-progression). A separate pulse-bearing third type appears in the isolated first absorption encounter after the dagger is acquired. Enemy visual designs, exact attacks/timing, stats, miniboss and whether the early types have learnable powers later are open.
 
 ## Dimension-specific encounters
 
@@ -32,7 +32,7 @@ Use height, cover and different approaches across the [interconnected geography]
 
 **Confirmed retained direction.** Quick access to weapons in the current loadout during combat; changing the loadout itself is restricted to [designated map spots](progression.md#weapon-loadouts-and-variants). Earlier input proposal: weapon wheel, quick swap between last distinct weapons, next and previous weapon. Exact controller mapping and selection UI are **open**; prioritize controller readability and avoid conflating weapon selection with power cycling or world shifting.
 
-**Confirmed off-hand progression.** The left trigger starts as a punch, then attacks with the sacrificial dagger once acquired. The main hand uses the selected weapon. Finisher access is retained after dagger acquisition even when other off-hand equipment is selected; drawing the dagger for the execution is a proposed presentation. The exact aim, attack, finisher and shield input mapping needs reconciliation with the controller layout.
+**Confirmed off-hand progression.** The left trigger starts as a punch, then attacks with the sacrificial dagger once acquired. Before the crossbow, the player begins unarmed; the main hand subsequently uses the selected weapon. Finisher access is retained after dagger acquisition even when other off-hand equipment is selected; drawing the dagger for the execution is a proposed presentation. The exact aim, attack, finisher and shield input mapping needs reconciliation with the controller layout.
 
 ## Recovery and defense
 
@@ -40,7 +40,9 @@ The [inventory and recovery items](progression.md#inventory-and-recovery-items) 
 
 ## Shield compatibility
 
-**Confirmed.** Include the riot shield as a later optional equipment unlock, not part of the starting pistol kit. It introduces a defensive combat playstyle after the player learns movement, positioning and basic combat; it is never required for traversal or the main climb. The shield occupies the off hand, replacing ordinary dagger attacks, and can pair with compatible main-hand weapons. **Provisional variants:** a spiked or crudely dagger-mounted shield providing block and slower melee strikes than the bare dagger, with finishers retained (alternatively draw the dagger specifically for a finisher). Two-handed compatibility, attack/block bindings and whether a combined variant is needed remain open. **Open:** exact acquisition point, how it is selected within equipment/loadout rules, block/attack interaction, durability or other defense tradeoffs, and input bindings. See [arsenal](progression.md#arsenal).
+**Confirmed.** Include the riot shield as a later optional equipment unlock, not part of the starting equipment. It introduces a defensive combat playstyle after the player learns movement, positioning and basic combat; it is never required for traversal or the main climb. The shield occupies the off hand, replacing ordinary dagger attacks, and can pair with compatible main-hand weapons. **Provisional variants:** a spiked or crudely dagger-mounted shield providing block and slower melee strikes than the bare dagger, with finishers retained (alternatively draw the dagger specifically for a finisher). Two-handed compatibility, attack/block bindings and whether a combined variant is needed remain open. **Open:** exact acquisition point, how it is selected within equipment/loadout rules, block/attack interaction, durability or other defense tradeoffs, and input bindings. See [arsenal](progression.md#arsenal).
+
+The [power gauntlet](progression.md#arsenal) is a proposed off-hand option; its combat and ordinary-prop interactions are candidates, not a confirmed traversal tool.
 
 ## Detection and alert
 

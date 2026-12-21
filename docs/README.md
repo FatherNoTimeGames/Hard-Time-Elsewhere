@@ -5,10 +5,10 @@ Start with [project status](status.md) when resuming. This folder is the source 
 | Page | Owns |
 | --- | --- |
 | [Project status](status.md) | Phase, implementation baseline, recent decisions, open questions, next work and audits |
-| [Premise and world](premise.md) | Salvager, corporation, drone, technology and story direction |
+| [Premise and world](premise.md) | Salvager, corporation, drone, shifting origin, cloning and story direction |
 | [Interconnected world and shifting](levels.md) | Shared geography, blending rules, traversal and landmark |
 | [Combat and stealth](combat.md) | Combat feel, controls, weapons in combat and detection |
-| [Progression, powers and weapons](progression.md) | Permanent power learning, manual finisher and weapon loadouts |
+| [Progression, powers and weapons](progression.md) | Permanent power learning, finisher, equipment, ammunition, recovery, saves and endings |
 | [Prototype and release targets](scope.md) | Proposed cathedral test, success criteria, boundaries and provisional 1.0 target |
 | [Cathedral art review](art-review.md) | Run the unchanged build, tune controls, replace art and test traversal |
 | [Environment reference library](environment-references.md) | Modular architecture, textures, dimension art and historical references |
