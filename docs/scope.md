@@ -4,6 +4,8 @@
 
 **Confirmed.** Documentation pivot, December 20, 2026. Preserve the existing [cathedral art review](art-review.md) and its modular assets, controller/keyboard support and Mobile renderer. No gameplay changes in this pass. Reuse prior art-review work; rendered visuals, actual tablet frame pacing and physical controls remain to be tested.
 
+**Design hold (December 21):** The [chamber/respawn proposal](levels.md#chambers-and-respawn) and confirmed cloning reveal require revisiting the prototype's travel trigger, spawn safety, encounter persistence and ending-counter scope before approval. The earlier prototype below is a baseline, not an approved implementation plan.
+
 **Next phase, provisional pending approval:** the cathedral shift prototype below. Keep it a separate test scene or composition so the art-review build remains usable; discuss before implementing.
 
 ## Cathedral shift prototype

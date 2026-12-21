@@ -10,7 +10,7 @@ Keep the existing cathedral work where it fits. Reuse dimensions, collision foot
 
 ## Shift cycle and blending
 
-**Confirmed.** Shifting is a player action that can be invoked anywhere after its first unlock, including combat; no automatic timer or requirement to visit a station. Access is progressive rather than granting all three dimensions at once:
+**Previous confirmed baseline, under review:** Shifting is a player action that can be invoked anywhere after its first unlock, including combat; no automatic timer or requirement to visit a station. Access is progressive rather than granting all three dimensions at once:
 
 | Progression state | Available shift cycle |
 | --- | --- |
@@ -26,7 +26,15 @@ For example, a landing starts with medieval flooring, cyberpunk railing and biop
 
 **Design rationale.** The player's mental map persists even as routes change, and the mixed areas add new route combinations without introducing another control or randomizing the map. Clear silhouettes, consistent placement and immediately legible changes in traversability matter more than spectacle.
 
-**Confirmed shift safety.** If a requested shift would embed the player's collision body in solid destination geometry, reject the shift without advancing any piece, moving the player, or disabling collision. Give immediate in-world feedback, preferably a short drone warning (see [companion drone](premise.md#presentation-and-companion-drone)). If geometry does not overlap the player but supporting ground disappears, allow the shift and let the player fall naturally; this can create intentional routes. Fall damage, lethal drops, enemy-body overlap and exact feedback/repeat suppression are open; test collision checks and authored routes to avoid unintended clipping or softlocks. [Dimension-specific encounter behavior](combat.md#dimension-specific-encounters) defines the general enemy rule, including comparable encounters and enemies returning toward their home positions when absent. Attacks in flight, pickups, doors, damage and previously opened shortcuts across shifts remain open, as does encounter activation in blended areas.
+**Previous shift-safety rule (reassess for chamber/respawn travel).** If a requested shift would embed the player's collision body in solid destination geometry, reject the shift without advancing any piece, moving the player, or disabling collision. Give immediate in-world feedback, preferably a short drone warning (see [companion drone](premise.md#presentation-and-companion-drone)). If geometry does not overlap the player but supporting ground disappears, allow the shift and let the player fall naturally; this can create intentional routes. Fall damage, lethal drops, enemy-body overlap and exact feedback/repeat suppression are open; test collision checks and authored routes to avoid unintended clipping or softlocks. [Dimension-specific encounter behavior](combat.md#dimension-specific-encounters) defines the general enemy rule, including comparable encounters and enemies returning toward their home positions when absent. Attacks in flight, pickups, doors, damage and previously opened shortcuts across shifts remain open, as does encounter activation in blended areas.
+
+## Chambers and respawn
+
+**Confirmed (December 21).** Most designated in-world shifting chambers occupy matching geographical locations across the three themes, supporting recognition and route planning. Their appearances can differ: medieval gothic enclosure, cyberpunk corporate processing booth and biopunk organic pod. The [cloning premise](premise.md#story-and-death) explains the shared transition, with the revelation delayed.
+
+**Provisional change to travel:** Replace free on-demand shifting with chamber-based voluntary travel and an optional other-dimension respawn after death. The earlier unrestricted trigger and combat-shift tests remain the prior baseline, not implementation requirements until this decision is reconciled. Exact access, respawn destination and interaction with progressive access and blended pieces remain open.
+
+**Open:** A return to a theme may represent a distinct parallel reality. Decide whether enemies reset, selective encounters repopulate or the earlier persistent encounter rule remains; also decide whether opened routes, collected items and other progress carry across versions. Do not equate a change in fiction with a mandatory full simulation reset. Prevent repetitive traversal, resource farming and progression traps. See [combat](combat.md#dimension-specific-encounters) and [checkpoint rules](progression.md#checkpoints-and-death).
 
 ## Routes and progression
 

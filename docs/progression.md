@@ -52,9 +52,13 @@ Recovery items come in three thematic forms based on the dimension in which they
 
 ## Checkpoints and death
 
-**Confirmed.** Use automatic checkpoints/autosaves, not mandatory manual save points. Death reloads the last successful checkpoint as a coherent snapshot, including the player's health, armor, ammunition, consumables, ailments, loadout and unlocked capabilities, the current dimension/blended pieces, and saved world state across dimensions (including enemies, collected items, shortcuts and destroyed walls). Preserve the recorded resources exactly; no checkpoint heal, ammunition refill, or enemy respawn on reload beyond restoring the saved encounter state. Progress since the last save can be lost on death.
+**Confirmed.** Use automatic checkpoints/autosaves, not mandatory manual save points. Choosing checkpoint reload restores the last successful checkpoint as a coherent snapshot, including the player's health, armor, ammunition, consumables, ailments, loadout and unlocked capabilities, the current dimension/blended pieces, and saved world state across dimensions (including enemies, collected items, shortcuts and destroyed walls). Preserve the recorded resources exactly; no checkpoint heal, ammunition refill, or enemy respawn on reload beyond restoring the saved encounter state. Progress since the last save can be lost on death.
 
 **Proposed checkpoint placement.** Save at safe points before major encounters and after meaningful progression, not during active combat. Avoid replaying a completed major encounter after a subsequent unlock is saved. Exact triggers, save slot/quit behavior, and protection against unwinnable low-resource checkpoints remain open. This preserves resource choices and meaningful encounters without requiring a trip to a manual save point. Full save implementation is deferred beyond the first shift prototype.
+
+**Provisional death-menu revision.** Offer checkpoint reload, earlier save reload (save history/slots open), or respawn into another accessible reality. Unlike a reload, the proposed respawn advances the reality and retains progression; destination, recovery, world state and anti-softlock rules remain open. See [chambers and respawn](levels.md#chambers-and-respawn).
+
+**Provisional endings:** Track successful dimension shifts (including other-dimension respawns) and use broad thresholds to select different endings. Reloads restore the recorded counter; ordinary checkpoint reload does not count as a shift. Establish the required minimum and natural exploration counts through playtests before setting thresholds. Avoid treating exploration as a bad ending; exact story outcomes and feedback remain open.
 
 ## Arsenal
 
