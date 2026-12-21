@@ -4,7 +4,7 @@
 
 **Confirmed.** Documentation pivot, December 20, 2026. Preserve the existing [cathedral art review](art-review.md) and its modular assets, controller/keyboard support and Mobile renderer. No gameplay changes in this pass. Reuse prior art-review work; rendered visuals, actual tablet frame pacing and physical controls remain to be tested.
 
-**Design hold (December 21):** The [chamber/respawn proposal](levels.md#chambers-and-respawn) and confirmed cloning reveal require revisiting the prototype's travel trigger, spawn safety, encounter persistence and ending-counter scope before approval. Direct unlocked-destination choice now supersedes the old fixed cycle; update the test sequence accordingly when scope is reconciled. The earlier prototype below is a baseline, not an approved implementation plan.
+**Design hold (December 21):** The [chamber/respawn proposal](levels.md#chambers-and-respawn) and confirmed cloning reveal require revisiting the prototype's travel trigger, spawn safety, surviving-enemy behavior and ending-counter scope before approval. The confirmed [no-repopulation rule](combat.md#dimension-specific-encounters) and [purposeful backtracking guideline](levels.md#backtracking-and-shortcuts) carry into the revised test. Direct unlocked-destination choice now supersedes the old fixed cycle; update the test sequence accordingly when scope is reconciled. The earlier prototype below is a baseline, not an approved implementation plan.
 
 **Next phase, provisional pending approval:** the cathedral shift prototype below. Keep it a separate test scene or composition so the art-review build remains usable; discuss before implementing.
 

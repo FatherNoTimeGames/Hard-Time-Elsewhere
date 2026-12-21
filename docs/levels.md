@@ -38,7 +38,7 @@ For example, a landing starts with medieval flooring, cyberpunk railing and biop
 
 **Confirmed destination selection.** At a voluntary shift or death-menu respawn, choose a different unlocked dimension directly. Respawn is never same-theme: checkpoint/earlier save reload provide the alternatives to shifting after death. Before any alternate dimension is unlocked, respawn is unavailable. The old sequential cycle is superseded. Exact UI labels, blended-theme reference and destination mapping remain open.
 
-**Open:** A return to a theme may represent a distinct parallel reality. Decide whether enemies reset, selective encounters repopulate or the earlier persistent encounter rule remains; also decide whether opened routes, collected items and other progress carry across versions. Do not equate a change in fiction with a mandatory full simulation reset. Prevent repetitive traversal, resource farming and progression traps. See [combat](combat.md#dimension-specific-encounters) and [checkpoint rules](progression.md#checkpoints-and-death).
+**Confirmed:** Enemy encounters persist across voluntary shifts and death-respawns; no automatic enemy repopulation when revisiting a region or returning to a dimension. See [encounter persistence](combat.md#dimension-specific-encounters). A return to a theme may still represent a distinct parallel reality (provisional lore), without requiring a gameplay reset. Whether opened routes, collected items and other world changes carry across shifts remains open. Prevent resource farming and progression traps. Reloads follow [checkpoint rules](progression.md#checkpoints-and-death).
 
 ## Routes and progression
 
@@ -47,6 +47,12 @@ For example, a landing starts with medieval flooring, cyberpunk railing and biop
 Use distinct blockers and alternate paths that make the route change understandable. Design side routes to reconnect to known spaces or offer useful rewards; reserve final decisions on rewards and exact route layouts. Designate weapon-only [loadout locations](progression.md#weapon-loadouts-and-variants) in the map; they do not restrict shifting or power access.
 
 **Confirmed onboarding exception.** The first learned power (area pulse) is required once before shifting is available to open the route to the subsequent spell weapon and shift unlock. After this introductory gate, the main climb does not require powers. Preserve optional power-assisted routes and no mandatory weapon-variant traversal gates thereafter (rare optional gauntlet barriers are the exception).
+
+## Backtracking and shortcuts
+
+**Confirmed design rule (December 21).** Backtracking must serve a purpose and not become excessive. Plan each region's required revisits: the first should offer a meaningful new route, discovery or progression opportunity; a second backtrack should have an obvious reason, and requiring further trips through previously explored space is discouraged unless the reason is especially clear. This is an authored pacing guideline, not a limit on voluntary exploration. Prefer short reconnections, unlocked shortcuts and newly accessible routes over long mandatory retraces. The three dimension variants already provide substantial reasons to explore a familiar location; do not pad this with repeated fights. Cleared encounters stay cleared under the [enemy persistence rule](combat.md#dimension-specific-encounters).
+
+**Design check (proposed):** for each required return, identify what changed, why the player knows to return, and how much familiar traversal remains. Test whether the return feels like a reward or discovery rather than a commute. Optional exploration is not subject to a fixed count.
 
 ## Opening progression
 
