@@ -2,7 +2,7 @@
 
 ## Confirmed combat direction
 
-Retain deliberate Doom-like first-person action: responsive movement, impactful firearms and melee, readable enemy silhouettes, telegraphs, lines of fire and room geometry. Favor a manageable number of threats and deliberate decisions over hordes or twitch execution. Chunky low-poly enemies and pixel textures support combat readability. The player may [switch learned powers](progression.md#permanent-powers) during fights; chamber use is allowed in combat; whether chambers are the exclusive voluntary travel method is under review (see [chambers and respawn](levels.md#chambers-and-respawn)). There is no XP/rank grind to support the combat loop.
+Retain deliberate Doom-like first-person action: responsive movement, impactful firearms and melee, readable enemy silhouettes, telegraphs, lines of fire and room geometry. Favor a manageable number of threats and deliberate decisions over hordes or twitch execution. Chunky low-poly enemies and pixel textures support combat readability. The player may [switch learned powers](progression.md#permanent-powers) during fights; voluntary shifting during combat requires reaching a [shifting chamber](levels.md#chambers-and-respawn). There is no XP/rank grind to support the combat loop.
 
 Use height, cover and different approaches across the [interconnected geography](levels.md). Make rooms approachable from different angles and allow space to learn enemy patterns. Weapon variants change fighting style, while traversal choice belongs primarily to shifting and powers; rare optional gauntlet barriers are an exception.
 
@@ -48,7 +48,7 @@ The [power gauntlet](progression.md#arsenal) is confirmed as a late heavy-impact
 
 ## Detection and alert
 
-**Retained design direction; details provisional for the pivot.** The existing stealth proposal uses sightlines, crouching, quiet lethal openings and local investigation after deaths; ordinary combat begins when quiet kills fail. Stealth should offer a different approach, not require ranks or damage upgrades. Evaluate these rules against on-demand shifting before committing implementation:
+**Retained design direction; details provisional for the pivot.** The existing stealth proposal uses sightlines, crouching, quiet lethal openings and local investigation after deaths; ordinary combat begins when quiet kills fail. Stealth should offer a different approach, not require ranks or damage upgrades. Evaluate these rules against chamber-based shifting before committing implementation:
 
 | Opening attack | Prior rule to revalidate |
 | --- | --- |
@@ -64,4 +64,4 @@ Prior direct detection proposal: standing players detectable in all directions w
 
 ## Controls and combat feedback
 
-**Confirmed development direction.** Controller first with keyboard and mouse alternatives; keep the Godot project modular, tablet-friendly, and frequently tuned values exposed in the Inspector. Power selection must stay accessible during combat without station visits; the travel trigger is under review. Do not repurpose review-only controls permanently before designing the combat input map. Use clear contextual prompts rather than modal pauses for ordinary absorption; the [first absorption tutorial](progression.md#first-absorption-tutorial) is the sole teaching freeze and automatic cast. Enemy signature abilities serve combat and cannot activate the player's [power-specific environmental interactions](progression.md#permanent-powers). Exact bindings, power activation and movement options await prototype design. Current controls are only the [walkthrough controls](art-review.md#controls).
+**Confirmed development direction.** Controller first with keyboard and mouse alternatives; keep the Godot project modular, tablet-friendly, and frequently tuned values exposed in the Inspector. Power selection must stay accessible during combat without station visits; voluntary shifting requires a [chamber](levels.md#chambers-and-respawn) and remains usable during combat. Do not repurpose review-only controls permanently before designing the combat input map. Use clear contextual prompts rather than modal pauses for ordinary absorption; the [first absorption tutorial](progression.md#first-absorption-tutorial) is the sole teaching freeze and automatic cast. Enemy signature abilities serve combat and cannot activate the player's [power-specific environmental interactions](progression.md#permanent-powers). Exact bindings, power activation and movement options await prototype design. Current controls are only the [walkthrough controls](art-review.md#controls).

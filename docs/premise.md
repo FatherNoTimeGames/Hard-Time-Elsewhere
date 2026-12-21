@@ -4,7 +4,7 @@
 
 The protagonist is an inmate offered special work release by a corporation testing interdimensional travel technology. They serve their sentence as an indentured salvager, exploring hostile reality variants on corporate terms. Keep the work-release framing, the companion drone, the sacrificial dagger, and entity-powered technology. **Confirmed:** Outside the initial basic equipment (no issued weapon) and companion drone, the corporation is largely hands-off; prisoners are expendable salvagers, not regularly supported or resupplied by the company. The early expedition can feel exciting and pioneering before the corporate conditions and strangeness take on more weight.
 
-**Confirmed pivot.** The technology enables dimension shifting, not portal travel between separate levels. The previously agreed on-demand trigger is under review in favor of [chambers and respawn](levels.md#chambers-and-respawn). The medieval, cyberpunk and biopunk versions share one geography and progressively coexist as the player ascends; the rules and still-undecided landmark live in [world design](levels.md).
+**Confirmed pivot.** The technology enables dimension shifting, not portal travel between separate levels. Voluntary shifting uses [chambers](levels.md#chambers-and-respawn) exclusively; other-dimension respawn is a death-menu alternative. The medieval, cyberpunk and biopunk versions share one geography and progressively coexist as the player ascends; the rules and still-undecided landmark live in [world design](levels.md).
 
 **Confirmed:** The biopunk/demonic dimension is the origin of the ability to shift between realities. The relationship between that origin, the entity, the corporation's technology and cloning research remains open.
 

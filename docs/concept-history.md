@@ -13,6 +13,7 @@ The complete exact pre-pivot design and code are retained in [main at commit 5d2
 | Weapon XP, ranks, pickups and linear upgrades, regular/passive progression, stolen rank 1–5, active/passive slot proposals | [Permanent one-equipped powers](progression.md#permanent-powers) and combat-only weapon sidegrades. No XP, ranks or levels. |
 | Full-health execution, pause preview and confirmation, long cooldown, forced replacement/reset, automatic power activation at acquisition | [Manual low-health finisher](progression.md#manual-finisher-and-absorption); no replacement or forfeiture. Old universal automatic acquisition effects deferred; the [staged first-pulse tutorial](progression.md#first-absorption-tutorial) has an explicit one-time automatic demonstration. The old modal confirmation menu is not reinstated. |
 | Old boss-awarded Lightning Bolt, themed weapon rollouts, jump boots, hub spells and persistent gear economy | Superseded schedule/upgrade rules. [Arsenal candidates](progression.md#arsenal) retained for review; no weapon variants as traversal gates. |
+| Unrestricted on-demand dimension shifting and fixed destination cycle | Superseded by [chamber-based voluntary travel and direct unlocked-destination choice](levels.md#chambers-and-respawn); chamber use in combat retained. |
 | Old execution-pressure and transition-hall prototypes, rank and XP stealth tests | [New cathedral shift prototype](scope.md#cathedral-shift-prototype) proposed; existing playable art review preserved. |
 | Portal machine as a door to separate expeditions; old fixed mid-game contact-loss sequence | [Dimension-shift technology](premise.md); prior personal arc is a candidate for review, no new story invented. |
 | Historical environment art concepts including occult parallax and the hub | References remain for study; specific scene/level/hub plans are archived or deferred. |
@@ -34,7 +35,7 @@ The complete exact pre-pivot design and code are retained in [main at commit 5d2
 | Archived | Survivors-like persistent spatial wards, turn-based roguelite redirecting enemy attacks. | One clear hook and reusable interactions. |
 | Retained reference | Doom movement and FPS combat; earlier last-kill power or reward-draft concepts. | Deliberate target choice and signature powers, now permanently learned. |
 | Archived structure reference | Mortal Sin stage-to-stage handcrafted room variation. | Modular authored geometry, not randomized runs. [Mortal Sin on Steam](https://store.steampowered.com/app/1494810/Mortal_Sin/) |
-| Retained reference | Voin's gradual ice/cosmic environmental blending. | Readable shared geography and visual transitions, now on-demand cycling of individual pieces. |
+| Retained reference | Voin's gradual ice/cosmic environmental blending. | Readable shared geography and visual transitions, now per-piece version blending with chamber-based shifting. |
 | Confirmed reference | King's Field / Queen's Domain exploration. | Shortcuts and familiar places seen from unexpected angles. |
 | Archived | Earlier player roles: hunter, warden, villager, refuge keeper, stranded traveler. | The work-release salvager remains. |
 

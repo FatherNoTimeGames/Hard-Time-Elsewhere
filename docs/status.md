@@ -2,7 +2,7 @@
 
 - **Milestone:** Dimension-shift pivot (documentation only)
 - **Phase:** Travel design under review; existing cathedral art review retained. Next gameplay prototype is proposed, not approved.
-- **Next task:** Review and resolve the [vertical-slice readiness decisions](scope.md#vertical-slice-readiness), starting with the travel trigger; reconcile the [cathedral shift prototype](scope.md#cathedral-shift-prototype) before implementation approval.
+- **Next task:** Review and resolve the [vertical-slice readiness decisions](scope.md#vertical-slice-readiness), starting with safe arrival and chamber interaction, then core combat; reconcile the [cathedral shift prototype](scope.md#cathedral-shift-prototype) before implementation approval.
 
 ## Implementation baseline
 
@@ -20,7 +20,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - **Confirmed:** [Hands-off corporation](premise.md#confirmed-direction), no routine prisoner resupply; avoid Doom-style pickup presentation; ammunition pickups are welcome when plausibly located and presented in-world. [Item collection](progression.md#inventory-and-recovery-items) and other ammunition sources remain open.
 
 - **Confirmed (December 21):** [Cloned bodies and delayed cloning reveal](premise.md#story-and-death); previous bodies remain behind, never encountered; cloning copies the body as-is without healing or alteration. Most [shifting chambers](levels.md#chambers-and-respawn) match locations across themes; respawn awakens at the counterpart of the last discovered chamber. Chambers are purposefully placed at major intersections, breakpoints and required shift locations, moderately frequent without fixed spacing.
-- **Provisional:** Chamber-based travel and other-dimension respawn replacing unrestricted shifts; exclusivity of chambers for voluntary travel remains to be confirmed. Parallel-reality instances and shift-count ending thresholds under review.
+- **Confirmed:** [Chambers are the sole voluntary shifting method](levels.md#chambers-and-respawn) throughout the game; other-dimension respawn is a separate death-menu choice. Unrestricted shifting superseded. Parallel-reality instances and shift-count ending thresholds remain provisional.
 - **Confirmed:** [Chambers usable in combat](levels.md#chambers-and-respawn), no chambers inside boss/miniboss rooms; evaluate placement for exploits rather than a blanket combat lockout.
 
 - **Confirmed:** [One interconnected three-version geography and direct destination selection](levels.md#shift-cycle-and-blending), readable ascent and optional power routes. Medieval initially, first unlock offers cyberpunk, later second unlock adds biopunk. Choose any other unlocked destination; no forced sequential cycle. Respawn must shift dimensions; reload options restore saved state. Per-piece blending remains, exact selected-destination mapping open.
