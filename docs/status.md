@@ -2,7 +2,7 @@
 
 - **Milestone:** Dimension-shift pivot (documentation only)
 - **Phase:** Travel design under review; existing cathedral art review retained. Next gameplay prototype is proposed, not approved.
-- **Next task:** Resolve remaining [chamber/respawn travel rules](levels.md#chambers-and-respawn), then reconcile and confirm the [cathedral shift prototype](scope.md#cathedral-shift-prototype). No implementation until approval.
+- **Next task:** Review and resolve the [vertical-slice readiness decisions](scope.md#vertical-slice-readiness), starting with the travel trigger and slice endpoint; reconcile the [cathedral shift prototype](scope.md#cathedral-shift-prototype) before implementation approval.
 
 ## Implementation baseline
 
@@ -19,7 +19,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 - **Confirmed:** [Hands-off corporation](premise.md#confirmed-direction), no routine prisoner resupply; avoid Doom-style pickup presentation; ammunition pickups are welcome when plausibly located and presented in-world. [Item collection](progression.md#inventory-and-recovery-items) and other ammunition sources remain open.
 
-- **Confirmed (December 21):** [Cloned bodies and delayed cloning reveal](premise.md#story-and-death); previous bodies remain behind, never encountered; cloning copies the body as-is without healing or alteration. Most [shifting chambers](levels.md#chambers-and-respawn) match locations across themes; respawn awakens at the counterpart of the last discovered chamber.
+- **Confirmed (December 21):** [Cloned bodies and delayed cloning reveal](premise.md#story-and-death); previous bodies remain behind, never encountered; cloning copies the body as-is without healing or alteration. Most [shifting chambers](levels.md#chambers-and-respawn) match locations across themes; respawn awakens at the counterpart of the last discovered chamber. Chambers are purposefully placed at major intersections, breakpoints and required shift locations, moderately frequent without fixed spacing.
 - **Provisional:** Chamber-based travel and other-dimension respawn replacing unrestricted shifts; parallel-reality instances and shift-count ending thresholds under review. Prior unrestricted live-shift decisions remain under review.
 
 - **Confirmed:** [One interconnected three-version geography and direct destination selection](levels.md#shift-cycle-and-blending), readable ascent and optional power routes. Medieval initially, first unlock offers cyberpunk, later second unlock adds biopunk. Choose any other unlocked destination; no forced sequential cycle. Respawn must shift dimensions; reload options restore saved state. Per-piece blending remains, exact selected-destination mapping open.

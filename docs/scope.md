@@ -8,6 +8,18 @@
 
 **Next phase, provisional pending approval:** the cathedral shift prototype below. Keep it a separate test scene or composition so the art-review build remains usable; discuss before implementing.
 
+## Vertical-slice readiness
+
+**Proposed decision order (December 21; not an implementation authorization).** The opening vertical slice need not settle the entire game. Distinguish a small technical cathedral test from a coherent opening playable sequence.
+
+1. **Travel contract:** confirm whether voluntary shifts are chamber-only (superseding free combat shifts); confirm authored safe arrivals, the interaction/destination choice, and fallback behavior if a destination counterpart is unavailable. Keep the already confirmed respawn and persistence rules. See [chambers and respawn](levels.md#chambers-and-respawn).
+2. **Slice boundary:** choose how far the first cohesive opening should go. Candidate: unarmed start through crossbow, dagger, pulse tutorial, spell, first cyberpunk shift and meaningful reconnection, ending at a new route/shortcut. Separately test biopunk and blended geometry in a compact sandbox if they are not included in the opening. Decide whether the miniboss needs a distinct prototype behavior or can reuse the introductory roles. See [opening progression](levels.md#opening-progression).
+3. **Core combat/controls:** settle functional inputs (primary/off-hand, aim/reload, sprint, interact/finisher, power use and quick item), basic crossbow and spell behavior, the first two enemy roles and pulse enemy. Exact damage, timing, aim feel and bindings can begin with reversible Inspector/input-map defaults. See [combat](combat.md) and [arsenal](progression.md#arsenal).
+4. **Progression and recovery safeguards:** choose a reliable way to teach the required first absorption without a lethal-overshoot softlock, decide whether ordinary finishers grant any resource, and specify the minimum checkpoint/death-respawn test needed for the slice. Check ammo-free fallback and minimum resource viability. See [progression](progression.md).
+5. **Prototype acceptance and level blockout:** agree on the smallest test scene(s), what makes a successful route/encounter, basic environmental persistence and safe travel, and controller/tablet performance checks before expanding. If blended geometry is tested, define destination mapping and object identity first; otherwise explicitly defer them.
+
+**Can wait:** exact health/armor percentages, detailed level geometry and chamber spacing, full arsenal/variants, additional powers, late abilities, complex stealth, final art/landmark, ending thresholds, story details, full map streaming and 1.0 duration. Numbers and combat feel should be tuned from playable evidence rather than lengthy pre-design. A functional save/checkpoint path belongs in a cohesive slice if death and persistence are being evaluated, but full save history and production UI do not need to precede the technical test.
+
 ## Cathedral shift prototype
 
 **Single question.** Can the player use on-demand, locally cycling dimensions to discover a route through one recognizable space, and understand pulse-based traversal separately from shifting?
