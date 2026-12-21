@@ -18,6 +18,10 @@ Use height, cover and different approaches across the [interconnected geography]
 
 **Confirmed.** The two pre-dagger enemies are a straightforward melee pursuer with readable telegraphed close-range attacks and a ranged attacker with visible, avoidable projectiles. The first teaches spacing/strafe; the second teaches cover and target prioritization. Together they create pressure without complex individual AI. Introduce weak encounters during the unarmed opening, then ranged combat after the crossbow discovery; exact placement of the two enemy roles is open. Reuse those roles together in the larger encounter; see [opening progression](levels.md#opening-progression). A separate pulse-bearing third type appears in the isolated first absorption encounter after the dagger is acquired. Enemy visual designs, exact attacks/timing, stats, miniboss and whether the early types have learnable powers later are open.
 
+## Enemy armor and hit regions
+
+**Confirmed direction (December 21).** Enemies can have localized armored hit regions with straightforward damage resistance and visibly exposed regions; no separate enemy armor pool or complex destructible armor requirement. Conventional ranged attacks can reward precision against exposed regions; cyberpunk [armor-piercing bolts](progression.md#arsenal) reduce the penalty when hitting armored regions. Use a small set of authored hitboxes and readable visuals. Exact regional damage multipliers, critical rules, resistance values and spell/finisher interactions remain open. The armor-piercing ammo remains a sidegrade, not a progression gate.
+
 ## Dimension-specific encounters
 
 **Confirmed direction.** Ordinary enemies belong to their own dimensions. Corresponding areas should generally contain encounters of comparable scope, placement and difficulty, while enemy types, individual positions and behaviors may differ. Shifting to an unengaged counterpart does not transfer aggression from the previous version; its enemies use their normal detection behavior. The player can use a shift to gain breathing room, but should not find an empty equivalent route merely because they changed dimensions.
