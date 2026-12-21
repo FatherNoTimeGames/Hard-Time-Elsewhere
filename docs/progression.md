@@ -2,7 +2,7 @@
 
 ## Confirmed progression model
 
-Progression prioritizes discovery, new permanent capabilities and access to alternate routes over numerical growth. Permanent stat upgrades (such as max health or armor capacity) remain open; fixed stats are proposed for the first vertical slice. There are **no XP systems, ranks or character levels**. The earlier blanket exclusion of linear weapon upgrades is under review only for a proposed [single discrete upgrade per weapon](#single-weapon-upgrade-proposal); no upgrade trees or scaling tiers. Enemy combat tuning, weapon availability and optional rewards still need design. Never require a weapon variant for the main climb; the late gauntlet is a narrow exception for optional traversal barriers. The [main and optional routes](levels.md#routes-and-progression) define traversal progression.
+Progression prioritizes discovery, new permanent capabilities and access to alternate routes over numerical growth. Permanent stat upgrades (such as max health or armor capacity) remain open; fixed stats are proposed for the first vertical slice. There are **no XP systems, ranks or character levels**. The earlier blanket exclusion of linear weapon upgrades is replaced by a narrow [single discrete upgrade per weapon family](#single-weapon-upgrade-proposal); no upgrade trees or scaling tiers. Enemy combat tuning, weapon availability and optional rewards still need design. Never require a weapon variant for the main climb; the late gauntlet is a narrow exception for optional traversal barriers. The [main and optional routes](levels.md#routes-and-progression) define traversal progression.
 
 ## Permanent powers
 
@@ -84,7 +84,7 @@ Recovery items come in three thematic forms based on the dimension in which they
 | Fireball | Explodes and ignites enemies | Larger explosion |
 | Icicle | Freezes one enemy | Long-range fan of ice knives |
 
-**Open balance:** casting rate/recovery, damage and status duration, resistance/immunity and repeated status application. Prevent an ammo-free spell from outperforming the crossbow at every distance or indefinitely disabling tougher enemies; test direct ranged damage against spell utility. The opening slice requires base lightning; additional spell variants and upgrades are not automatically slice requirements. Exact upgrade effects are provisional; see below.
+**Confirmed starting tuning rule (December 21):** for a stun-producing spell, target a cast/recast interval of approximately three times the stun duration (e.g., a one-second stun and three seconds between successful casts). Treat this as a reversible starting ratio, not a final balance requirement; exact division between casting time and cooldown is open. **Open balance:** damage, status durations, resistance/immunity, and repeated status application (including whether the same ratio applies to freeze or other hard crowd control). Prevent an ammo-free spell from outperforming the crossbow at every distance or indefinitely disabling tougher enemies; test direct ranged damage against spell utility. The opening slice requires base lightning; additional spell variants and upgrades are not automatically slice requirements. Exact upgrade effects are provisional; see below.
 
 ## Weapon loadouts and variants
 
@@ -96,7 +96,9 @@ Recovery items come in three thematic forms based on the dimension in which they
 
 ## Single weapon upgrade proposal
 
-**Provisional (December 21).** Consider one discrete linear upgrade per weapon or variant, not ranks, XP, escalating tiers or a return to a large upgrade system. Keep variants as sidegrades; upgrades can change combat function and grant specialized finisher rewards rather than make all executions heal. These are candidates for review, not approved implementation or balance values.
+**Confirmed structure (December 21).** One discrete linear upgrade shared across each weapon family, with variant-specific effects, not ranks, XP, escalating tiers or a return to a large upgrade system. Keep variants as sidegrades; upgrades can change combat function and grant specialized finisher rewards rather than make all executions heal. Individual upgrade effects below remain provisional.
+
+**Confirmed progression direction:** Make each family's upgrade available only after all its variants have had a chance to be discovered. Target a base weapon plus two alternate variants per family (three total, provisional count), with one of those three reserved as an optional exploration/secret reward. Prefer a horizontal discovery phase first: ideally the last distinct weapon family is available before the crossbow upgrade becomes obtainable. Access to the secret variant and the upgrade should be deliberately paced; the player need not necessarily collect all variants, rather have had the opportunity to find them. The exact acquisition condition (discovery prerequisite versus authored placement) and upgrade locations remain open.
 
 | Equipment | Candidate upgrade |
 | --- | --- |
@@ -105,4 +107,4 @@ Recovery items come in three thematic forms based on the dimension in which they
 | Riot shield | Gains armor on block; the upgraded shield's dagger-mounted bash variant grants armor on executions. If the dagger is also upgraded, that variant grants both armor and health on execution. |
 | Spell family | See [spell variants](#spell-family). |
 
-**Open:** one shared upgrade per weapon family versus one per variant; acquisition, interaction between upgrades and configured variants, and whether any upgrade appears in the first slice. Test armor-on-block against repeatable farming/stalling and healing against mandatory finisher use. Do not use upgrades as mandatory traversal gates; no XP/ranks/levels, upgrade trees or repeatable tiers. Exact armor duration/caps, healing, finisher threshold and blast tuning await playtest.
+**Open:** exact acquisition and interaction between upgrades and configured variants. Given late upgrade pacing, defer actual upgrade rewards beyond the opening slice unless scope is revisited. Test armor-on-block against repeatable farming/stalling and healing against mandatory finisher use. Do not use upgrades as mandatory traversal gates; no XP/ranks/levels, upgrade trees or repeatable tiers. Exact armor duration/caps, healing, finisher threshold and blast tuning await playtest.
