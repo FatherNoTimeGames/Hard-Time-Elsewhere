@@ -2,7 +2,7 @@
 
 - **Milestone:** Dimension-shift pivot (documentation only)
 - **Phase:** Medieval combat foundation development order approved; design discussion continues before coding. Existing cathedral art review retained.
-- **Next task:** Discuss user-authored graybox needs; on explicit instruction, begin the [medieval combat foundation](scope.md#current-phase). Tanner owns grayboxing, level design and art; assistant handles programming and technical guidance. Reconcile the historical travel prototype before the later shifting phase.
+- **Next task:** Prepare for the user-authored hybrid Blockbench/Godot graybox; on explicit instruction, begin the [medieval combat foundation](scope.md#current-phase). Tanner owns grayboxing, level design and art; assistant handles programming and technical guidance. Reconcile the historical travel prototype before the later shifting phase.
 
 ## Implementation baseline
 
