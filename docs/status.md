@@ -19,7 +19,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 - **Confirmed:** [Hands-off corporation](premise.md#confirmed-direction), no routine prisoner resupply; avoid Doom-style pickup presentation; ammunition pickups are welcome when plausibly located and presented in-world. [Item collection](progression.md#inventory-and-recovery-items) and other ammunition sources remain open.
 
-- **Confirmed (December 21):** [Cloned bodies and delayed cloning reveal](premise.md#story-and-death); previous bodies remain behind, never encountered. Most [shifting chambers](levels.md#chambers-and-respawn) match locations across themes.
+- **Confirmed (December 21):** [Cloned bodies and delayed cloning reveal](premise.md#story-and-death); previous bodies remain behind, never encountered. Most [shifting chambers](levels.md#chambers-and-respawn) match locations across themes; respawn awakens at the counterpart of the last discovered chamber.
 - **Provisional:** Chamber-based travel and other-dimension respawn replacing unrestricted shifts; parallel-reality instances, shift-count ending thresholds and exact death-menu behavior under review. Prior live-shift and enemy-persistence decisions are the baseline, not yet reconciled.
 
 - **Confirmed:** [One interconnected three-version geography and per-piece shift cycle](levels.md#shift-cycle-and-blending), readable ascent and optional power routes. Progressive dimension access: medieval only initially, first unlock toggles medieval/cyberpunk, later second unlock adds biopunk to the cycle.
@@ -53,7 +53,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - How to guarantee completion of the first low-health tutorial if the player would kill the enemy normally.
 - Finisher threshold and payoff, power selection input, concrete weapon sidegrades, weapon-specific hand compatibility, wheel controls and loadout spots.
 - Exact recovery percentages, armor amount/cap, possible permanent stat upgrades (fixed stats proposed for the first slice), ailment design, inventory UI/stack limits (no management), and health regeneration/finisher recovery.
-- Narrative cause of blending, story trajectory, exact chamber/respawn rules, enemy/route persistence, ending thresholds, exact checkpoint triggers/low-resource safeguards and final release scope.
+- Narrative cause of blending, story trajectory, exact chamber/respawn rules (direct destination choice versus cycle, blended mapping), enemy/route persistence, ending thresholds, exact checkpoint triggers/low-resource safeguards and final release scope.
 - How the prototype feels with the existing room scale, physical controller and actual tablet.
 
 ## Known issues / verification
