@@ -41,7 +41,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 - **Confirmed:** [Off-hand progression](combat.md#weapon-switching): left-trigger punch initially, dagger after pickup; later shield occupies off hand. Shield melee variants and drawing the dagger for finishers are proposed.
 - **Confirmed:** [Ammo economy](progression.md#arsenal): crossbow teaches finite ammunition; bolts hitting enemies are recovered automatically near their corpse, misses are lost, supplies are grounded in the environment. Spell ammo-free; no crafting for now. Other ammo supply/repopulation rules remain open.
-- **Provisional:** Dimension-themed ammunition sidegrades across compatible weapon families and a power gauntlet off-hand option with knockback and prop-launching; traversal exception not yet approved. [Arsenal](progression.md#arsenal).
+- **Confirmed:** Dimension-themed ammunition sidegrades across compatible weapon families; no crafting, exact effects and types open. Late [power gauntlet](progression.md#arsenal) is stronger against walls than pulse, opens rare mostly optional reinforced barriers; likely found in cyberpunk after the first biopunk visit. Hand assignment and prop launching open; no mandatory gauntlet gate approved.
 
 - **Confirmed:** Biopunk is also demonic; the origin of shifting is that reality, with purple/blue as well as red/bone in its palette. [Premise](premise.md#confirmed-direction) and [visual direction](levels.md#visual-direction).
 
@@ -49,7 +49,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 - Landmark, second shift unlock's location and presentation, onset of blending, fall damage/lethal drops, enemy-body overlap during shifts, enemy return timing/alert state and encounter activation in blended areas, attacks in flight and other world-state persistence during shifts.
 - How to guarantee completion of the first low-health tutorial if the player would kill the enemy normally.
-- Finisher threshold and payoff, power selection input, concrete weapon sidegrades and loadout spots.
+- Finisher threshold and payoff, power selection input, concrete weapon sidegrades, hand compatibility and dual-wield rules, off-hand selection/loadout spots.
 - Exact recovery percentages, armor amount/cap, possible permanent stat upgrades (fixed stats proposed for the first slice), ailment design, inventory UI/stack limits (no management), and health regeneration/finisher recovery.
 - Narrative cause of blending, story trajectory, exact chamber/respawn rules, enemy/route persistence, ending thresholds, exact checkpoint triggers/low-resource safeguards and final release scope.
 - How the prototype feels with the existing room scale, physical controller and actual tablet.

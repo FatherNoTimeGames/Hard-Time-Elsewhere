@@ -38,11 +38,11 @@ For example, a landing starts with medieval flooring, cyberpunk railing and biop
 
 ## Routes and progression
 
-**Confirmed.** The main climb must be completable using dimension shifts alone (normal movement/combat included; no stolen power or weapon variant is a traversal requirement). Optional routes and shortcuts may use a [learned power](progression.md#permanent-powers) alone or combine it with shifting. A player who kills rather than finishes an enemy can still make progress and gain that power from another eligible enemy later.
+**Confirmed.** The main climb must be completable using dimension shifts alone (normal movement/combat included; no stolen power or weapon variant is a traversal requirement). Optional routes and shortcuts may use a [learned power](progression.md#permanent-powers) alone or combine it with shifting. **Confirmed narrow exception:** a later [power gauntlet](progression.md#arsenal) opens rare reinforced walls that pulse cannot break. Make these largely optional; no mandatory gauntlet gate is approved, and the main-climb rule remains in force. A player who kills rather than finishes an enemy can still make progress and gain that power from another eligible enemy later.
 
 Use distinct blockers and alternate paths that make the route change understandable. Design side routes to reconnect to known spaces or offer useful rewards; reserve final decisions on rewards and exact route layouts. Designate weapon-only [loadout locations](progression.md#weapon-loadouts-and-variants) in the map; they do not restrict shifting or power access.
 
-**Confirmed onboarding exception.** The first learned power (area pulse) is required once before shifting is available to open the route to the subsequent spell weapon and shift unlock. After this introductory gate, the main climb does not require powers. Preserve optional power-assisted routes and no weapon-variant traversal gates thereafter.
+**Confirmed onboarding exception.** The first learned power (area pulse) is required once before shifting is available to open the route to the subsequent spell weapon and shift unlock. After this introductory gate, the main climb does not require powers. Preserve optional power-assisted routes and no mandatory weapon-variant traversal gates thereafter (rare optional gauntlet barriers are the exception).
 
 ## Opening progression
 
