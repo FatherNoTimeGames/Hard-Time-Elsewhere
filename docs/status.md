@@ -17,6 +17,8 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 ## Recent decisions
 
+- **Confirmed:** [Hands-off corporation](premise.md#confirmed-direction), no routine prisoner resupply; avoid Doom-style pickups in favor of world-appropriate item presentation. [Item collection](progression.md#inventory-and-recovery-items) and ammo source remain open.
+
 - **Confirmed (December 21):** [Cloned bodies and delayed cloning reveal](premise.md#story-and-death); previous bodies remain behind, never encountered. Most [shifting chambers](levels.md#chambers-and-respawn) match locations across themes.
 - **Provisional:** Chamber-based travel and other-dimension respawn replacing unrestricted shifts; parallel-reality instances, shift-count ending thresholds and exact death-menu behavior under review. Prior live-shift and enemy-persistence decisions are the baseline, not yet reconciled.
 

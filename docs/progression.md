@@ -40,6 +40,8 @@ Powers can change combat tactics and unlock optional routes/shortcuts, sometimes
 
 **Confirmed direction.** Use a simple stack-based inventory (Verho and Queen's Domain are user references for the desired simplicity), not a detailed loot/gear management system. Collect recovery items into inventory, select/cycle consumables and activate the selected item with a dedicated quick-use input, without opening inventory mid-fight. Items can be used in any dimension regardless of origin. Plan item variety and total authored collectible quantities to fit inventory capacity; do not require players to discard, juggle slots, manage weight, or choose which useful items to leave behind because storage is full. Fixed item-type slots with sufficient stack capacity are a proposed implementation; precise limits and UI remain open.
 
+**Confirmed presentation constraint.** Avoid Doom-style arcade pickups. Favor items that belong in the surrounding world rather than treating supplies as arcade-style combat rewards. Exact collection interaction (manual, containers, etc.) remains open; the corporation does not routinely resupply prisoners (see [premise](premise.md#confirmed-direction)).
+
 Recovery items come in three thematic forms based on the dimension in which they are found. Healing scales with maximum health, not a fixed absolute HP amount. Let H represent a yet-to-be-balanced percentage of maximum HP restored by the medieval item, and apply the other ratios to that percentage.
 
 | Origin | Health restored | Additional effect |
@@ -66,7 +68,7 @@ Recovery items come in three thematic forms based on the dimension in which they
 
 **Provisional candidates carried from earlier design.** Pistol, dagger, rifle, shotgun, shield-compatible one-handed variants, sniper rifle, sawn-off shotgun and larger two-handed melee variant. The [riot shield](combat.md#shield-compatibility) is confirmed as a later optional equipment unlock; its exact placement and equipment details remain open. Bio launcher, railgun, grenades, lightning and other old equipment ideas require review; none are release promises. The original spell/lightning weapon is restored as above; exact effect and distinction from enemy powers need design. Traversal gear such as jump boots is not part of the active weapon progression.
 
-**Open ammo economy.** Ammo management may be valuable; the starting pistol is energy-based, but whether energy uses finite cells or another constraint is open. The spell does not consume ammunition. If ammunition is adopted, teach it with the starting weapon rather than introducing it midgame; an ammo-free melee/spell fallback helps avoid resource softlocks. Enemy repopulation is not required solely to supply ammo; consider authored caches and drops independently of [reality persistence](levels.md#chambers-and-respawn). No final ammo economy or enemy drop rules approved.
+**Open ammo economy.** Ammo management may be valuable; the starting pistol is energy-based, but whether energy uses finite cells or another constraint is open. The spell does not consume ammunition. If ammunition is adopted, teach it with the starting weapon rather than introducing it midgame; an ammo-free melee/spell fallback helps avoid resource softlocks. Enemy repopulation is not required solely to supply ammo; consider diegetic scavenging and any drops independently of [reality persistence](levels.md#chambers-and-respawn). No final ammo economy or enemy drop rules approved.
 
 ## Weapon loadouts and variants
 
