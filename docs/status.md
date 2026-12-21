@@ -2,7 +2,7 @@
 
 - **Milestone:** Dimension-shift pivot (documentation only)
 - **Phase:** Travel design under review; existing cathedral art review retained. Next gameplay prototype is proposed, not approved.
-- **Next task:** Resolve [chamber/respawn travel and world persistence](levels.md#chambers-and-respawn), then reconcile and confirm the [cathedral shift prototype](scope.md#cathedral-shift-prototype). No implementation until approval.
+- **Next task:** Resolve remaining [chamber/respawn travel rules](levels.md#chambers-and-respawn), then reconcile and confirm the [cathedral shift prototype](scope.md#cathedral-shift-prototype). No implementation until approval.
 
 ## Implementation baseline
 
@@ -20,11 +20,12 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - **Confirmed:** [Hands-off corporation](premise.md#confirmed-direction), no routine prisoner resupply; avoid Doom-style pickup presentation; ammunition pickups are welcome when plausibly located and presented in-world. [Item collection](progression.md#inventory-and-recovery-items) and other ammunition sources remain open.
 
 - **Confirmed (December 21):** [Cloned bodies and delayed cloning reveal](premise.md#story-and-death); previous bodies remain behind, never encountered; cloning copies the body as-is without healing or alteration. Most [shifting chambers](levels.md#chambers-and-respawn) match locations across themes; respawn awakens at the counterpart of the last discovered chamber.
-- **Provisional:** Chamber-based travel and other-dimension respawn replacing unrestricted shifts; parallel-reality instances, shift-count ending thresholds and route/item persistence under review. Prior unrestricted live-shift decisions remain under review.
+- **Provisional:** Chamber-based travel and other-dimension respawn replacing unrestricted shifts; parallel-reality instances and shift-count ending thresholds under review. Prior unrestricted live-shift decisions remain under review.
 
 - **Confirmed:** [One interconnected three-version geography and direct destination selection](levels.md#shift-cycle-and-blending), readable ascent and optional power routes. Medieval initially, first unlock offers cyberpunk, later second unlock adds biopunk. Choose any other unlocked destination; no forced sequential cycle. Respawn must shift dimensions; reload options restore saved state. Per-piece blending remains, exact selected-destination mapping open.
 - **Confirmed:** [Permanent powers, single equipped power, manual low-health finisher, no XP/ranks, weapon-only loadout spots](progression.md).
 - **Confirmed:** [Dimension-specific encounters](combat.md#dimension-specific-encounters), generally comparable scope/placement/difficulty per version; independent aggression and defeats persist across revisits, shifts and death-respawns. No automatic repopulation. Surviving enemies return toward home while absent; implementation details and low-cost dormant-state simulation are subject to playtest.
+- **Confirmed:** [Environmental persistence](levels.md#environmental-persistence): destroyed walls, unlocked doors/shortcuts, permanent mechanism changes and collected items persist independently per dimension through shifts and death-respawns; reload restores saved state. Blended object identity and transient states remain open.
 - **Confirmed:** [Purposeful backtracking](levels.md#backtracking-and-shortcuts): meaningful returns, clear reason for a second backtrack, generally avoid further mandatory trips through explored regions; favor shortcuts and new dimension routes over repetition.
 - **Confirmed:** [Riot shield](combat.md#shield-compatibility) is a later optional defensive equipment unlock, not starting kit or a traversal requirement; exact block/loadout behavior open.
 - **Confirmed:** [Baseline movement and sprint](combat.md#baseline-movement-and-sprint): unlimited sprint, aiming and firing cancel it; proposed jump/crouch and hold/toggle behavior await test.
@@ -50,11 +51,11 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 ## Open questions
 
-- Landmark, second shift unlock's location and presentation, onset of blending, fall damage/lethal drops, enemy-body overlap during shifts, enemy return timing/alert state and encounter activation in blended areas, attacks in flight and other world-state persistence during shifts.
+- Landmark, second shift unlock's location and presentation, onset of blending, fall damage/lethal drops, enemy-body overlap during shifts, enemy return timing/alert state and encounter activation in blended areas, attacks in flight, transient world state and blended object identity during shifts.
 - How to guarantee completion of the first low-health tutorial if the player would kill the enemy normally.
 - Finisher threshold and payoff, power selection input, concrete weapon sidegrades, weapon-specific hand compatibility, wheel controls and loadout spots.
 - Exact recovery percentages, armor amount/cap, possible permanent stat upgrades (fixed stats proposed for the first slice), ailment design, inventory UI/stack limits (no management), and health regeneration/finisher recovery.
-- Narrative cause of blending, story trajectory, exact chamber/respawn rules (blended mapping, pre-chamber and unmatched-chamber safety), route/item persistence, ending thresholds, exact checkpoint triggers/low-resource safeguards and final release scope.
+- Narrative cause of blending, story trajectory, exact chamber/respawn rules (blended mapping, pre-chamber and unmatched-chamber safety), ending thresholds, exact checkpoint triggers/low-resource safeguards and final release scope.
 - How the prototype feels with the existing room scale, physical controller and actual tablet.
 
 ## Known issues / verification
