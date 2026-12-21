@@ -40,7 +40,7 @@ Use height, cover and different approaches across the [interconnected geography]
 
 The [inventory and recovery items](progression.md#inventory-and-recovery-items) page owns the confirmed three themed health effects and open rules for temporary armor and ailments. Ordinary finishers grant no resources; specialized equipment rewards are [proposed upgrades](progression.md#single-weapon-upgrade-proposal). Automatic regeneration remains open.
 
-**Proposed controller layout (December 21):** RT primary attack, LT universal ranged aim-down-sights, LB off-hand use, RB tap quick-swap primary and hold to open a paused shared weapon wheel. Alternative under consideration: retain LT for off-hand use and add weapon-specific aiming for two-handed ranged weapons only, with LB off-hand quick-swap. The user prefers ADS for ranged weapons including pistol/SMG; the first layout better supports this and a proposed one-handed starting crossbow. Neither mapping is finalized. A deliberately opened weapon wheel pause is distinct from the first absorption tutorial's one-time automatic freeze.
+**Proposed controller layout (December 21):** RT primary attack, LT universal ranged aim-down-sights, LB off-hand use, RB tap quick-swap primary and hold to open a paused shared weapon wheel. Alternative under consideration: retain LT for off-hand use and add weapon-specific aiming for two-handed ranged weapons only, with LB off-hand quick-swap. The user prefers ADS for ranged weapons including pistol/SMG; the first layout better supports this and the one-handed starting crossbow. Neither mapping is finalized. A deliberately opened weapon wheel pause is distinct from the first absorption tutorial's one-time automatic freeze.
 
 ## Shield compatibility
 
