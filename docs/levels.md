@@ -48,6 +48,8 @@ Use distinct blockers and alternate paths that make the route change understanda
 
 **Confirmed direction.** Begin slowly, in the medieval version, with time to explore, recognize routes and learn combat. The sacrificial dagger is the first weapon to acquire after the issued pistol. Introduce its finisher and first power before introducing a subsequent ammo-free spell weapon pickup and only then unlock dimension shifting. The first pulse-based traversal lesson must be independent of shifting; introduce combinations later, after the player understands both.
 
+**Provisional December 21 alternative:** Start with fists, then find a crossbow after roughly two weak encounters; introduce ammo through plausible medieval sources. Keep the dagger as the subsequent off-hand unlock and spell after the pulse gate. The existing issued-pistol opening below remains the prior baseline pending approval of the alternative; see [arsenal](progression.md#arsenal).
+
 **Opening sequence** (tutorial and progression dependency confirmed; specific layout, encounter placements and spell mechanics provisional):
 
 1. A small explorable area with the [two introductory enemy types](combat.md#introductory-enemy-roles), then a larger area reusing those types plus a miniboss. After passing that encounter, collect the sacrificial dagger.

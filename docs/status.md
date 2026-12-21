@@ -17,7 +17,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 ## Recent decisions
 
-- **Confirmed:** [Hands-off corporation](premise.md#confirmed-direction), no routine prisoner resupply; avoid Doom-style pickups in favor of world-appropriate item presentation. [Item collection](progression.md#inventory-and-recovery-items) and ammo source remain open.
+- **Confirmed:** [Hands-off corporation](premise.md#confirmed-direction), no routine prisoner resupply; avoid Doom-style pickup presentation; ammunition pickups are welcome when plausibly located and presented in-world. [Item collection](progression.md#inventory-and-recovery-items) and ammo source remain open.
 
 - **Confirmed (December 21):** [Cloned bodies and delayed cloning reveal](premise.md#story-and-death); previous bodies remain behind, never encountered. Most [shifting chambers](levels.md#chambers-and-respawn) match locations across themes.
 - **Provisional:** Chamber-based travel and other-dimension respawn replacing unrestricted shifts; parallel-reality instances, shift-count ending thresholds and exact death-menu behavior under review. Prior live-shift and enemy-persistence decisions are the baseline, not yet reconciled.
@@ -41,6 +41,8 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 - **Confirmed:** [Off-hand progression](combat.md#weapon-switching): left-trigger punch initially, dagger after pickup; later shield occupies off hand. Shield melee variants and drawing the dagger for finishers are proposed.
 - **Open:** [Ammo economy](progression.md#arsenal): energy pistol, ammo-free spell; if finite ammo is selected, teach it from the beginning. Enemy repopulation and supply are separate decisions.
+
+- **Provisional:** [Fists-to-crossbow opening](levels.md#opening-progression), with finite bolts introduced early and the previous issued-pistol start under review.
 
 ## Open questions
 
