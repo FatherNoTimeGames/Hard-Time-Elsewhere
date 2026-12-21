@@ -43,13 +43,13 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - **Confirmed:** [Opening vertical slice](scope.md#opening-vertical-slice): medieval opening through first cyberpunk shift, cyberpunk-specific unlock and miniboss, secrets/alternate routes and a purposeful return to medieval; biopunk/blending tested separately. Exact unlock, boss mechanics, layout and duration remain open.
 - **Provisional:** [One small cathedral prototype](scope.md#cathedral-shift-prototype); specific layout and safety implementation await testing. Independent loadable world sections and local persistent records are the proposed scale-up approach.
 
-- **Confirmed:** [Off-hand progression](combat.md#weapon-switching): left-trigger punch initially, dagger after pickup; later shield occupies off hand. Shield melee variants and drawing the dagger for finishers are proposed.
+- **Confirmed:** [Off-hand progression](combat.md#weapon-switching): off-hand action punches initially, dagger after pickup; later shield occupies off hand. Two-handed weapons retain punch or later power-fist fallback rather than disabling the action. Exact gauntlet fallback selection open. Shield melee variants and drawing the dagger for finishers are proposed.
 - **Confirmed:** [Ammo economy](progression.md#arsenal): crossbow teaches finite ammunition; bolts hitting enemies are recovered automatically near their corpse, misses are lost, supplies are grounded in the environment. Spell ammo-free; no crafting for now. Other ammo supply/drop rules remain open; no respawn-based replenishment.
 - **Confirmed:** Dimension-themed ammunition sidegrades across compatible weapon families; no crafting, exact effects and types open. Late [power gauntlet](progression.md#arsenal) is stronger against walls than pulse, opens rare mostly optional reinforced barriers; likely found in cyberpunk after the first biopunk visit. Off-hand availability confirmed; main-hand availability and prop launching open; no mandatory gauntlet gate approved.
 
 - **Confirmed:** Biopunk is also demonic; the origin of shifting is that reality, with purple/blue as well as red/bone in its palette. [Premise](premise.md#confirmed-direction) and [visual direction](levels.md#visual-direction).
 
-- **Confirmed:** [Equipment selection](progression.md#weapon-loadouts-and-variants): one wheel with main/off-hand categories, stations select variants, RT main attack/LT off-hand attack or defense, two-handed equipment disables off-hand temporarily. Off-hand melee/defense only; ranged dual wielding deferred. Exact compatibility and wheel controls open.
+- **Confirmed:** [Equipment selection](progression.md#weapon-loadouts-and-variants): one wheel with main/off-hand categories, stations select variants, RT main attack, off-hand melee/defense only; ranged dual wielding deferred. Two-handed weapons restrict incompatible off-hand equipment but retain a punch fallback. Proposed universal ADS on LT, off-hand action on LB, RB tap primary swap/hold paused wheel, and a one-handed base crossbow are pending confirmation; exact compatibility and wheel controls open.
 
 ## Open questions
 
