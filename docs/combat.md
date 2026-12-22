@@ -50,7 +50,7 @@ Use height, cover and different approaches across the [interconnected geography]
 | Jubjub bird | Territorial colorful bird, potentially a concussive cry or ranged attack |
 | Mushroom creature | **Confirmed first pulse enemy**; ordinary-sized fantasy fungus with a magical radial pulse, exact silhouette and telegraph open. |
 | Tove | Badger/lizard/corkscrew hybrid; spring-tail compression, jump and ground pound candidate for a later creature. Superseded as first pulse enemy. Earlier burrowing idea optional. |
-| Hammerbeak / shoebill boss | **Confirmed full-game boss concept**, inspired by shoebill anatomy. Specific location, scale, attacks, rewards and dimension open; not a vertical-slice addition. |
+| Hammerbeak / shoebill boss | **Confirmed next medieval boss**, inspired by shoebill anatomy. It is the point of interest on the initially inaccessible elevated ledge in the [first cross-dimensional route](levels.md#opening-progression). Exact scale, encounter geometry, attacks and rewards open. Foreshadow it in the slice; whether the full fight is included or deferred is open. |
 | Frilled lizard | Provisional radial pulse candidate, frill expansion telegraph before concussive hiss |
 | Pangolin | Provisional pulse candidate, curl then unfurl shockwave |
 | Badger beast | Provisional pulse candidate, foreleg slam |
