@@ -57,7 +57,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 
 - **Confirmed:** [Visible destinations should be reachable](levels.md#confirmed-structure); prioritize compact playable geography over inaccessible scenic places.
 
-- **Confirmed (December 22):** [False artifact mission and hidden corporate purpose](premise.md#mission-and-hidden-corporate-purpose): extravagant payment and freedom promised; Omegacypher is a working codename. The nonexistent artifact is a cover for a sacrifice-powered demonic travel program intended for luxury tourism. The company expects death/cloning and cyberpunk access, not biopunk or blending. The first-participant claim is false, NPCs sparse, and a late distressed former participant may be the real first.
+- **Confirmed (December 22):** [False artifact mission and hidden corporate purpose](premise.md#mission-and-hidden-corporate-purpose): extravagant payment and freedom promised; Omegacypher is rejected as insufficiently ridiculous; an intentionally absurd corporate-tech codename is open. The nonexistent artifact is a cover for a sacrifice-powered demonic travel program intended for luxury tourism. The company expects death/cloning and cyberpunk access, not biopunk or blending. Every actual shift is a sacrifice paired with cloning, even for wealthy customers; the company knows of psychological damage and seeks to store energy to remove this requirement. Mass sacrifice for research remains provisional. The first-participant claim is false, NPCs sparse, and a late distressed former participant may be the real first.
 
 ## Open questions
 
@@ -65,7 +65,7 @@ Reviewed default branch `main` at [`5d29eebb`](https://github.com/FatherNoTimeGa
 - Test the confirmed first tutorial protection against lethal overshoot and follow-up bolts, and tune the generous execution range. Ordinary new-power enemies visibly daze without invulnerability or a freeze.
 - Finisher threshold and animation/commitment, airborne execution path/landing tests and optional gap recovery rules, power selection input, concrete weapon sidegrades, weapon-specific hand compatibility, wheel controls and loadout spots.
 - Exact recovery percentages, armor amount/cap, possible permanent stat upgrades (fixed stats proposed for the first slice), ailment design, inventory UI/stack limits (no management), and health regeneration and proposed upgraded finisher recovery details.
-- Narrative cause of blending, how sacrifice relates to shifts and cloning, cover story rationale, ultimate player goal and major-area story discoveries, exact chamber/respawn rules (blended mapping, unmatched-chamber safety, death-location validity and repeated-death exploits), ending thresholds, exact checkpoint triggers/low-resource safeguards and final release scope.
+- Narrative cause of blending, how stored demonic energy research works and whether it contributes to blending, psychological effects and customer awareness, cover story rationale, ultimate player goal and major-area story discoveries, exact chamber/respawn rules (blended mapping, unmatched-chamber safety, death-location validity and repeated-death exploits), ending thresholds, exact checkpoint triggers/low-resource safeguards and final release scope.
 - How the prototype feels with the existing room scale, physical controller and actual tablet.
 
 ## Known issues / verification
