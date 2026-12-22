@@ -30,7 +30,7 @@ Use height, cover and different approaches across the [interconnected geography]
 
 ### Medieval creature inspiration bank
 
-**Provisional/reference only (December 22).** The following ideas are saved for later selection, not additional slice requirements. Develop original art, names, behaviors and silhouettes; published game artwork/stat blocks are references, not assets to reproduce. No creature is committed beyond the [opening roster](#introductory-enemy-roles) and [first miniboss](#first-miniboss-giant-armored-snail).
+**Provisional/reference only (December 22).** The following ideas are saved for later selection, not additional slice requirements. Develop original art, names, behaviors and silhouettes; published game artwork/stat blocks are references, not assets to reproduce. No creature is committed beyond the [opening roster](#introductory-enemy-roles), [first miniboss](#first-miniboss-giant-armored-snail) and full-game shoebill-inspired boss concept noted below. The Tove is the leading proposed pulse species, not finalized. Thunder toad is a potential later miniboss, not preferred for the ordinary first pulse enemy.
 
 | Reference | Candidate interpretation / combat role |
 | --- | --- |
@@ -48,7 +48,13 @@ Use height, cover and different approaches across the [interconnected geography]
 | Jabberwock | Awkward long-limbed dragon/insect-like silhouette; potential larger boss |
 | Bandersnatch | Original long-necked jawed pursuit predator |
 | Jubjub bird | Territorial colorful bird, potentially a concussive cry or ranged attack |
-| Tove | Badger/lizard/corkscrew-inspired burrower, emerge at authored points |
+| Tove | Badger/lizard/corkscrew hybrid; leading provisional first pulse enemy: balance on spring-like tail, compress, jump, ground pound for radial shockwave. Earlier burrowing idea is optional. Ordinary enemy scale and readability, not miniboss. |
+| Hammerbeak / shoebill boss | **Confirmed full-game boss concept**, inspired by shoebill anatomy. Specific location, scale, attacks, rewards and dimension open; not a vertical-slice addition. |
+| Frilled lizard | Provisional radial pulse candidate, frill expansion telegraph before concussive hiss |
+| Pangolin | Provisional pulse candidate, curl then unfurl shockwave |
+| Badger beast | Provisional pulse candidate, foreleg slam |
+| Mandrake | Provisional folklore-inspired pulse candidate, infant-like root silhouette and radial scream; develop original design rather than a specific franchise depiction |
+| Hammerhead beetle | Provisional pulse candidate, oversized head ground strike |
 | Borogove / rath | Shaggy bird or green pig inspiration for exaggerated animal silhouettes |
 | Owlbear (D&D reference) | Bird/mammal hybrid design principle; original bulky woodland bruiser |
 | Ankheg (D&D reference) | Armored burrower principle; original bright beetle-like ambusher with visible projectile |
