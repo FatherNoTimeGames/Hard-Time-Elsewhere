@@ -16,13 +16,37 @@ Use height, cover and different approaches across the [interconnected geography]
 
 ## Introductory enemy roles
 
-**Confirmed.** The two pre-dagger enemies are a straightforward melee pursuer with readable telegraphed close-range attacks and a ranged attacker with visible, avoidable projectiles. The first teaches spacing/strafe; the second teaches cover and target prioritization. Together they create pressure without complex individual AI. Introduce weak encounters during the unarmed opening, then ranged combat after the crossbow discovery; exact placement of the two enemy roles is open. Reuse those roles together in the larger encounter; see [opening progression](levels.md#opening-progression). A separate pulse-bearing third type appears in the isolated first absorption encounter after the dagger is acquired. Enemy visual designs, exact attacks/timing, stats, miniboss and whether the early types have learnable powers later are open.
+**Confirmed opening roster (December 22):** small cockatrices (approximately two-thirds of standing player height) are the first enemies; a large horned hare (approximately standing player height) is encountered immediately before the first crossbow acquisition. Both should be readable and manageable using fists. Reuse the two early types in the larger pre-dagger encounter alongside a miniboss; see [opening progression](levels.md#opening-progression). A separate pulse-bearing type appears in the isolated first absorption encounter after the dagger. **Retained combat goal:** introduce telegraphed close-range pursuit, spacing/strafe, then visible avoidable projectiles, cover and target prioritization following crossbow acquisition. The earlier strict assignment of one melee and one ranged species needs reconciling with the confirmed opening creatures: exact attacks and which type introduces ranged pressure remain open; do not require shooting before the crossbow or add a bespoke species by default. Proposed starting behaviors: cockatrice pecks/short lunges and hare crouch/telegraphed pounce or charge. Final body/posture measurements, art, timing, stats, miniboss and possible later powers remain open.
 
 ## Enemy families by dimension
 
-**Confirmed thematic direction (December 22):** use a mixture of distinct native or thematic threats rather than a single universal enemy faction. Medieval begins with classic skeletons, giant insects, ghosts and beasts; as the player approaches and enters the suspended landmark, soldiers and monsters become appropriate. Cyberpunk emphasizes a variety of robots; no human enemies there is the leading provisional direction. Biopunk/demonic features grotesque demonic and organic creatures. In the landmark, blend enemy themes into new hybrid designs alongside mixed encounters. The exact enemy origins, allegiances, nature of medieval soldiers, causes of hostility and specific roster are open; do not assume every hostile is a transformed human or a product of corporate experimentation.
+**Confirmed thematic direction (December 22):** use a mixture of distinct native or thematic threats rather than a single universal enemy faction. Medieval emphasizes whimsical, strange bestiary/folklore beasts and fantastical animal hybrids over generic undead and oversized ordinary bugs (bugs are not excluded). Match the bright, bordering-on-whimsical [medieval exterior art direction](levels.md#opening-progression); maintain threatening and readable combat. Skeletons remain an option especially in crypts/burial grounds; ghosts are excluded from the planned roster. Soldiers and monsters become appropriate nearer and inside the suspended landmark. Cyberpunk emphasizes a variety of robots; no human enemies there is the leading provisional direction. Biopunk/demonic features grotesque demonic and organic creatures. In the landmark, blend enemy themes into new hybrid designs alongside mixed encounters. The exact enemy origins, allegiances, nature of medieval soldiers, causes of hostility and specific roster are open; do not assume every hostile is a transformed human or a product of corporate experimentation.
 
 **Scope guard:** these are full-game art/encounter families, not a commitment to implement every example in the vertical slice. Reuse common melee, ranged and other combat behaviors where suitable while maintaining readable silhouettes and meaningful attack differences. The existing [introductory roles](#introductory-enemy-roles) and dimension-specific persistence rules are unchanged. Hybrid enemies do not inherently require new AI, cross-dimensional pursuit or additional powers. Exact selection and mechanics remain open.
+
+### Medieval creature inspiration bank
+
+**Provisional/reference only (December 22).** The following ideas are saved for later selection, not additional slice requirements. Develop original art, names, behaviors and silhouettes; published game artwork/stat blocks are references, not assets to reproduce. No creature is committed beyond the [opening roster](#introductory-enemy-roles).
+
+| Reference | Candidate interpretation / combat role |
+| --- | --- |
+| Bonnacon | Shaggy curled-horn beast, readable charge and recovery |
+| Cockatrice | Bright rooster-reptile hybrid, peck/lunge; opening species confirmed, moves provisional |
+| Horned hare / jackalope / wolpertinger | Oversized hare, crouch then pounce; opening species confirmed, moves provisional |
+| Lesser manticore | Small feline/scorpion hybrid, tail projectiles |
+| Bramble beast (vegetable lamb inspiration) | Flowering fleece, thorny horns, camouflage in foliage |
+| Armored snail (medieval marginalia) | Colorful ornamental shell, exposed body hit regions |
+| Jabberwock | Awkward long-limbed dragon/insect-like silhouette; potential larger boss |
+| Bandersnatch | Original long-necked jawed pursuit predator |
+| Jubjub bird | Territorial colorful bird, potentially a concussive cry or ranged attack |
+| Tove | Badger/lizard/corkscrew-inspired burrower, emerge at authored points |
+| Borogove / rath | Shaggy bird or green pig inspiration for exaggerated animal silhouettes |
+| Owlbear (D&D reference) | Bird/mammal hybrid design principle; original bulky woodland bruiser |
+| Ankheg (D&D reference) | Armored burrower principle; original bright beetle-like ambusher with visible projectile |
+| Basilisk (folklore/D&D) | Distinct reptile with dangerous telegraphed gaze; avoid mandatory immobilization until tested |
+| Amphisbaena | Two-headed serpent inspiration, attacks from either end |
+
+**Research sources:** [Lewis Carroll, Through the Looking-Glass (Project Gutenberg)](https://www.gutenberg.org/files/12/12-h/12-h.htm), including Humpty Dumpty's descriptions of toves, borogoves and raths; [D&D Basic Rules creature entries](https://www.dndbeyond.com/sources/dnd/br-2024/creature-stat-blocks) for role and hybrid anatomy inspiration only (no asset/stat-block reuse); [British Library, Weird and Wonderful Creatures of the Bestiary](https://www.bl.uk/stories/blogs/posts/weird-and-wonderful-creatures-of-the-bestiary) and [Aberdeen Bestiary creature index](https://www.medievalbestiary.bestiary.ca/manuscripts/manubeast100.htm) for historical reference. Keep the bright medieval creature palette distinct from the grotesque biopunk dimension. Prioritize reusable rigs and attack patterns; burrowing, flight, gaze effects and other bespoke behaviors are optional costs to assess later.
 
 ## Enemy armor and hit regions
 
